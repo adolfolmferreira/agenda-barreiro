@@ -1,11 +1,27 @@
 [
   {
-    "title": "Viana: A Lenda dos Corações de Ouro",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=23566",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/Poster-Cinema_Viana-500x721.jpg",
-    "genre": "Animação, Aventura, Romance",
-    "duration": "1h47",
+    "title": "Conversa Açorda",
+    "url": "https://castellolopescinemas.pt/?post_type=project&p=23454",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/Poster-Cinema_Conversa-Acorda-500x714.jpg",
+    "genre": "Comédia",
+    "duration": "N/A",
+    "rating": "M/12"
+  },
+  {
+    "title": "Hexe: O Reino da Magia (Dob.)",
+    "url": "https://castellolopescinemas.pt/?post_type=project&p=22183",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/06/500x760-poster-site.png",
+    "genre": "Animação",
+    "duration": "1h50",
     "rating": "M/6"
+  },
+  {
+    "title": "Os Novos Sogros do Pior",
+    "url": "https://castellolopescinemas.pt/?post_type=project&p=21427",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/04/POSTER_WatchingYou_OS-NOVOS-SOGROS-DO-PIOR-500x741.jpg",
+    "genre": "Comédia",
+    "duration": "1h45",
+    "rating": "M/12"
   },
   {
     "title": "Ebenezer: Um Conto De Natal",
@@ -24,14 +40,6 @@
     "rating": "M/16"
   },
   {
-    "title": "You Can See Everything",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=23553",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/YCSE_Poster_720x1024px-500x711.jpg",
-    "genre": "Documentário",
-    "duration": "2h54",
-    "rating": "M/12"
-  },
-  {
     "title": "The Hunger Games: Amanhecer Na Ceifa",
     "url": "https://castellolopescinemas.pt/?post_type=project&p=20994",
     "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/03/PT_SOLSTICE_2025x3000_1SHT_PayoffDueling_Tributes_1R1-500x741.jpg",
@@ -40,19 +48,19 @@
     "rating": "M/12"
   },
   {
+    "title": "Viana: A Lenda dos Corações de Ouro",
+    "url": "https://castellolopescinemas.pt/?post_type=project&p=23566",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/Poster-Cinema_Viana-500x721.jpg",
+    "genre": "Animação, Aventura, Romance",
+    "duration": "1h47",
+    "rating": "M/6"
+  },
+  {
     "title": "O Gato do Chapéu (Dob.)",
     "url": "https://castellolopescinemas.pt/?post_type=project&p=22297",
     "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/06/PT_CATHAT_VERT_MAIN_2764x4096_INTL-500x741.jpg",
     "genre": "Animação, Comédia, Fantasia",
     "duration": "1h47",
-    "rating": "M/6"
-  },
-  {
-    "title": "Trapalhões (Dob.)",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=23314",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/09/SPIKED_68x98_15Out-500x714.jpg",
-    "genre": "Animação, Aventura",
-    "duration": "1h25",
     "rating": "M/6"
   }
 ]
