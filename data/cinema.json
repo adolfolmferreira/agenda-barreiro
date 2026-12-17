@@ -1,34 +1,10 @@
 [
   {
-    "title": "A Paixão de Cristo",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=23141",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/09/a-paixao-de-cristo-500x760-poster-site.png",
-    "genre": "Drama",
-    "duration": "2h07",
-    "rating": "M/16"
-  },
-  {
-    "title": "Eu Sou Rocky",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=23458",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/EUSOUROCKY_Poster_70x100cm_300DPI-500x714.jpg",
-    "genre": "Biografia, Drama",
-    "duration": "2h08",
-    "rating": "M/12"
-  },
-  {
-    "title": "Os Novos Sogros do Pior",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=21427",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/04/POSTER_WatchingYou_OS-NOVOS-SOGROS-DO-PIOR-500x741.jpg",
-    "genre": "Comédia",
-    "duration": "1h45",
-    "rating": "M/12"
-  },
-  {
-    "title": "The Hunger Games: Amanhecer Na Ceifa",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=20994",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/03/PT_SOLSTICE_2025x3000_1SHT_PayoffDueling_Tributes_1R1-500x741.jpg",
-    "genre": "Ação, Fantasia, Sci-Fi, Thriller",
-    "duration": "2h35",
+    "title": "Vingadores: Doomsday",
+    "url": "https://castellolopescinemas.pt/?post_type=project&p=21602",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/04/VINGADORES-POSTER-SITE.png",
+    "genre": "Ação, Fantasia, Ficção científica",
+    "duration": "2h30",
     "rating": "M/12"
   },
   {
@@ -56,12 +32,44 @@
     "rating": "M/6"
   },
   {
+    "title": "Os Novos Sogros do Pior",
+    "url": "https://castellolopescinemas.pt/?post_type=project&p=21427",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/04/POSTER_WatchingYou_OS-NOVOS-SOGROS-DO-PIOR-500x741.jpg",
+    "genre": "Comédia",
+    "duration": "1h45",
+    "rating": "M/12"
+  },
+  {
+    "title": "The Hunger Games: Amanhecer Na Ceifa",
+    "url": "https://castellolopescinemas.pt/?post_type=project&p=20994",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/03/PT_SOLSTICE_2025x3000_1SHT_PayoffDueling_Tributes_1R1-500x741.jpg",
+    "genre": "Ação, Fantasia, Sci-Fi, Thriller",
+    "duration": "2h35",
+    "rating": "M/12"
+  },
+  {
+    "title": "Dune Duna: Parte Três",
+    "url": "https://castellolopescinemas.pt/?post_type=project&p=20917",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/03/joVLQYFQ-500x741.jpeg",
+    "genre": "Ação, Drama, Sci-Fi",
+    "duration": "2h31",
+    "rating": "M/12"
+  },
+  {
     "title": "Viana: A Lenda dos Corações de Ouro",
     "url": "https://castellolopescinemas.pt/?post_type=project&p=23566",
     "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/Poster-Cinema_Viana-500x721.jpg",
     "genre": "Animação, Aventura, Romance",
     "duration": "1h47",
     "rating": "M/6"
+  },
+  {
+    "title": "Angry Birds 3: O Filme (Dob.)",
+    "url": "https://castellolopescinemas.pt/?post_type=project&p=23613",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/image-500x741.jpg",
+    "genre": "Animação, Comédia, Família",
+    "duration": "N/A",
+    "rating": "NA"
   },
   {
     "title": "O Gato do Chapéu (Dob.)",
