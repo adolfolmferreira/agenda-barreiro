@@ -434,5 +434,21 @@
   },
   "A invenção de Hugo Cabret no Clube de Leitura Júnior": {
     "location": "Biblioteca Municipal do Barreiro"
+  },
+  "Gabriel Feijão Quarteto": {
+    "date": "2026-09-26",
+    "endDate": "2026-09-26",
+    "location": "Casa da Cidadania do Barreiro"
+  },
+  "Concerto Bárbara Bandeira": {
+    "date": "2026-08-23"
+  },
+  "Apresentação do Dicionário Genealógico e Enciclopédico das Famílias do Concelho do Barreiro": {
+    "date": "2026-06-13",
+    "endDate": "2026-06-13",
+    "location": "Biblioteca Municipal do Barreiro"
+  },
+  "Formigas, superpoderes em miniatura": {
+    "hidden": true
   }
 }
