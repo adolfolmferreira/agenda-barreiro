@@ -31,6 +31,7 @@ async function getEventUrls(): Promise<{ url: string; dateStart: string; dateEnd
   const res = await fetch('https://www.viralagenda.com/pt/setubal/barreiro', {
     signal: AbortSignal.timeout(15000),
   });
+  if (!res.ok) throw new Error(`Viral Agenda respondeu ${res.status}`);
   const html = await res.text();
 
   const events: { url: string; dateStart: string; dateEnd: string }[] = [];
@@ -47,6 +48,7 @@ async function getEventUrls(): Promise<{ url: string; dateStart: string; dateEnd
     });
   }
 
+  if (events.length === 0) throw new Error('Listagem da Viral Agenda sem eventos — o HTML pode ter mudado');
   console.log(`📋 ${events.length} eventos encontrados na listagem\n`);
   return events;
 }
@@ -223,4 +225,7 @@ async function main() {
   console.log(`══════════════════════════════════════\n`);
 }
 
-main().catch(console.error);
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

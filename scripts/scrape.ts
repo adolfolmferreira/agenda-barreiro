@@ -54,7 +54,7 @@ async function main() {
 
     console.log(`\n💾 Guardados eventos em data/events.json`);
   } else {
-    console.log('\n⚠️ Nenhum evento encontrado — data/events.json não alterado');
+    throw new Error('Nenhum evento encontrado em cm-barreiro.pt — data/events.json não alterado');
   }
 
   console.log(`\n══════════════════════════════════════`);
@@ -71,4 +71,7 @@ async function main() {
   }
 }
 
-main().catch(console.error);
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});
