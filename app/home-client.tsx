@@ -3,7 +3,7 @@
 import { useState, useEffect } from "react";
 import Link from "next/link";
 import type { Event } from "./components/types";
-import { fmtRange, cleanLoc } from "./components/helpers";
+import { fmtRange, cleanLoc, lastDay } from "./components/helpers";
 
 function getDominantColor(imgUrl: string): Promise<[number, number, number]> {
   return new Promise((resolve) => {
@@ -239,10 +239,15 @@ export default function HomeClient({ events }: { events: Event[] }) {
           "atletismo",
           "meia maratona",
         ];
+        // Frases do texto completo que indicam público infantil. São restritas de
+        // propósito: "criança" solta no texto traz muitos falsos positivos.
+        const kidsAudience =
+          /(?:dirigid|destinad)[ao]s?[^.\n]{0,25}\s(?:às|a|para) (?:as )?crianças|público-alvo:?\s*(?:M\/[1-5](?!\d)|crianças|bebés|famílias)|crianças (?:dos|entre os|a partir dos|com idades?)/i;
         const today = new Date().toISOString().slice(0, 10);
         const kidsEvents = events
           .filter((e) => {
-            if (e.date < today) return false;
+            // Inclui os que já começaram e ainda decorrem
+            if (lastDay(e) < today) return false;
             const text = (
               e.title +
               " " +
@@ -250,7 +255,9 @@ export default function HomeClient({ events }: { events: Event[] }) {
               " " +
               (e.category || "")
             ).toLowerCase();
-            const hasKid = kidsKeywords.some((k) => text.includes(k));
+            const hasKid =
+              kidsKeywords.some((k) => text.includes(k)) ||
+              kidsAudience.test(e.descriptionFull || "");
             const hasTag = e.tags === 'kids';
             const noKids = e.tags === 'no-kids';
             const hasExclude = excludeKeywords.some((k) => text.includes(k));
