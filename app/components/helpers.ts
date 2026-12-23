@@ -61,8 +61,34 @@ export function cleanLoc(s: string): string {
 
 export function mk(d: string): string { return d.slice(0, 7); }
 export function mkLabel(key: string): string {
-  const [, m] = key.split('-').map(Number);
-  return MO_FULL[m - 1] || key;
+  const [y, m] = key.split('-').map(Number);
+  const name = MO_FULL[m - 1];
+  if (!name) return key;
+  // Só mostra o ano quando não é o actual (ex.: "Janeiro 2027" visto em Dezembro de 2026)
+  return y === new Date().getFullYear() ? name : `${name} ${y}`;
+}
+
+// Último dia do evento. Ignora datas de fim anteriores ao início (erros de recolha).
+export function lastDay(ev: { date: string; endDate?: string | null }): string {
+  return ev.endDate && ev.endDate > ev.date ? ev.endDate : ev.date;
+}
+
+// Meses (YYYY-MM) em que o evento aparece na agenda, entre `first` e `last`.
+// Um evento que só começa depois de `last` aparece apenas no mês em que começa.
+export function eventMonths(
+  ev: { date: string; endDate?: string | null }, first: string, last: string,
+): string[] {
+  const start = mk(ev.date) < first ? first : mk(ev.date);
+  const evEnd = mk(lastDay(ev));
+  const end = evEnd < last ? evEnd : last;
+  const out = [start];
+  let cur = start;
+  while (cur < end) {
+    const [y, m] = cur.split('-').map(Number);
+    cur = m === 12 ? `${y + 1}-01` : `${y}-${String(m + 1).padStart(2, '0')}`;
+    out.push(cur);
+  }
+  return out;
 }
 
 export function isPast(ev: { date: string; endDate?: string | null }): boolean {
