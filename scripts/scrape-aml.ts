@@ -61,18 +61,26 @@ async function main() {
   console.log(`📦 ${existing.length} eventos existentes\n`);
 
   // Get event URLs from listing
-  const res = await fetch('https://www.aml.pt/agenda/?ano=2026&municipios[]=barreiro', {
-    signal: AbortSignal.timeout(15000),
-  });
-  if (!res.ok) throw new Error(`AML respondeu ${res.status}`);
-  const html = await res.text();
-
+  // Ano actual e seguinte, para apanhar em Dezembro o que já está marcado para Janeiro
   const urls = new Set<string>();
-  const re = /href="(https:\/\/www\.aml\.pt\/agenda\/[a-z0-9-]+\/)"/gi;
-  let m: RegExpExecArray | null;
-  while ((m = re.exec(html)) !== null) {
-    const u = m[1];
-    if (!u.includes('?') && !u.includes('feed')) urls.add(u);
+  const currentYear = new Date().getFullYear();
+  for (const year of [currentYear, currentYear + 1]) {
+    const res = await fetch(`https://www.aml.pt/agenda/?ano=${year}&municipios[]=barreiro`, {
+      signal: AbortSignal.timeout(15000),
+    });
+    if (!res.ok) {
+      if (year === currentYear) throw new Error(`AML respondeu ${res.status}`);
+      console.log(`  ⚠ Sem agenda para ${year} (${res.status})`);
+      continue;
+    }
+    const html = await res.text();
+
+    const re = /href="(https:\/\/www\.aml\.pt\/agenda\/[a-z0-9-]+\/)"/gi;
+    let m: RegExpExecArray | null;
+    while ((m = re.exec(html)) !== null) {
+      const u = m[1];
+      if (!u.includes('?') && !u.includes('feed')) urls.add(u);
+    }
   }
 
   console.log(`📋 ${urls.size} URLs de eventos encontrados\n`);

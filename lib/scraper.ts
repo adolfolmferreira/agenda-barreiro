@@ -54,12 +54,41 @@ function parsePT(text: string): string | null {
   return mo ? `${m[3]}-${mo}-${m[1].padStart(2, '0')}` : null;
 }
 
-function parseShortPT(text: string): string | null {
+// Datas sem ano ("dia 7 de março"): escolhe o ano que deixa a data mais perto da
+// última actualização da página. Assumir o ano actual punha eventos de Dezembro
+// passado em Dezembro seguinte.
+export function inferYear(month: string, day: string, ref: Date): number {
+  const y = ref.getUTCFullYear();
+  const dist = (yr: number) => Math.abs(Date.UTC(yr, Number(month) - 1, Number(day)) - ref.getTime());
+  return [y - 1, y, y + 1].reduce((best, yr) => (dist(yr) < dist(best) ? yr : best));
+}
+
+// Data de referência da página: metadados, "Atualizado em", pasta da imagem ou hoje.
+export function pageRefDate(html: string, ogImg: string): Date {
+  const meta = (prop: string) =>
+    html.match(new RegExp(`property="article:${prop}"[^>]+content="([^"]+)"`, 'i'))?.[1]
+    || html.match(new RegExp(`content="([^"]+)"[^>]+property="article:${prop}"`, 'i'))?.[1];
+  const upd = html.match(/Atualizado em\s*(\d{2})-(\d{2})-(\d{4})/i);
+  const img = ogImg.match(/uploads\/(20\d{2})\/(\d{2})\//);
+  const candidates = [
+    meta('modified_time'),
+    meta('published_time'),
+    upd && `${upd[3]}-${upd[2]}-${upd[1]}`,
+    img && `${img[1]}-${img[2]}-15`,
+  ];
+  for (const c of candidates) {
+    const d = c ? new Date(c) : null;
+    if (d && !isNaN(d.getTime())) return d;
+  }
+  return new Date();
+}
+
+export function parseShortPT(text: string, ref: Date): string | null {
   const m = text.match(/(?:dia|manhã de|tarde de|noite de|próximo dia)\s+(\d{1,2})\s+(?:de\s+)?(\w+)/i);
   if (!m) return null;
   const k = m[2].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
   const mo = MP[k];
-  return mo ? `2026-${mo}-${m[1].padStart(2, '0')}` : null;
+  return mo ? `${inferYear(mo, m[1], ref)}-${mo}-${m[1].padStart(2, '0')}` : null;
 }
 
 function slug(t: string): string {
@@ -201,7 +230,7 @@ async function fetchEvent(url: string): Promise<Event | null> {
     const parsedOgDate = ogDates[0] ? parsePT(ogDates[0]) : null;
 
     // Priority 3: og:description short pattern — "dia 7 de março" (no year)
-    const shortOgDate = parseShortPT(ogDesc);
+    const shortOgDate = parseShortPT(ogDesc, pageRefDate(html, ogImg));
 
     // Priority 4: Content text (h1-to-footer, may include menu noise)
     const contentDates = contentText.match(/(\d{1,2}\s+(?:de\s+)?\w+\s+(?:de\s+)?\d{4})/gi) || [];
@@ -394,13 +423,14 @@ export async function scrapeEvents(): Promise<Event[]> {
   console.log('═══════════════════════════════════════\n');
 
   const allDiscovered = await discoverAllUrls();
+  const currentYear = new Date().getFullYear();
 
   const urls = allDiscovered.filter(u => {
     const path = new URL(u).pathname;
     const yearMatch = path.match(/20(\d{2})/);
     if (!yearMatch) return true;
     const yr = 2000 + parseInt(yearMatch[1]);
-    return yr >= 2025;
+    return yr >= currentYear - 1;
   });
 
   console.log(`\n📋 ${urls.length} URLs de eventos actuais (filtrados de ${allDiscovered.length})\n`);
@@ -411,7 +441,7 @@ export async function scrapeEvents(): Promise<Event[]> {
     const results = await Promise.all(batch.map(async url => {
       const ev = await fetchEvent(url);
       if (ev) {
-        const icon = ev.date >= '2026-01-01' ? '✓' : '⚠';
+        const icon = ev.date >= `${currentYear}-01-01` ? '✓' : '⚠';
         console.log(`  ${icon} ${ev.title.slice(0, 50)} (${ev.date})`);
       }
       return ev;
@@ -421,7 +451,7 @@ export async function scrapeEvents(): Promise<Event[]> {
 
   const filtered = events.filter(e => {
     const year = parseInt(e.date.slice(0, 4));
-    return year >= 2025 && year <= 2026;
+    return year >= currentYear - 1 && year <= currentYear + 1;
   });
 
   filtered.sort((a, b) => a.date.localeCompare(b.date));
@@ -444,10 +474,10 @@ export async function scrapeEvents(): Promise<Event[]> {
   console.log(`\n✅ ${unique.length} eventos únicos extraídos`);
   if (withToday > 0) console.log(`⚠ ${withToday} eventos com data de hoje (fallback)`);
 
-  const march = unique.filter(e => e.date.startsWith('2026-03'));
-  if (march.length > 0) {
-    console.log(`\n📅 Eventos de Março: ${march.length}`);
-    march.forEach(e => console.log(`  → ${e.date} ${e.title.slice(0, 50)}`));
+  const thisMonth = unique.filter(e => e.date.startsWith(today.slice(0, 7)));
+  if (thisMonth.length > 0) {
+    console.log(`\n📅 Eventos deste mês: ${thisMonth.length}`);
+    thisMonth.forEach(e => console.log(`  → ${e.date} ${e.title.slice(0, 50)}`));
   }
 
   return unique;
