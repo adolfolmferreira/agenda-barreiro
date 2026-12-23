@@ -111,6 +111,12 @@ export function fixRange(date: string, endDate?: string): { date: string; endDat
   return days <= 366 ? { date: endDate, endDate: date } : { date, endDate: undefined };
 }
 
+// Sem data de início, usa hoje; mas se o evento já acabou, usa o último dia conhecido.
+export function resolveDates(found: string | null, end: string | undefined, today: string) {
+  if (found) return fixRange(found, end);
+  return end && end < today ? { date: end, endDate: end } : { date: today, endDate: end };
+}
+
 function slug(t: string): string {
   return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
@@ -271,7 +277,7 @@ async function fetchEvent(url: string): Promise<Event | null> {
 
     // Priority 9: Today (last resort)
     const today = new Date().toISOString().slice(0, 10);
-    const foundDate = ldDate || parsedOgDate || shortOgDate || parsedContentDate || imgDate || imgShortDate || urlDate || headerDate || today;
+    const foundDate = ldDate || parsedOgDate || shortOgDate || parsedContentDate || imgDate || imgShortDate || urlDate || headerDate;
 
     // Try "até" pattern first for explicit end dates
     const ateMatch = contentText.match(/at[eé]\s+(\d{1,2}\s+(?:de\s+)?\w+\s+(?:de\s+)?\d{4})/i)
@@ -279,7 +285,7 @@ async function fetchEvent(url: string): Promise<Event | null> {
     const foundEnd = (ateMatch ? parsePT(ateMatch[1]) : null)
       || (contentDates[1] ? parsePT(contentDates[1]) : null)
       || fixLdDate(ld?.endDate);
-    const { date, endDate } = fixRange(foundDate, foundEnd);
+    const { date, endDate } = resolveDates(foundDate, foundEnd, today);
 
     // ─── Time ───────────────────────────────────────────────
     const timeM = contentText.match(/(\d{1,2})[hH:](\d{2})/) || ogDesc.match(/(\d{1,2})[hH:](\d{2})/);
