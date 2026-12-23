@@ -99,6 +99,14 @@ async function main() {
         : '';
       if (!title) continue;
 
+      // Date
+      const dateMatch = h.match(/class="post-date">([^<]+)/i);
+      const date = dateMatch ? parseDate(dateMatch[1]) : null;
+      if (!date) {
+        console.log(`  ⚠ Sem data: ${title.slice(0, 50)}`);
+        continue;
+      }
+
       // Check duplicate by slug and by first words + date
       const titleSlug = slug(title);
       const titleWords = title.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').split(/\s+/).slice(0, 3).join(' ');
@@ -120,14 +128,6 @@ async function main() {
       // Description
       const ogDesc = h.match(/og:description[^>]*content="([^"]*)"/i);
       const description = ogDesc ? decodeHtml(ogDesc[1]).trim() : '';
-
-      // Date
-      const dateMatch = h.match(/class="post-date">([^<]+)/i);
-      const date = dateMatch ? parseDate(dateMatch[1]) : null;
-      if (!date) {
-        console.log(`  ⚠ Sem data: ${title.slice(0, 50)}`);
-        continue;
-      }
 
       // Price
       const priceMatch = h.match(/<strong>Preço<\/strong><br>\s*<small><p>([^<]+)/i);
@@ -166,7 +166,7 @@ async function main() {
       existingSlugs.add(titleSlug);
       console.log(`  ✅ Novo: ${title.slice(0, 50)} (${date})`);
     } catch (e) {
-      console.log(`  ❌ Erro: ${url}`);
+      console.log(`  ❌ Erro: ${url}`, e);
     }
   }
 
