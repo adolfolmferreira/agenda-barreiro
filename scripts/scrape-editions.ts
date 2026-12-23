@@ -7,6 +7,7 @@ async function scrapeEditions() {
   const res = await fetch('https://www.cm-barreiro.pt/wp-json/wp/v2/posts?search=agenda+de+eventos+disponivel&per_page=20', {
     signal: AbortSignal.timeout(15000),
   });
+  if (!res.ok) throw new Error(`API da Câmara respondeu ${res.status}`);
   const posts = await res.json();
 
   const editions: { title: string; img: string; pdf: string; url: string; date: string }[] = [];
@@ -91,6 +92,8 @@ async function scrapeEditions() {
     if (e.title === 'natal / 2025') e.title = 'especial natal 2025';
   }
 
+  if (cleaned.length === 0) throw new Error('Nenhuma edição encontrada — data/editions.json não alterado');
+
   mkdirSync('data', { recursive: true });
   writeFileSync('data/editions.json', JSON.stringify(cleaned.slice(0, 12), null, 2));
   console.log(`\n✅ Saved ${Math.min(editions.length, 6)} editions to data/editions.json`);
@@ -105,4 +108,7 @@ function extractTitle(name: string): string {
   return name.replace(/Agenda de Eventos 2830|já disponível/gi, '').trim().toLowerCase();
 }
 
-scrapeEditions().catch(console.error);
+scrapeEditions().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

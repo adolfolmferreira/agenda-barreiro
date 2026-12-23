@@ -64,6 +64,7 @@ async function main() {
   const res = await fetch('https://www.aml.pt/agenda/?ano=2026&municipios[]=barreiro', {
     signal: AbortSignal.timeout(15000),
   });
+  if (!res.ok) throw new Error(`AML respondeu ${res.status}`);
   const html = await res.text();
 
   const urls = new Set<string>();
@@ -200,4 +201,7 @@ async function main() {
   console.log(`══════════════════════════════════════\n`);
 }
 
-main().catch(console.error);
+main().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});

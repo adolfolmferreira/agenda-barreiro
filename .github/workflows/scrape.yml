@@ -23,10 +23,14 @@ jobs:
       - run: npx playwright install chromium --with-deps
 
       - name: Scrape events
+        id: camara
+        continue-on-error: true
         run: npx tsx scripts/scrape.ts
         timeout-minutes: 15
 
       - name: Scrape editions
+        id: edicoes
+        continue-on-error: true
         run: npx tsx scripts/scrape-editions.ts
         timeout-minutes: 3
 
@@ -44,6 +48,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Scrape Viral Agenda
+        id: viral
+        continue-on-error: true
         run: npx tsx scripts/scrape-viral.ts
         timeout-minutes: 3
 
@@ -61,6 +67,8 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Scrape AML
+        id: aml
+        continue-on-error: true
         run: npx tsx scripts/scrape-aml.ts
         timeout-minutes: 3
 
@@ -79,3 +87,19 @@ jobs:
 
       - name: Trigger Netlify Deploy
         run: curl -s -X POST "https://api.netlify.com/build_hooks/69afe8f721e75f7c8c60c7be"
+
+      # Uma fonte que falha não impede as outras, mas a execução fica a vermelho
+      - name: Report failed sources
+        run: |
+          failed=0
+          check() {
+            if [ "$2" != "success" ]; then
+              echo "::error::Falhou a recolha: $1"
+              failed=1
+            fi
+          }
+          check "Câmara Municipal" "${{ steps.camara.outcome }}"
+          check "Edições Agenda 2830" "${{ steps.edicoes.outcome }}"
+          check "Viral Agenda" "${{ steps.viral.outcome }}"
+          check "AML" "${{ steps.aml.outcome }}"
+          exit $failed

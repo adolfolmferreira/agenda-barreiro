@@ -7,6 +7,7 @@ async function scrapeCinema() {
   const pageRes = await fetch('https://castellolopescinemas.pt/barra-shopping-barreiro/', {
     signal: AbortSignal.timeout(15000),
   });
+  if (!pageRes.ok) throw new Error(`Castello Lopes respondeu ${pageRes.status}`);
   const pageHtml = await pageRes.text();
 
   const dates: string[] = [];
@@ -64,9 +65,14 @@ async function scrapeCinema() {
     console.log(`  ✅ ${f.title} (${f.genre})`);
   }
 
+  if (films.length === 0) throw new Error('Nenhum filme encontrado — data/cinema.json não alterado');
+
   mkdirSync('data', { recursive: true });
   writeFileSync('data/cinema.json', JSON.stringify(films, null, 2));
   console.log(`\n💾 ${films.length} filmes em exibição guardados em data/cinema.json`);
 }
 
-scrapeCinema().catch(console.error);
+scrapeCinema().catch((err) => {
+  console.error(err);
+  process.exit(1);
+});
