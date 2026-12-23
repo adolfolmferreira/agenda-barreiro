@@ -23,7 +23,7 @@ export default function PrivacidadePage() {
 
         <h3>Dados pessoais</h3>
         <p>
-          A Agenda B não recolhe, armazena ou processa dados pessoais dos seus utilizadores.
+          A Agenda B não guarda dados pessoais dos seus utilizadores.
           Não existem formulários de registo, áreas de login ou funcionalidades que requeiram a introdução de dados pessoais.
         </p>
 
@@ -45,6 +45,7 @@ export default function PrivacidadePage() {
         </p>
         <p>
           <strong>_fbp</strong> — Cookie do Meta Pixel (Facebook) utilizado para fins de análise de tráfego.
+          Quando activo, envia à Meta dados sobre a visita, como as páginas vistas.
           Duração: 90 dias. Este cookie só é activado após o consentimento do utilizador.
         </p>
 
@@ -56,20 +57,24 @@ export default function PrivacidadePage() {
 
         <h3>Partilha de dados</h3>
         <p>
-          Não partilhamos quaisquer dados com terceiros, excepto os dados anónimos de tráfego enviados ao Google Analytics
-          (apenas se o utilizador tiver dado consentimento).
+          Se aceitar os cookies analíticos, são enviados dados sobre a sua visita ao Google (Google Analytics)
+          e à Meta (Meta Pixel). Se os rejeitar, nenhum destes serviços é carregado.
+        </p>
+        <p>
+          O mapa nas páginas de evento (Google Maps) e o tipo de letra do site (Google Fonts) são carregados
+          a partir de servidores da Google, que recebe por isso dados técnicos, como o endereço IP.
         </p>
 
         <h3>Direitos do utilizador</h3>
         <p>
           Ao abrigo do RGPD, tem o direito de aceder, rectificar ou apagar os seus dados pessoais.
-          Como não recolhemos dados pessoais, estes direitos aplicam-se apenas aos cookies analíticos,
+          Neste site, estes direitos dizem respeito sobretudo aos dados recolhidos através dos cookies analíticos,
           que pode recusar ou eliminar a qualquer momento.
         </p>
 
         <h3>Alterações a esta política</h3>
         <p>
-          Esta política pode ser actualizada pontualmente. A última actualização foi em Março de 2026.
+          Esta política pode ser actualizada pontualmente. A última actualização foi em Dezembro de 2026.
         </p>
       </div>
     </div>

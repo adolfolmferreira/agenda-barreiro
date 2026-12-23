@@ -27,9 +27,13 @@ export default function CookieConsent() {
     document.cookie = 'cookie_consent=rejected; path=/; max-age=15552000; Secure; SameSite=Lax';
     setConsent('rejected');
     setShowBanner(false);
-    // Remove existing GA cookies
-    document.cookie = '_ga=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT';
-    document.cookie = '_ga_QECRTJC5LH=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT';
+    // Remove os cookies do Google Analytics e do Meta Pixel, que ficam no domínio principal
+    const domain = window.location.hostname.replace(/^www\./, '');
+    for (const name of ['_ga', '_ga_QECRTJC5LH', '_fbp']) {
+      const expired = `${name}=; path=/; expires=Thu, 01 Jan 1970 00:00:00 GMT`;
+      document.cookie = expired;
+      document.cookie = `${expired}; domain=.${domain}`;
+    }
   };
 
   return (
@@ -69,7 +73,7 @@ export default function CookieConsent() {
         <div className="cookie-banner">
           <div className="cookie-banner-content">
             <p>
-              Utilizamos cookies para análise de tráfego. Ao aceitar, concorda com a utilização de cookies analíticos.
+              Utilizamos cookies do Google Analytics e do Meta Pixel (Facebook) para análise de tráfego. Só são activados se aceitar.
               <a href="/privacidade" className="cookie-banner-link">Saber mais</a>
             </p>
             <div className="cookie-banner-actions">
