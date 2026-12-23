@@ -7626,6 +7626,23 @@
     "scrapedAt": "2026-12-23T15:03:44.811Z"
   },
   {
+    "id": "espetaculo-de-natal-os-guardioes-do-natal",
+    "title": "Espetáculo de Natal “Os Guardiões do Natal”",
+    "date": "2026-12-05",
+    "endDate": "",
+    "time": "",
+    "location": "Auditório Municipal Augusto Cabrita",
+    "category": "Outro",
+    "description": "Durante a Gala das Bengalas de Ouro, algo inesperado acontece: o Pai Natal desaparece. Perante o perigo, ressurge uma antiga lenda, quando o Natal corre",
+    "descriptionFull": "Durante a Gala das Bengalas de Ouro, algo inesperado acontece: o Pai Natal desaparece. Perante o perigo, ressurge uma antiga lenda, quando o Natal corre",
+    "imageUrl": "https://www.aml.pt/wp-content/uploads/2026/11/Os-Guardioes-de-Natal.jpg",
+    "price": "5 Euros (plateia e frisas)",
+    "source": "aml",
+    "sourceUrl": "https://www.aml.pt/agenda/espetaculo-de-natal-os-guardioes-do-natal/",
+    "featured": false,
+    "hidden": true
+  },
+  {
     "id": "festa-mundial-da-animacao-3",
     "title": "Festa Mundial da Animação",
     "category": "Cinema",
@@ -7741,6 +7758,23 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/SEO.png",
     "source": "cm-barreiro.pt",
     "scrapedAt": "2026-12-23T15:03:38.375Z"
+  },
+  {
+    "id": "diy-quem-deixou-presentes-para-ultima-hora",
+    "title": "DIY quem deixou presentes para última hora",
+    "date": "2026-12-12",
+    "endDate": "",
+    "time": "",
+    "location": "Mercado 1º de Maio",
+    "category": "Outro",
+    "description": "Os dois workshops \"DIY - Do It Yourself\", são organizados em parceira com a “A Arte de Fazer”.",
+    "descriptionFull": "Os dois workshops \"DIY - Do It Yourself\", são organizados em parceira com a “A Arte de Fazer”.",
+    "imageUrl": "https://www.aml.pt/wp-content/uploads/2026/12/DIY-Natal-Barreiro_aml.jpg",
+    "price": "10 Euros",
+    "source": "aml",
+    "sourceUrl": "https://www.aml.pt/agenda/diy-quem-deixou-presentes-para-ultima-hora/",
+    "featured": false,
+    "hidden": true
   },
   {
     "id": "1o-festival-de-bebes-epoca-2026-2027",
