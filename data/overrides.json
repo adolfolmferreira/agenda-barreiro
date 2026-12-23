@@ -450,5 +450,72 @@
   },
   "Formigas, superpoderes em miniatura": {
     "hidden": true
+  },
+  "Barreiro Blues Sessions convida Doug Macleod": {
+    "date": "2026-11-07",
+    "location": "Casa da Cidadania do Barreiro"
+  },
+  "Circuito de Torneios de Xadrez do Barreiro 2027": {
+    "location": "Vários locais do Barreiro"
+  },
+  "PeddyApp de 4 de janeiro a 4 de maio de 2027": {
+    "date": "2027-01-04",
+    "endDate": "2027-05-04",
+    "price": ""
+  },
+  "Gala do Desporto 2025": {
+    "date": "2025-11-29",
+    "endDate": "2025-11-29"
+  },
+  "Fotografia no Barreiro 2026": {
+    "location": "Auditório Municipal Augusto Cabrita"
+  },
+  "Mercado de Natal": {
+    "location": "Mercado Municipal 1º de Maio"
+  },
+  "Apresentação de livro “Sons da Terra e do Mar”": {
+    "location": "Biblioteca Municipal do Barreiro"
+  },
+  "Pequenos Gigantes": {
+    "location": "Mata Nacional da Machada"
+  },
+  "Corta-Mato Distrital da Península de Setúbal | Desporto Escolar": {
+    "location": "Mata Nacional da Machada"
+  },
+  "Natal em espiral": {
+    "location": "Biblioteca Municipal do Barreiro"
+  },
+  "Onde se esconde o Natal?": {
+    "location": "Auditório Municipal Augusto Cabrita"
+  },
+  "Apresentação do livro Renascido das trevas de M. Nogueira": {
+    "location": "Biblioteca Municipal do Barreiro"
+  },
+  "Concerto de Órgão e Flauta Barroca": {
+    "location": "Igreja de Nossa Senhora do Rosário"
+  },
+  "Apresentação Barreiro Capital Portuguesa da Cultura 2028": {
+    "location": "Casa da Cidadania do Barreiro"
+  },
+  "Missão Floresta": {
+    "location": "Centro de Educação Ambiental da Mata da Machada"
+  },
+  "As Quatro Estações da Machada – Outono": {
+    "location": "Centro de Educação Ambiental da Mata da Machada"
+  },
+  "Movimento ao Centro: Demonstração de Modalidades do Luso Futebol Clube": {
+    "location": "Barra Shopping"
+  },
+  "9ª Corrida de São Martinho do Circuito de Atletismo do Barreiro 2026/2027": {
+    "location": "Sede do GDR Verderena"
+  },
+  "Campeonato Regional Marcha Atlética": {
+    "location": "Avenida do Parque da Cidade"
+  },
+  "DIY quem deixou presentes para última hora": {
+    "hidden": true
+  },
+  "Espetáculo de Natal “Os Guardiões do Natal”": {
+    "hidden": true
   }
 }
