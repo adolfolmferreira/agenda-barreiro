@@ -34,6 +34,19 @@ jobs:
         run: npx tsx scripts/scrape-editions.ts
         timeout-minutes: 3
 
+      - name: Scrape Viral Agenda
+        id: viral
+        continue-on-error: true
+        run: npx tsx scripts/scrape-viral.ts
+        timeout-minutes: 3
+
+      - name: Scrape AML
+        id: aml
+        continue-on-error: true
+        run: npx tsx scripts/scrape-aml.ts
+        timeout-minutes: 3
+
+      # Um só commit por recolha: a Netlify publica a cada push em main
       - name: Commit & Push
         run: |
           git config user.name "github-actions[bot]"
@@ -46,47 +59,6 @@ jobs:
           )
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Scrape Viral Agenda
-        id: viral
-        continue-on-error: true
-        run: npx tsx scripts/scrape-viral.ts
-        timeout-minutes: 3
-
-      - name: Commit Viral events
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/events.json data/editions.json
-          git diff --staged --quiet || (
-            git commit -m "🔄 Viral Agenda events updated"
-            git pull --rebase || true
-            git push
-          )
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Scrape AML
-        id: aml
-        continue-on-error: true
-        run: npx tsx scripts/scrape-aml.ts
-        timeout-minutes: 3
-
-      - name: Commit AML events
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/events.json data/editions.json
-          git diff --staged --quiet || (
-            git commit -m "🔄 AML events updated"
-            git pull --rebase || true
-            git push
-          )
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-      - name: Trigger Netlify Deploy
-        run: curl -s -X POST "https://api.netlify.com/build_hooks/69afe8f721e75f7c8c60c7be"
 
       # Uma fonte que falha não impede as outras, mas a execução fica a vermelho
       - name: Report failed sources
