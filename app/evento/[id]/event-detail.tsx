@@ -83,6 +83,10 @@ export default function EventDetail({ event }: { event: Event | null }) {
   const ev = event;
   const loc = ev.location ? cleanLoc(decodeHtml(ev.location)) : '';
 
+  const isFree = /gratuit|entrada livre/i.test(ev.price || '');
+  // Primeiro valor em euros, com ponto decimal ("7,50€" → "7.50")
+  const amount = (ev.price || '').match(/(\d+(?:[.,]\d{1,2})?)\s*(?:€|euros?)/i)?.[1].replace(',', '.');
+
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Event',
@@ -114,9 +118,12 @@ export default function EventDetail({ event }: { event: Event | null }) {
     },
     eventStatus: 'https://schema.org/EventScheduled',
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
-    ...(ev.price && ev.price !== 'Gratuito'
-      ? { offers: { '@type': 'Offer', price: ev.price.replace(/[^0-9.,]/g, ''), priceCurrency: 'EUR', availability: 'https://schema.org/InStock' } }
-      : { offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', availability: 'https://schema.org/InStock', isAccessibleForFree: true } }
+    // Sem preço conhecido não há `offers`: indicar 0 diria ao Google que é gratuito
+    ...(isFree
+      ? { offers: { '@type': 'Offer', price: '0', priceCurrency: 'EUR', availability: 'https://schema.org/InStock', isAccessibleForFree: true } }
+      : amount
+      ? { offers: { '@type': 'Offer', price: amount, priceCurrency: 'EUR', availability: 'https://schema.org/InStock' } }
+      : {}
     ),
   };
 
@@ -156,7 +163,7 @@ export default function EventDetail({ event }: { event: Event | null }) {
           )}
           <div className="tsl-detail-meta-item">
             <span className="tsl-detail-meta-label">Preço</span>
-            <span>{ev.price ? decodeHtml(ev.price) : 'Gratuito'}</span>
+            <span>{ev.price ? decodeHtml(ev.price) : 'Preço não indicado'}</span>
           </div>
 
 
