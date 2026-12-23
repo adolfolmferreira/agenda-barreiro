@@ -7,9 +7,9 @@ import type { Event } from "../components/types";
 import {
   fmtRange,
   cleanLoc,
-  mk,
   mkLabel,
-  MO_FULL,
+  lastDay,
+  eventMonths,
 } from "../components/helpers";
 
 export default function AgendaClient({ events }: { events: Event[] }) {
@@ -34,29 +34,28 @@ export default function AgendaClient({ events }: { events: Event[] }) {
     return ["Todos os Eventos", ...Array.from(s).sort()];
   }, [events]);
 
-  const maxMonth = useMemo(() => {
-    const d = new Date();
-    d.setMonth(d.getMonth() + 3);
-    return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`;
+  // A agenda mostra o ano actual e o que já estiver marcado para o seguinte.
+  // Os filtros de mês vão até 3 meses à frente.
+  const { yearStart, firstMonth, maxMonth } = useMemo(() => {
+    const now = new Date();
+    const d = new Date(now.getFullYear(), now.getMonth() + 3, 1);
+    return {
+      yearStart: `${now.getFullYear()}-01-01`,
+      firstMonth: `${now.getFullYear()}-01`,
+      maxMonth: `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}`,
+    };
   }, []);
 
   const months = useMemo(() => {
     const s = new Set<string>();
     for (const e of events) {
-      if ((e.endDate || e.date) < "2026-01-01") continue;
-      const start = e.date < "2026-01-01" ? "2026-01" : mk(e.date);
-      const end = e.endDate ? mk(e.endDate) : start;
-      const cappedEnd = end > maxMonth ? maxMonth : end;
-      let cur = start;
-      while (cur <= cappedEnd && cur <= "2026-12") {
-        s.add(cur);
-        const [y, m] = cur.split("-").map(Number);
-        const next = m === 12 ? `${y+1}-01` : `${y}-${String(m+1).padStart(2,"0")}`;
-        cur = next;
+      if (lastDay(e) < yearStart) continue;
+      for (const m of eventMonths(e, firstMonth, maxMonth)) {
+        if (m <= maxMonth) s.add(m);
       }
     }
     return ["Todos os Meses", ...Array.from(s).sort().reverse()];
-  }, [events]);
+  }, [events, yearStart, firstMonth, maxMonth]);
 
   useEffect(() => {
     if (!monsInitialized && months.length > 1) {
@@ -65,59 +64,36 @@ export default function AgendaClient({ events }: { events: Event[] }) {
     }
   }, [months, monsInitialized, currentMonth]);
 
-  const hero = useMemo(() => {
-    const upcoming = events
-      .filter((e) => (e.endDate || e.date) >= "2026-01-01" && e.imageUrl)
-      .sort((a, b) => a.date.localeCompare(b.date));
-    return upcoming.find((e) => e.featured) || upcoming[0] || null;
-  }, [events]);
-
   const filtered = useMemo(() => {
-    let list = events.filter(
-      (e) => (e.endDate || e.date) >= "2026-01-01" && e.date <= "2026-06-30",
-    );
+    let list = events.filter((e) => lastDay(e) >= yearStart);
     if (selCats.size > 0)
       list = list.filter((e) => selCats.has(e.category));
     if (selMons.size > 0) {
       const allMonths = months.filter(m => m !== 'Todos os Meses');
       const allSelected = selMons.size === allMonths.length;
       if (!allSelected) {
-        list = list.filter((e) => {
-          const start = e.date < "2026-01-01" ? "2026-01" : mk(e.date);
-          const end = e.endDate ? mk(e.endDate) : start;
-          let cur = start;
-          while (cur <= end && cur <= "2026-12") {
-            if (selMons.has(cur)) return true;
-            const [y, m] = cur.split("-").map(Number);
-            cur = m === 12 ? `${y+1}-01` : `${y}-${String(m+1).padStart(2,"0")}`;
-          }
-          return false;
-        });
+        list = list.filter((e) =>
+          eventMonths(e, firstMonth, maxMonth).some((m) => selMons.has(m)),
+        );
       }
     }
-    if (hero) list = list.filter((e) => e.id !== hero.id);
     list.sort((a, b) => b.date.localeCompare(a.date));
     return list;
-  }, [events, selCats, selMons, months, hero]);
+  }, [events, selCats, selMons, months, yearStart, firstMonth, maxMonth]);
 
   const grouped = useMemo(() => {
     const map = new Map<string, Event[]>();
     for (const ev of filtered) {
-      const start = ev.date < "2026-01-01" ? "2026-01" : mk(ev.date);
-      const end = ev.endDate ? mk(ev.endDate) : start;
-      let cur = start;
-      while (cur <= end && cur <= "2026-12") {
+      for (const m of eventMonths(ev, firstMonth, maxMonth)) {
         // Only add to months that are selected (or all if none selected)
-        if (selMons.size === 0 || selMons.has(cur)) {
-          if (!map.has(cur)) map.set(cur, []);
-          map.get(cur)!.push(ev);
+        if (selMons.size === 0 || selMons.has(m)) {
+          if (!map.has(m)) map.set(m, []);
+          map.get(m)!.push(ev);
         }
-        const [y, m] = cur.split("-").map(Number);
-        cur = m === 12 ? `${y+1}-01` : `${y}-${String(m+1).padStart(2,"0")}`;
       }
     }
     return Array.from(map.entries()).sort((a, b) => b[0].localeCompare(a[0]));
-  }, [filtered, selMons]);
+  }, [filtered, selMons, firstMonth, maxMonth]);
 
   return (
     <>
