@@ -2210,7 +2210,7 @@
     "organizer": "CMB\\n\\n\",\"label\":\"Adicionar ao calend\\u00e1rio\",\"opti",
     "contacts": "930586008 · 941307851",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:30.158Z"
+    "scrapedAt": "2026-12-23T13:50:45.162Z"
   },
   {
     "id": "ivandro-concerto-do-25-de-abril",
@@ -4050,6 +4050,23 @@
     "featured": false
   },
   {
+    "id": "188433",
+    "title": "Apresentação do Dicionário Genealógico e Enciclopédico das Famílias do Concelho do Barreiro",
+    "category": "Leitura",
+    "date": "2026-06-13",
+    "endDate": "2026-06-13",
+    "time": "16:00",
+    "location": "Biblioteca Municipal do Barreiro",
+    "price": "Gratuito",
+    "description": "13 junho | 16h00 Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas",
+    "descriptionFull": "13 junho | 16h00 Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas\n\nApresentação do Dicionário Genealógico e Enciclopédico das Famílias do Concelho do Barreiro, Volume I, Freguesias do Lavradio e Telha (1606 a 1910), de João Naia da Silva\n\nOradores: Nuno Campos Inácio, escritor, editor e genealogista, e Fernando da Motta, historiador.\n\nJoão Naia da Silva (Barreiro, 2 de junho de 1996) é Mestre em Conservação e Restauro pela Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa e frequenta atualmente a licenciatura em História na Universidade Aberta. É genealogista, membro da Associação Portuguesa de Genealogia desde setembro de 2024 e tem-se dedicado, desde 2021, ao estudo das famílias do concelho do Barreiro, com particular incidência nas freguesias de Coina, Lavradio, Palhais e Telha. Entre 2017 e 2021, exerceu funções como deputado da Assembleia Municipal do Barreiro. Desde 2023, integra o conselho diretivo da Associação Coral TAB. É também colaborador regular do jornal online Rostos, onde assina uma coluna de opinião.\n\n“Uma obra que se considera um exaustivo trabalho de investigação, recolha, tratamento e sistematização de dados e informações, e que permite facilitar a procura da ancestralidade de todos os que descendem do concelho do Barreiro, em especial, neste volume, das freguesias do Lavradio e da Telha. Reúne, neste volume, os mais de 10.000 indivíduos que nasceram, casaram, faleceram ou simplesmente passaram pelas respetivas freguesias do Lavradio e da Telha durante pouco mais de três séculos (1606 a 1910). Procura, desta forma, ser uma obra de referência para estudiosos, investigadores, famílias e curiosos, não apenas no domínio do interesse e da investigação genealógica local, mas também nas áreas da história, da demografia e da análise sociocultural do concelho.”\n\nPúblico em geral Gratuito Org.: CMBCâmara Municipal do Barreiro e Autor",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/188433/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/05/1920x650-apresentacao-de-livro_Joao-Naia-da-Silva.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro e Autor anterior even",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-10-19T22:04:56.713Z"
+  },
+  {
     "id": "piratas-ao-sol-com-the-beatles",
     "title": "Piratas ao Sol com The Beatles",
     "category": "Workshop",
@@ -4397,24 +4414,6 @@
     "featured": false
   },
   {
-    "id": "jazz-no-parque-2026",
-    "title": "Jazz no Parque 2026",
-    "category": "Música",
-    "date": "2026-06-28",
-    "endDate": "2026-06-28",
-    "time": "22:00",
-    "location": "é que",
-    "price": "",
-    "description": "O Jazz no Parque está de volta! 26, 27 e 28 junho de 2026, no Parque da Cidade. Entrada gratuita.",
-    "descriptionFull": "O Jazz no Parque está de volta! 26, 27 e 28 junho de 2026, no Parque da Cidade. Entrada gratuita.\n\n26 junho 22h00 | João Barradas Trio + Peter Evans João Barradas é um dos acordeonistas mais criativos da Europa, destacando-se entre a música clássica e a improvisação.\n\n23h00 | Emma Rawicz – INKYRA Emma Rawicz é uma saxofonista e compositora britânica emergente, formada na Royal Academy of Music.\n\n27 junho 18h00 | Ensemble Jazz Alumni EJB O Ensemble EJB, formado por alunos da Escola de Jazz do Barreiro, apresenta-se no Festival Jazz no Parque como um projeto vibrante.\n\n19h30 | Colin Vallon Trio Colin Vallon é um pianista suíço nascido em Lausanne, reconhecido pela sensibilidade lírica e por texturas subtis.\n\n22h00 | Louis Sclavis “INDIA” O projeto India de Louis Sclavis é uma viagem musical imaginária inspirada pela Índia.\n\n23h30 | Mark Guilliana Trio Mark Guiliana é um dos bateristas mais influentes, conhecido pela fusão entre jazz acústico e música eletrónica.\n\n28 junho 18h00 | Ensemble da Academia de Jazz – Os Franceses Formado em 2021, este agrupamento é o resultado da simbiose de alunos e professores da Academia de Jazz – Os Franceses.\n\n19h30 | VEIA A que soam dois talentos tão distintos juntos? Onde é que as diferenças se tornam essenciais ao Equilíbrio?\n\n21h30 | Carlos Barretto – LOKOMOTIV O grupo Lokomotiv têm-se destacado pela sua enorme flexibilidade estética.\n\n23h00 | Émile Parisien Juntos há cerca de duas décadas, os músicos deste quarteto mantêm uma interação intensa e uma sonoridade coletiva.\n\nOrg.: CMBCâmara Municipal do Barreiro",
-    "sourceUrl": "https://www.cm-barreiro.pt/eventos/jazz-no-parque-2026/",
-    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/05/Agenda-regional.jpg",
-    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
-    "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:04:29.563Z",
-    "hidden": true
-  },
-  {
     "id": "dia-da-cidade-cerimonia-barreiro-reconhecido-2026",
     "title": "Dia da Cidade com Cerimónia Barreiro Reconhecido 2026",
     "category": "Comunidade",
@@ -4459,24 +4458,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/machada-em-alerta-2026-com-inscricoes-ja-abertas/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/05/SEO-1.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:33.385Z"
-  },
-  {
-    "id": "formigas-superpoderes-em-miniatura",
-    "title": "Formigas, superpoderes em miniatura",
-    "category": "Comunidade",
-    "date": "2026-07-01",
-    "time": "09:00",
-    "location": "do Barreiro",
-    "price": "",
-    "description": "Na manhã de 7 de março, pelas 09h00, venha explorar o mundo fascinante das formigas com o mirmecólogo Eduardo Sequeira, da Mirmex, no Centro de Educação Ambiental da Mata da Machada e Sapal do Coina.",
-    "descriptionFull": "Na manhã de 7 de março, pelas 09h00, venha explorar o mundo fascinante das formigas com o mirmecólogo Eduardo Sequeira, da Mirmex, no Centro de Educação Ambiental da Mata da Machada e Sapal do Coina.\n\nInserida na Agenda de Primavera, a oficina “Formigas – Superpoderes em Miniatura” vai mostrar como estes pequenos insetos têm superpoderes que os tornam essenciais para o ecossistema. Conheça o comportamento das formigas, os seus incríveis sistemas de comunicação e as suas surpreendentes habilidades, tudo de forma divertida e interativa.\n\nA atividade é destinada maiores de 6 anos e promete ser uma verdadeira aventura no coração da natureza. Não perca a oportunidade de ver o mundo das formigas de uma maneira totalmente nova!\n\nAs inscrições nas ações Reserva na Primavera são gratuitas, mas obrigatórias, e podem ser feitas através da Linha Verde 800 912 070.\n\nA primavera está a chegar à Reserva natural Local do Barreiro. Venha celebrar a estação com atividades ao ar livre e descubra a beleza e a vida que florescem neste espaço único. Reserve já o seu lugar!",
-    "sourceUrl": "https://www.cm-barreiro.pt/eventos/formigas-superpoderes-em-miniatura/",
-    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/02/SEO.png",
-    "contacts": "973920605 · 257953166",
-    "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-07-01T19:57:47.772Z",
-    "hidden": true
+    "scrapedAt": "2026-12-23T13:50:47.462Z"
   },
   {
     "id": "inauguracao-da-exposicao-de-trabalhos-de-artes-visuais-da-utib",
@@ -4594,7 +4576,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro Consulte aqui +INFO s",
     "contacts": "291906113",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:33.797Z"
+    "scrapedAt": "2026-12-23T13:50:48.249Z"
   },
   {
     "id": "aulas-de-chi-kung-tivo2830-julho-agosto-2026",
@@ -4612,7 +4594,7 @@
     "organizer": "Aureagym – Associação Desporti",
     "contacts": "291906113",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:58.877Z"
+    "scrapedAt": "2026-12-23T13:51:11.250Z"
   },
   {
     "id": "campos-de-ferias-da-mata-da-machada-2026",
@@ -4628,7 +4610,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/campos-de-ferias-da-mata-da-machada-2026/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/06/SEO-1.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:37.327Z"
+    "scrapedAt": "2026-12-23T13:50:52.869Z"
   },
   {
     "id": "portugal-vs-espanha-no-mercado-1o-de-maio",
@@ -4661,7 +4643,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro +Info sobre o Program",
     "contacts": "939135831",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:40.017Z"
+    "scrapedAt": "2026-12-23T13:50:52.741Z"
   },
   {
     "id": "cerimonia-icar-do-mastro-das-festas-do-barreiro",
@@ -4793,7 +4775,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2024/01/logo_ativo2830_thumb1920x650.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro Consulte aqui +INFO s",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:04:07.675Z"
+    "scrapedAt": "2026-12-23T13:51:19.102Z"
   },
   {
     "id": "sunset-com-dj-gomez-e-dj-tonas",
@@ -4909,7 +4891,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2025/10/logo_ativo2830_thumb1920x650.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro Parceria: Gasoline AC",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:45.834Z"
+    "scrapedAt": "2026-12-23T13:50:57.475Z"
   },
   {
     "id": "visita-guiada-a-coina-historica-5",
@@ -5023,7 +5005,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "contacts": "212 068 287 · 212 068 287",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:04:10.483Z"
+    "scrapedAt": "2026-12-23T13:51:21.491Z"
   },
   {
     "id": "1833962-pada-58-exhibition-open-studios",
@@ -5056,7 +5038,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/1920x650-Site-Destaque-SEO-3.jpg",
     "contacts": "212 068 287 · 212 068 535",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:33.779Z"
+    "scrapedAt": "2026-12-23T13:50:50.502Z"
   },
   {
     "id": "passeios-gratuitos-na-muleta-alvaro-velho-2",
@@ -5073,7 +5055,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/1920x650_Thumbnail-SEO_gratis.jpg",
     "contacts": "212 068 287 · 212 068 535 · 212 068 287",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:36.528Z"
+    "scrapedAt": "2026-12-23T13:50:50.507Z"
   },
   {
     "id": "visita-guiada-ao-centro-de-interpretacao-do-campo-arqueologico-da-mata-da-machad",
@@ -5090,7 +5072,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "contacts": "212 068 287 · 212 068 287",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:04:07.578Z"
+    "scrapedAt": "2026-12-23T13:51:18.672Z"
   },
   {
     "id": "hora-do-conto-com-pozinhos-de-perlimpimpim-do-inicio-ao-fim-3",
@@ -5106,7 +5088,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/Hora-do-Conto-PRAIA-CMB_1920x650px-Site-SEO.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:04:07.511Z"
+    "scrapedAt": "2026-12-23T13:51:22.778Z"
   },
   {
     "id": "1835818-visita-campo-arqueologico-da-mata-da-machada",
@@ -5140,7 +5122,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro Festas do Barreiro 20",
     "contacts": "250540797",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:42.847Z"
+    "scrapedAt": "2026-12-23T13:50:55.108Z"
   },
   {
     "id": "animacao-no-palco-dos-bares-nas-festas-do-barreiro",
@@ -5156,7 +5138,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/1920x650px_SEO_Bares.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:42.944Z"
+    "scrapedAt": "2026-12-23T13:50:55.242Z"
   },
   {
     "id": "concertos-no-moto-clube-do-barreiro",
@@ -5171,7 +5153,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/concertos-no-moto-clube-do-barreiro/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/1920x650px_SEO_MotoClube.jpg",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:51.050Z"
+    "scrapedAt": "2026-12-23T13:51:03.113Z"
   },
   {
     "id": "desfile-do-movimento-associativo-3",
@@ -5187,7 +5169,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_desfileMA_FB26.png",
     "organizer": "anizado pela Câmara Municipal do Barreiro, c",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:04:04.579Z"
+    "scrapedAt": "2026-12-23T13:51:16.154Z"
   },
   {
     "id": "sereias-silvino-branca-caroline-letho",
@@ -5204,7 +5186,7 @@
     "organizer": "Associações ADAO, Gasoline, Hey, Pac",
     "contacts": "283599476",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:04:04.538Z"
+    "scrapedAt": "2026-12-23T13:51:18.809Z"
   },
   {
     "id": "concertos-palco-da-juventude-2026",
@@ -5287,7 +5269,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_FB26-2.png",
     "contacts": "282951328 · 219758336",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:04:01.854Z"
+    "scrapedAt": "2026-12-23T13:51:13.549Z"
   },
   {
     "id": "800-gondomar-tixa-party-smith",
@@ -5304,7 +5286,7 @@
     "organizer": "Associações ADAO, Gasoline, Hey, Pac",
     "contacts": "276806658",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:59.042Z"
+    "scrapedAt": "2026-12-23T13:51:13.670Z"
   },
   {
     "id": "procissao-terrestre-e-maritima-em-honra-de-nossa-senhora-do-rosario-2026",
@@ -5320,7 +5302,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_procissao_FB26.png",
     "contacts": "200371704",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:59.045Z"
+    "scrapedAt": "2026-12-23T13:51:16.019Z"
   },
   {
     "id": "1835822-procissao-em-honra-de-nossa-senhora-do-rosario-nas-festas-do-barreiro-20",
@@ -5352,7 +5334,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_FB26-2.png",
     "contacts": "905511005",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:58.911Z"
+    "scrapedAt": "2026-12-23T13:51:10.876Z"
   },
   {
     "id": "iguanas-evaya-dj-music",
@@ -5369,7 +5351,7 @@
     "organizer": "Associações ADAO, Gasoline, Hey, Pac",
     "contacts": "276735034",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:58.781Z"
+    "scrapedAt": "2026-12-23T13:51:13.623Z"
   },
   {
     "id": "concerto-irina-barros",
@@ -5384,7 +5366,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-irina-barros/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_FB26-2.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:55.916Z"
+    "scrapedAt": "2026-12-23T13:51:08.257Z"
   },
   {
     "id": "minguito-pafronta",
@@ -5401,7 +5383,7 @@
     "organizer": "Associações ADAO, Gasoline, Hey, Pac",
     "contacts": "279588192",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:55.975Z"
+    "scrapedAt": "2026-12-23T13:51:10.911Z"
   },
   {
     "id": "concerto-bandidos-do-cante",
@@ -5416,7 +5398,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-bandidos-do-cante/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_FB26-2.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:53.582Z"
+    "scrapedAt": "2026-12-23T13:51:08.372Z"
   },
   {
     "id": "abelha-negra-x-cirofox-benny-broker-mariana-raposo",
@@ -5433,7 +5415,7 @@
     "organizer": "Associações ADAO, Gasoline, Hey, Pac",
     "contacts": "257989710 · 277004998",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:56.355Z"
+    "scrapedAt": "2026-12-23T13:51:08.254Z"
   },
   {
     "id": "concerto-toy",
@@ -5448,7 +5430,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-toy/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_FB26-2.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:53.342Z"
+    "scrapedAt": "2026-12-23T13:51:05.732Z"
   },
   {
     "id": "romeu-bairos-landim-pinel",
@@ -5465,7 +5447,7 @@
     "organizer": "Associações ADAO, Gasoline, Hey, Pac",
     "contacts": "279645833",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:51.178Z"
+    "scrapedAt": "2026-12-23T13:51:05.405Z"
   },
   {
     "id": "concerto-badoxa",
@@ -5480,7 +5462,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-badoxa/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_FB26-2.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:50.956Z"
+    "scrapedAt": "2026-12-23T13:51:02.573Z"
   },
   {
     "id": "straight-outta-283-coletivo-gira-arrlomp",
@@ -5497,7 +5479,7 @@
     "organizer": "Associações ADAO, Gasoline, Hey, Pac",
     "contacts": "274633766",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:51.008Z"
+    "scrapedAt": "2026-12-23T13:51:05.407Z"
   },
   {
     "id": "concerto-maninho",
@@ -5512,7 +5494,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-maninho/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_FB26-2.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:48.233Z"
+    "scrapedAt": "2026-12-23T13:51:00.179Z"
   },
   {
     "id": "herlander-power-rangels",
@@ -5529,7 +5511,7 @@
     "organizer": "Associações ADAO, Gasoline, Hey, Pac",
     "contacts": "258685012 · 275607665",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:48.240Z"
+    "scrapedAt": "2026-12-23T13:51:02.750Z"
   },
   {
     "id": "concerto-festa-m80",
@@ -5544,7 +5526,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-festa-m80/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_FB26-2.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:43.189Z"
+    "scrapedAt": "2026-12-23T13:50:57.539Z"
   },
   {
     "id": "mystic-fyah-sound-system-banda-mene-mene",
@@ -5561,7 +5543,7 @@
     "organizer": "Associações ADAO, Gasoline, Hey, Pac",
     "contacts": "929692745 · 277345680",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:45.528Z"
+    "scrapedAt": "2026-12-23T13:50:59.782Z"
   },
   {
     "id": "hora-do-conto-com-pozinhos-de-perlimpimpim-do-inicio-ao-fim-com-ana-frias",
@@ -5577,7 +5559,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/Hora-do-Conto-PRAIA-22-08-CMB_1920x650px-Site-SEO.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:48.267Z"
+    "scrapedAt": "2026-12-23T13:50:59.850Z"
   },
   {
     "id": "tinta-persona-george-silver-gold-dj-esgrooveada",
@@ -5594,7 +5576,7 @@
     "organizer": "e Silver & Gold | DJ Esgrooveada Atualizado em 23-",
     "contacts": "261127891 · 278666427",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:40.027Z"
+    "scrapedAt": "2026-12-23T13:50:55.182Z"
   },
   {
     "id": "passeio-de-btt-nas-festas-do-barreiro",
@@ -5610,7 +5592,22 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/seoSITE-1920x650px_BTT_FB26.png",
     "organizer": "CMBCâmara Municipal do Barreiro Parceria: Associa&cce",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:42.904Z"
+    "scrapedAt": "2026-12-23T13:50:57.421Z"
+  },
+  {
+    "id": "concerto-barbara-bandeira",
+    "title": "Concerto Bárbara Bandeira",
+    "category": "Música",
+    "date": "2026-08-23",
+    "time": "22:00",
+    "location": "Palco das Marés",
+    "price": "Gratuito",
+    "description": "Com apenas 24 anos, é já uma das artistas pop mais relevantes da sua geração em Portugal. Em 2022 foi a artista feminina nacional mais ouvida em Portugal no Spotify. Abriu os quatro concertos esgotados dos Coldplay em Portugal, em que atuou para mais de 220.000 pessoas. S",
+    "descriptionFull": "Com apenas 24 anos, é já uma das artistas pop mais relevantes da sua geração em Portugal. Em 2022 foi a artista feminina nacional mais ouvida em Portugal no Spotify. Abriu os quatro concertos esgotados dos Coldplay em Portugal, em que atuou para mais de 220.000 pessoas. Subiu ao palco com Chris Martin em duas noites consecutivas. Tornou-se a primeira artista feminina portuguesa a alcançar a certificação de Diamante com o single “Como Tu”.\n\nO seu álbum de estreia ‘Finda’ (Outubro 2023) conta com mais de 65 milhões de streams, incluindo vários singles com certificações de Ouro e Platina. ‘Lusa: ato I’ marcou o início de um novo projeto — uma jornada musical e visual que liga Portugal ao Brasil. Foi o primeiro de quatro atos a serem lançados ao longo de 2025 e 2026, com apoio internacional da Warner. Prepara-se o lançamento de “Lusa: ato II” marcado pelo single “Marcha”, cujo vídeo é #1 de tendências do YouTube desde a sua estreia.\n\nGratuito | 22h00 | Palco das Marés situado em frente à Igreja Nossa Senhora do Rosário.",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-barbara-bandeira/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_FB26-2.png",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:50:52.922Z"
   },
   {
     "id": "hora-do-conto-com-pozinhos-de-perlimpimpim-do-inicio-ao-fim-4",
@@ -5626,7 +5623,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/Hora-do-Conto-PRAIA-29-08-CMB_1920x650px-Site-SEO.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:36.667Z"
+    "scrapedAt": "2026-12-23T13:50:50.535Z"
   },
   {
     "id": "21a-subida-do-rio-coina",
@@ -5642,7 +5639,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/SEO.png",
     "organizer": "anização",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:30.454Z"
+    "scrapedAt": "2026-12-23T13:50:47.627Z"
   },
   {
     "id": "1841751-hoje-nao-ha-tpc-meditacao-jogos-cha-bolo",
@@ -5676,7 +5673,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro Consulte aqui +INFO s",
     "contacts": "291906113",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:44.116Z"
+    "scrapedAt": "2026-12-23T13:50:02.891Z"
   },
   {
     "id": "aulas-de-chi-kung-ativo2830-setembro-outubro-2026",
@@ -5694,7 +5691,7 @@
     "organizer": "Aureagym – Associação Desporti",
     "contacts": "291906113",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:49.536Z"
+    "scrapedAt": "2026-12-23T13:50:12.246Z"
   },
   {
     "id": "cinema-da-machada-noite-de-cinema-ao-ar-livre",
@@ -5709,7 +5706,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/cinema-da-machada-noite-de-cinema-ao-ar-livre/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/SEO.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:30.441Z"
+    "scrapedAt": "2026-12-23T13:50:45.121Z"
   },
   {
     "id": "1838024-sonica-ekrano-2026",
@@ -5758,8 +5755,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/Arquiteturas-do-Invisivel-CMB_1920x650px-Site-SEO.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:39.242Z",
-    "featured": true
+    "scrapedAt": "2026-12-23T13:49:57.575Z"
   },
   {
     "id": "exposicao-de-ilustracao-licoes-de-voo",
@@ -5776,7 +5772,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/Licoes-de-Voo-CMB_1920x650px-Site-SEO.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:36.305Z"
+    "scrapedAt": "2026-12-23T13:49:57.370Z"
   },
   {
     "id": "movimento-ao-centro-mad-mostra-associativa-desportiva",
@@ -5792,7 +5788,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/1920x650-Site-Destaque-SEO.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro Apoio: Barra Shopping",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:24.361Z"
+    "scrapedAt": "2026-12-23T13:50:41.819Z"
   },
   {
     "id": "concerto-de-marisa-liz",
@@ -5809,7 +5805,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "ticketUrl": "https://www.ticketline.pt/",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:26.995Z"
+    "scrapedAt": "2026-12-23T13:50:45.208Z"
   },
   {
     "id": "1841767-licoes-de-voo-exposicao-de-ilustracao-de-catia-vidinhas",
@@ -5890,7 +5886,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2024/01/logo_ativo2830_thumb1920x650.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro Consulte aqui +INFO s",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:58.225Z"
+    "scrapedAt": "2026-12-23T13:50:19.660Z"
   },
   {
     "id": "indiejunior-festival-internacional-de-cinema-infantil-e-juvenil-do-porto",
@@ -5908,7 +5904,7 @@
     "contacts": "212 068 230 · 212 068 287 · 212 068 535 · 212 068 230 · 212 068 287 · 212 068 535",
     "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:27.068Z"
+    "scrapedAt": "2026-12-23T13:50:42.949Z"
   },
   {
     "id": "indiejunior-festival-cinema-infantil-juvenil",
@@ -5957,7 +5953,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "contacts": "212 068 287 · 212 068 535 · 212 068 287 · 212 068 535",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:24.076Z"
+    "scrapedAt": "2026-12-23T13:50:39.472Z"
   },
   {
     "id": "passeios-com-degustacao-na-muleta-alvaro-velho-em-setembro",
@@ -5974,7 +5970,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro Parceiros: Wine Conce",
     "contacts": "250240708 · 963629853",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:24.229Z"
+    "scrapedAt": "2026-12-23T13:50:42.099Z"
   },
   {
     "id": "1851987-exposicao-memorias-da-rua-aguiar-coluna-vertebral-do-barreiro-antigo",
@@ -6007,7 +6003,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "contacts": "212 068 656 · 212 068 656",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:21.054Z"
+    "scrapedAt": "2026-12-23T13:50:37.012Z"
   },
   {
     "id": "oficina-criativa-origami-em-flor",
@@ -6024,7 +6020,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "ticketUrl": "https://www.cm-barreiro.pt/eventos/curso-de-treinador-de-natacao-grau-i-com-inscricoes-ate-12-setembro-2026/",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:21.065Z"
+    "scrapedAt": "2026-12-23T13:50:39.204Z"
   },
   {
     "id": "descubra-o-coina-e-o-tejo-a-bordo-da-muleta-alvaro-velho-na-semana-europeia-da-m",
@@ -6042,7 +6038,7 @@
     "contacts": "212 068 287",
     "ticketUrl": "https://www.cm-barreiro.pt/eventos/curso-de-treinador-de-natacao-grau-i-com-inscricoes-ate-12-setembro-2026/",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:24.205Z"
+    "scrapedAt": "2026-12-23T13:50:39.237Z"
   },
   {
     "id": "1850069-passeios-gratuitos-embarcacao-tradicional-alvaro-velho",
@@ -6076,7 +6072,7 @@
     "organizer": "anizar as suas deslocações futuras D",
     "contacts": "212 068 287",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:21.188Z"
+    "scrapedAt": "2026-12-23T13:50:36.990Z"
   },
   {
     "id": "quando-menos-se-espera",
@@ -6095,7 +6091,7 @@
     "contacts": "212068230 · 212068287 · 212068535",
     "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:16.092Z"
+    "scrapedAt": "2026-12-23T13:50:36.859Z"
   },
   {
     "id": "sk8gasoline-ativo2830-setembro-outubro-2026",
@@ -6112,7 +6108,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2025/10/logo_ativo2830_thumb1920x650.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro Parceria: Gasoline AC",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:46.701Z"
+    "scrapedAt": "2026-12-23T13:50:05.864Z"
   },
   {
     "id": "quando-menos-se-espera-sessoes-extra",
@@ -6131,7 +6127,7 @@
     "contacts": "212068230 · 212068287 · 212068535",
     "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:12.834Z"
+    "scrapedAt": "2026-12-23T13:50:29.955Z"
   },
   {
     "id": "gala-do-desporto-2026-cerimonia-de-entrega-de-medalhas-de-merito-desportivo",
@@ -6147,7 +6143,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/Gala-do-Desporto-2026_1920x650.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro +Info sobre Galas do",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:12.053Z"
+    "scrapedAt": "2026-12-23T13:50:32.317Z"
   },
   {
     "id": "hora-do-conto-com-pozinhos-de-perlimpimpim-do-inicio-ao-fim-de-ana-frias-6",
@@ -6163,7 +6159,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/Hora-do-Conto-SET-CMB_1920x650px-Site-SEO.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:15.502Z"
+    "scrapedAt": "2026-12-23T13:50:32.381Z"
   },
   {
     "id": "noite-de-astronomia",
@@ -6178,7 +6174,24 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/noite-de-astronomia/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/SEO-1.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:15.553Z"
+    "scrapedAt": "2026-12-23T13:50:34.569Z"
+  },
+  {
+    "id": "exposicao-de-ilustracao-assim-mas-sem-ser-assim",
+    "title": "Exposição de ilustração Assim Mas Sem Ser Assim",
+    "category": "Exposição",
+    "date": "2026-09-26",
+    "endDate": "2027-02-13",
+    "location": "Biblioteca Municipal",
+    "price": "Gratuito",
+    "description": "De 26 setembro de 2026 a 13 de fevereiro de 2027 Biblioteca Municipal do Barreiro",
+    "descriptionFull": "De 26 setembro de 2026 a 13 de fevereiro de 2027 Biblioteca Municipal do Barreiro\n\nAssim Mas Sem Ser Assim – Exposição de ilustração Ilustrações de Mariana Rio e texto de Afonso Cruz. Com ilustrações originais, o livro retrata a diversidade humana e convida a refletir sobre liberdade e justiça. Patente ao público até 9 de fevereiro de 2027.\n\nPúblico em geral Gratuito Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/exposicao-de-ilustracao-assim-mas-sem-ser-assim/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/Site_SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:50:34.551Z",
+    "featured": true
   },
   {
     "id": "gabriel-feijao-quarteto-sessao-extra",
@@ -6195,7 +6208,25 @@
     "organizer": "CMBCâmara Municipal do Barreiro | Gabriel Feijã",
     "contacts": "936 377 526 · antunesfeijao2006@gmail.com",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:16.090Z"
+    "scrapedAt": "2026-12-23T13:50:34.485Z"
+  },
+  {
+    "id": "gabriel-feijao-quarteto",
+    "title": "Gabriel Feijão Quarteto",
+    "category": "Comunidade",
+    "date": "2026-09-26",
+    "endDate": "2026-09-26",
+    "time": "22:00",
+    "location": "Casa da Cidadania do Barreiro",
+    "price": "5€",
+    "description": "26 setembro | 22h00",
+    "descriptionFull": "26 setembro | 22h00\n\nToca “Crescent” 100 anos de John Coltrane\n\nCasa da Cidadania Cabós Gonçalves\n\nPara assinalar o centenário de John Coltrane, o quarteto do baterista barreirense Gabriel Feijão celebra o disco “Crescent” de 1964. Esta obra precede o eterno “A Love Supreme” gravado pela mesma formação poucos meses depois. O grupo convida o público a juntar-se a esta comemoração da vida e obra do lendário John Coltrane.\n\nM/6 Ingressos: 5€ | Informações e venda de ingressos: 936 37 7526 | antunesfeijao2006@gmail.com Org.: CMBCâmara Municipal do Barreiro | Gabriel Feijão Quarteto",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/gabriel-feijao-quarteto/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/100-anos-de-john-coltrane-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro | Gabriel Feijã",
+    "contacts": "antunesfeijao2006@gmail.com",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:50:32.331Z"
   },
   {
     "id": "1841264-introducao-a-permacultura",
@@ -6275,7 +6306,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/1920x650-apresentacao-de-livro_Catharina-Vale.jpg",
     "organizer": "anizações e agências de cooper",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:09.620Z"
+    "scrapedAt": "2026-12-23T13:50:30.052Z"
   },
   {
     "id": "1856313-curadoria-do-eu-como-as-redes-sociais-politica-cansaco-e-medo-estao-muda",
@@ -6325,7 +6356,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro e União das Fr",
     "contacts": "943524729 · 258724212",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:04.621Z"
+    "scrapedAt": "2026-12-23T13:50:27.621Z"
   },
   {
     "id": "visita-guiada-a-coina-historica-6",
@@ -6342,7 +6373,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "contacts": "212 068 287 · 942665181 · 928684669",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:09.520Z"
+    "scrapedAt": "2026-12-23T13:50:26.729Z"
   },
   {
     "id": "acao-de-sensibilizacao-a-resiliencia-comeca-em-casa",
@@ -6358,7 +6389,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/1920x650_thumbnail_Resiliencia.jpg",
     "contacts": "991547198",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:07.187Z"
+    "scrapedAt": "2026-12-23T13:50:26.742Z"
   },
   {
     "id": "8o-grande-premio-leonel-anselmo-do-circuito-de-atletismo-do-barreiro-2026-2027",
@@ -6374,7 +6405,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/Circuito-Atletismo-Barreiro-2026-2027_jornada1-1920x650-1.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro e GD “O Indepen",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:07.058Z"
+    "scrapedAt": "2026-12-23T13:50:24.462Z"
   },
   {
     "id": "workshop-vamos-falar-sobre-energia-com-ciac-e-a-s-energia",
@@ -6391,7 +6422,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/INSTAGRAM-3.jpg",
     "contacts": "212 068 052 · 210 995 139",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:06.974Z"
+    "scrapedAt": "2026-12-23T13:50:24.490Z"
   },
   {
     "id": "arte",
@@ -6409,7 +6440,7 @@
     "contacts": "212068230 · 212068287 · 212068535",
     "ticketUrl": "bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:00.929Z"
+    "scrapedAt": "2026-12-23T13:50:21.985Z"
   },
   {
     "id": "visita-guiada-ao-campo-arqueologico-da-mata-da-machada",
@@ -6426,7 +6457,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "contacts": "212 068 287",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:04.348Z"
+    "scrapedAt": "2026-12-23T13:50:22.149Z"
   },
   {
     "id": "aves-do-sapal",
@@ -6441,7 +6472,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/aves-do-sapal/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/SEO-3.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:04.370Z"
+    "scrapedAt": "2026-12-23T13:50:21.892Z"
   },
   {
     "id": "o-heroi-do-autocarro-noturno-no-clube-de-leitura-junior",
@@ -6457,7 +6488,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/05/Clube-Leitura-Teen-CMB_1920x650px-Site-SEO-1.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:03.955Z"
+    "scrapedAt": "2026-12-23T13:50:24.380Z"
   },
   {
     "id": "1861787-visita-guiada-ao-centro-de-interpretacao-do-campo-arqueologico-da-mata-d",
@@ -6491,7 +6522,7 @@
     "contacts": "212 068 230 · 212 068 287 · 212 068 535",
     "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:00.850Z"
+    "scrapedAt": "2026-12-23T13:50:19.119Z"
   },
   {
     "id": "concerto-de-orgao-3",
@@ -6507,7 +6538,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-Site-Destaque-SEO.jpg",
     "organizer": "anista: Pedro Ribeiro Agrupamento Vocal Sacra M&ua",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:00.834Z"
+    "scrapedAt": "2026-12-23T13:50:19.030Z"
   },
   {
     "id": "carimbos-com-identidade-oficina-criativa",
@@ -6555,7 +6586,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/1920x650-Site-Destaque-SEO-5.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:58.075Z"
+    "scrapedAt": "2026-12-23T13:50:16.734Z"
   },
   {
     "id": "1862735-joao-carreiro",
@@ -6604,7 +6635,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "contacts": "212 068 287",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:50.079Z"
+    "scrapedAt": "2026-12-23T13:50:14.568Z"
   },
   {
     "id": "199253",
@@ -6622,7 +6653,7 @@
     "contacts": "212 068 230 · 212 068 287 · 212 068 535",
     "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:55.345Z"
+    "scrapedAt": "2026-12-23T13:50:14.503Z"
   },
   {
     "id": "visita-guiada-a-arte-funeraria-no-cemiterio-do-lavradio",
@@ -6638,7 +6669,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/1920x650-Visitas.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:55.151Z"
+    "scrapedAt": "2026-12-23T13:50:14.494Z"
   },
   {
     "id": "de-fio-a-fio-e-com-pompons-terminamos-a-nossa-historia",
@@ -6654,7 +6685,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/De-fio-a-fio…-e-com-pompons-terminamos-a-nossa-historia-CMB_1920x650px-Site-SEO.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:55.209Z"
+    "scrapedAt": "2026-12-23T13:50:16.751Z"
   },
   {
     "id": "movimento-ao-centro-encoro-ii-edicao",
@@ -6670,7 +6701,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/1920x650-Site-Destaque-SEO-2.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro Apoio: Barra Shopping",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:58.228Z"
+    "scrapedAt": "2026-12-23T13:50:16.792Z"
   },
   {
     "id": "1857195-movimento-ao-centro-encontro-de-coros",
@@ -6750,7 +6781,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/Uma-Tarde-em-Tons-de-Jazz-e-Soul-CMB_1920x650px-Site-SEO.jpg",
     "organizer": "Orquestra Baía | CMBCâmara Municipal do Bar",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:52.399Z"
+    "scrapedAt": "2026-12-23T13:50:12.337Z"
   },
   {
     "id": "workshop-de-pintura-com-gabriel-garcia",
@@ -6768,7 +6799,7 @@
     "contacts": "212 068 230 · 212 068 287 · 212 068 535 · 212 068 230 · 212 068 287 · 212 068 535",
     "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:50.063Z"
+    "scrapedAt": "2026-12-23T13:50:12.146Z"
   },
   {
     "id": "1840793-essencial-do-feng-shui",
@@ -6785,56 +6816,6 @@
     "source": "viral",
     "sourceUrl": "https://www.viralagenda.com/pt/events/1840793/essencial-do-feng-shui",
     "featured": false
-  },
-  {
-    "id": "gabriel-feijao-quarteto",
-    "title": "Gabriel Feijão Quarteto",
-    "category": "Comunidade",
-    "date": "2026-09-26",
-    "endDate": "2026-09-26",
-    "time": "22:00",
-    "location": "Casa da Cidadania do Barreiro",
-    "price": "5€",
-    "description": "26 setembro | 22h00",
-    "descriptionFull": "26 setembro | 22h00\n\nToca “Crescent” 100 anos de John Coltrane\n\nCasa da Cidadania Cabós Gonçalves\n\nPara assinalar o centenário de John Coltrane, o quarteto do baterista barreirense Gabriel Feijão celebra o disco “Crescent” de 1964. Esta obra precede o eterno “A Love Supreme” gravado pela mesma formação poucos meses depois. O grupo convida o público a juntar-se a esta comemoração da vida e obra do lendário John Coltrane.\n\nM/6 Ingressos: 5€ | Informações e venda de ingressos: 936 37 7526 | antunesfeijao2006@gmail.com Org.: CMBCâmara Municipal do Barreiro | Gabriel Feijão Quarteto",
-    "sourceUrl": "https://www.cm-barreiro.pt/eventos/gabriel-feijao-quarteto/",
-    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/08/100-anos-de-john-coltrane-CMB_1920x650px-Site-SEO.jpg",
-    "organizer": "CMBCâmara Municipal do Barreiro | Gabriel Feijã",
-    "contacts": "antunesfeijao2006@gmail.com",
-    "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:15.961Z"
-  },
-  {
-    "id": "concerto-barbara-bandeira",
-    "title": "Concerto Bárbara Bandeira",
-    "category": "Música",
-    "date": "2026-08-23",
-    "time": "22:00",
-    "location": "Palco das Marés",
-    "price": "Gratuito",
-    "description": "Com apenas 24 anos, é já uma das artistas pop mais relevantes da sua geração em Portugal. Em 2022 foi a artista feminina nacional mais ouvida em Portugal no Spotify. Abriu os quatro concertos esgotados dos Coldplay em Portugal, em que atuou para mais de 220.000 pessoas. S",
-    "descriptionFull": "Com apenas 24 anos, é já uma das artistas pop mais relevantes da sua geração em Portugal. Em 2022 foi a artista feminina nacional mais ouvida em Portugal no Spotify. Abriu os quatro concertos esgotados dos Coldplay em Portugal, em que atuou para mais de 220.000 pessoas. Subiu ao palco com Chris Martin em duas noites consecutivas. Tornou-se a primeira artista feminina portuguesa a alcançar a certificação de Diamante com o single “Como Tu”.\n\nO seu álbum de estreia ‘Finda’ (Outubro 2023) conta com mais de 65 milhões de streams, incluindo vários singles com certificações de Ouro e Platina. ‘Lusa: ato I’ marcou o início de um novo projeto — uma jornada musical e visual que liga Portugal ao Brasil. Foi o primeiro de quatro atos a serem lançados ao longo de 2025 e 2026, com apoio internacional da Warner. Prepara-se o lançamento de “Lusa: ato II” marcado pelo single “Marcha”, cujo vídeo é #1 de tendências do YouTube desde a sua estreia.\n\nGratuito | 22h00 | Palco das Marés situado em frente à Igreja Nossa Senhora do Rosário.",
-    "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-barbara-bandeira/",
-    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/seoSITE-1920x650px_FB26-2.png",
-    "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:03:40.346Z"
-  },
-  {
-    "id": "188433",
-    "title": "Apresentação do Dicionário Genealógico e Enciclopédico das Famílias do Concelho do Barreiro",
-    "category": "Leitura",
-    "date": "2026-06-13",
-    "endDate": "2026-06-13",
-    "time": "16:00",
-    "location": "Biblioteca Municipal do Barreiro",
-    "price": "Gratuito",
-    "description": "13 junho | 16h00 Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas",
-    "descriptionFull": "13 junho | 16h00 Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas\n\nApresentação do Dicionário Genealógico e Enciclopédico das Famílias do Concelho do Barreiro, Volume I, Freguesias do Lavradio e Telha (1606 a 1910), de João Naia da Silva\n\nOradores: Nuno Campos Inácio, escritor, editor e genealogista, e Fernando da Motta, historiador.\n\nJoão Naia da Silva (Barreiro, 2 de junho de 1996) é Mestre em Conservação e Restauro pela Faculdade de Ciências e Tecnologia da Universidade Nova de Lisboa e frequenta atualmente a licenciatura em História na Universidade Aberta. É genealogista, membro da Associação Portuguesa de Genealogia desde setembro de 2024 e tem-se dedicado, desde 2021, ao estudo das famílias do concelho do Barreiro, com particular incidência nas freguesias de Coina, Lavradio, Palhais e Telha. Entre 2017 e 2021, exerceu funções como deputado da Assembleia Municipal do Barreiro. Desde 2023, integra o conselho diretivo da Associação Coral TAB. É também colaborador regular do jornal online Rostos, onde assina uma coluna de opinião.\n\n“Uma obra que se considera um exaustivo trabalho de investigação, recolha, tratamento e sistematização de dados e informações, e que permite facilitar a procura da ancestralidade de todos os que descendem do concelho do Barreiro, em especial, neste volume, das freguesias do Lavradio e da Telha. Reúne, neste volume, os mais de 10.000 indivíduos que nasceram, casaram, faleceram ou simplesmente passaram pelas respetivas freguesias do Lavradio e da Telha durante pouco mais de três séculos (1606 a 1910). Procura, desta forma, ser uma obra de referência para estudiosos, investigadores, famílias e curiosos, não apenas no domínio do interesse e da investigação genealógica local, mas também nas áreas da história, da demografia e da análise sociocultural do concelho.”\n\nPúblico em geral Gratuito Org.: CMBCâmara Municipal do Barreiro e Autor",
-    "sourceUrl": "https://www.cm-barreiro.pt/eventos/188433/",
-    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/05/1920x650-apresentacao-de-livro_Joao-Naia-da-Silva.jpg",
-    "organizer": "CMBCâmara Municipal do Barreiro e Autor anterior even",
-    "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:04:56.713Z"
   },
   {
     "id": "1868453-tributo-a-ary-dos-santos",
@@ -6868,7 +6849,7 @@
     "contacts": "212 068 230 · 212 068 287 · 212 068 535",
     "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:44.190Z"
+    "scrapedAt": "2026-12-23T13:50:06.868Z"
   },
   {
     "id": "visita-ao-patrimonio-industrial-da-cuf-10",
@@ -6885,7 +6866,7 @@
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "contacts": "212 068 287",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:44.322Z"
+    "scrapedAt": "2026-12-23T13:50:06.887Z"
   },
   {
     "id": "hora-do-conto-com-pozinhos-de-perlimpimpim-do-inicio-ao-fim-de-ana-frias-7",
@@ -6901,7 +6882,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/Hora-do-Conto-OUT-CMB_1920x650px-Site-SEO.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:46.710Z"
+    "scrapedAt": "2026-12-23T13:50:09.943Z"
   },
   {
     "id": "as-quatro-estacoes-da-machada-outono",
@@ -6916,7 +6897,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/as-quatro-estacoes-da-machada-outono/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/SEO.png",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:49.818Z"
+    "scrapedAt": "2026-12-23T13:50:09.947Z"
   },
   {
     "id": "apresentacao-do-livro-fragmentos-de-luz-fragmentos-de-nos",
@@ -6932,7 +6913,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-apresentacao-de-livro_Clube-de-Fotografos-do-Barreiro.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro, Clube de Fotó",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:49.493Z"
+    "scrapedAt": "2026-12-23T13:50:09.917Z"
   },
   {
     "id": "1868159-apresentacao-de-livro-fragmentos-de-luz-fragmentos-de-nos",
@@ -6980,7 +6961,7 @@
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/maioridade-outubro-ativo/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/1920x650-Site-Destaque-SEO-4.jpg",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:44.147Z"
+    "scrapedAt": "2026-12-23T13:50:03.031Z"
   },
   {
     "id": "vi-edicao-do-concurso-um-ano-pelo-ambiente-volta-ao-mundo-em-12-meses",
@@ -6996,7 +6977,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/SEO-2.png",
     "ticketUrl": "https://www.cm-barreiro.pt/?listas_ficheiros=vi-edicao-do-concurso-um-ano-pelo-ambiente-ficha-de-inscricao",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:36.309Z"
+    "scrapedAt": "2026-12-23T13:49:57.321Z"
   },
   {
     "id": "uma-festa-do-outro-mundo-uma-noite-arrepiante",
@@ -7015,7 +6996,7 @@
     "contacts": "212 068 230 · 212 068 287 · 212 068 535",
     "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:39.507Z"
+    "scrapedAt": "2026-12-23T13:50:00.061Z"
   },
   {
     "id": "halloween-no-mercado",
@@ -7031,7 +7012,7 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/AF_Thumbnail-SEO_1920x650-Halloween-no-Mercado.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:41.660Z"
+    "scrapedAt": "2026-12-23T13:49:59.978Z"
   },
   {
     "id": "masterclass-hidro-do-halloween-2026",
@@ -7048,7 +7029,22 @@
     "organizer": "CMBCâmara Municipal do Barreiro/Aqua Innovation +Info",
     "contacts": "212068523 · 212068523",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:39.491Z"
+    "scrapedAt": "2026-12-23T13:49:59.921Z"
+  },
+  {
+    "id": "acao-de-sensibilizacao-a-resiliencia-comeca-em-casa-2",
+    "title": "Ação de Sensibilização \"A resiliência começa em casa\"",
+    "category": "Comunidade",
+    "date": "2026-10-31",
+    "time": "10:00",
+    "location": "Biblioteca Municipal",
+    "price": "",
+    "description": "A Proteção Civil do Barreiro convida toda a população a participar numa Ação de Sensibilização crucial para a segurança das nossas famílias e do nosso território, dia 31 de outubro às 10h00. Juntos vamos aprender a p",
+    "descriptionFull": "A Proteção Civil do Barreiro convida toda a população a participar numa Ação de Sensibilização crucial para a segurança das nossas famílias e do nosso território, dia 31 de outubro às 10h00. Juntos vamos aprender a planear, preparar e proteger o nosso lar face a riscos como tempestades, sismos, incêndios ou inundações. Saiba como estruturar o seu Plano Familiar e o que deve conter o seu Kit de Emergência para garantir a máxima autoproteção.\n\nAs inscrições já estão abertas. Aceda através do código QR presente na imagem ou clique no link: https://forms.gle/apoqtF5nuP6xv7a49\n\nContamos consigo. A Proteção Civil somos todos nós!",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/acao-de-sensibilizacao-a-resiliencia-comeca-em-casa-2/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650_thumbnail_Resiliencia_31out.jpg",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:50:02.931Z"
   },
   {
     "id": "licoes-de-voo-ilustracao-de-catia-vidinhas",
@@ -7067,6 +7063,88 @@
     "featured": false
   },
   {
+    "id": "movimento-ao-centro-demonstracao-de-modalidades-do-luso-futebol-clube",
+    "title": "Movimento ao Centro: Demonstração de Modalidades do Luso Futebol Clube",
+    "category": "Comunidade",
+    "date": "2026-11-07",
+    "time": "14:00",
+    "location": "Barra Shopping – Praça Sul Organizaç&ati",
+    "price": "",
+    "description": "No âmbito do projeto Movimento ao Centro vai realizar-se mais uma iniciativa que consiste no Demonstração de várias modalidades promovidas pelo Luso FC.",
+    "descriptionFull": "No âmbito do projeto Movimento ao Centro vai realizar-se mais uma iniciativa que consiste no Demonstração de várias modalidades promovidas pelo Luso FC.\n\nA oitava iniciativa de 2026 vai mostrar as diferente atividades desenvolvidas pelo clube, nomeadamente badminton, vólei, capoeira, patinagem, dança, entre outros.\n\nData: 7 de novembro\n\nHorário: 14h00 às 19h00\n\nLocal: Barra Shopping – Praça Sul\n\nOrganização: CMBCâmara Municipal do Barreiro\n\nApoio: Barra Shopping e Movimento Associativo do concelho do Barreiro\n\nO projeto Movimento ao Centro, iniciado em maio de 2023, tem como objetivo divulgar as iniciativas promovidas pelo Movimento Associativo. A atividade realiza-se mensalmente.",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/movimento-ao-centro-demonstracao-de-modalidades-do-luso-futebol-clube/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-Site-Destaque-SEO-1.jpg",
+    "organizer": "anização: CMBCâmara Municipal do Bar",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:52.263Z"
+  },
+  {
+    "id": "apresentacao-do-livro-faca-se-luz",
+    "title": "Apresentação do livro Faça-se Luz",
+    "category": "Leitura",
+    "date": "2026-11-07",
+    "time": "16:00",
+    "location": "Biblioteca Municipal",
+    "price": "Gratuito",
+    "description": "07 novembro | 16h00 | Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas Apresentação do livro “Faça-se luz”, Fundação D. Manuel Martins O livro “Faça-se Luz” pretende assumir-se como um marco editorial de refer&",
+    "descriptionFull": "07 novembro | 16h00 | Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas Apresentação do livro “Faça-se luz”, Fundação D. Manuel Martins O livro “Faça-se Luz” pretende assumir-se como um marco editorial de referência, constituindo um importante testemunho histórico e cultural das Celebrações do Centenário de Nascimento de D. Manuel Martins (1927-2027) e do Cinquentenário da Diocese de Setúbal (1975-2025). Mais do que uma publicação de natureza comemorativa “Faça-se Luz”, pretende preservar e transmitir a gerações futuras a memória, o pensamento e a ação de D. Manuel Martins, perpetuando os valores que orientaram a sua vida e o seu ministério, particularmente na defesa da dignidade humana, a solidariedade, a justiça social e a atenção aos mais vulneráveis- valores que permanecem fundamentais para a construção de uma sociedade mais justa, fraterna e solidária.\n\nPúblico em geral Gratuito Org.: CMBCâmara Municipal do Barreiro e Fundação D. Manuel Martins",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/apresentacao-do-livro-faca-se-luz/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-apresentacao-de-livro_Fundacao-Dom-Manuel-Martins.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro e Fundaç&atild",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:55.067Z"
+  },
+  {
+    "id": "ho-ho-home-made-segredos-de-vela-avancados",
+    "title": "Ho-Ho-Home Made: Segredos de Vela Avançados",
+    "category": "Comunidade",
+    "date": "2026-11-07",
+    "time": "09:00",
+    "location": "Moinho",
+    "price": "30€",
+    "description": "Esquece as rabanadas por umas horas: está na hora de pôr as mãos na cera, no dia 7 de novembro entre as 09h00 e as 13h00. Durante 4 horas de pura diversão (e zero perigo de incendiar a cozinha), vais ter um profissional ao teu lado para garantir que as tuas criaç&ot",
+    "descriptionFull": "Esquece as rabanadas por umas horas: está na hora de pôr as mãos na cera, no dia 7 de novembro entre as 09h00 e as 13h00. Durante 4 horas de pura diversão (e zero perigo de incendiar a cozinha), vais ter um profissional ao teu lado para garantir que as tuas criações não saem em formato “sombra misteriosa”.\n\nAqui o chefe de equipa és tu: Cores do vermelho-Pai-Natal ao verde-Grinch (ou o que a tua imaginação mandar); Aromas e fragrâncias para a tua casa cheirar a Natal antes de toda a gente e Pinturas, porque uma vela sem um toque de arte é só cera triste! No final, levas para casa velas tão incríveis que vais passar o Natal a dizer a toda a gente: “Fui eu que fiz!”.\n\nPara mais informações e inscrições: postodeturismo@cm-barreiro.pt Valor: 30€ por pessoa Lotação: min. 10 participantes – máx. 20 participantes\n\nOrg.: CMBCâmara Municipal do Barreiro Parceiro: ComArte",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/ho-ho-home-made-segredos-de-vela-avancados/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-Site-Destaque-SEO-2.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro Parceiro: ComArte ant",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:54.941Z"
+  },
+  {
+    "id": "caminhada-pelo-patrimonio-ferroviario-15",
+    "title": "Caminhada pelo Património Ferroviário",
+    "category": "Comunidade",
+    "date": "2026-11-07",
+    "time": "09:00",
+    "location": "Estação do Barreiro-A, Armazém de Víveres",
+    "price": "Gratuito",
+    "description": "Esta iniciativa, que inicia às 09h00, pretende conjugar vida saudável com cultura num agradável passeio pela Casa dos Ferroviários, primeira estação do Barreiro, Bairro Ferroviário, Doca Seca, antiga estação Barreiro-Mar, antiga ponte Se",
+    "descriptionFull": "Esta iniciativa, que inicia às 09h00, pretende conjugar vida saudável com cultura num agradável passeio pela Casa dos Ferroviários, primeira estação do Barreiro, Bairro Ferroviário, Doca Seca, antiga estação Barreiro-Mar, antiga ponte Seixal-Barreiro, entre outros locais. Dificuldade: fácil (5km). Requisitos: Roupa desportiva e calçado confortável. Público em geral | Gratuito Inscrição no Posto de Turismo do Barreiro (212 068 287 ou postodeturismo@cmbarreiro.pt) Limite: 20 participantes Duração: 120 min. Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/caminhada-pelo-patrimonio-ferroviario-15/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-Caminhada.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "contacts": "212 068 287 · postodeturismo@cmbarreiro.pt",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:54.882Z"
+  },
+  {
+    "id": "movimentoativo-ativo2830-novembro-dezembro-2026",
+    "title": "Movimento@tivo | @tivo2830",
+    "category": "Comunidade",
+    "date": "2026-11-08",
+    "endDate": "2026-12-13",
+    "time": "10:00",
+    "location": "Vários Equipamentos Municipais",
+    "price": "Gratuito",
+    "description": "08 novembro | 10h00 | Fidalguinhos – Equipamento de Street Workout 13 dezembro | 10h00 | Parque da Cidade – Equipamento de Street Workout",
+    "descriptionFull": "08 novembro | 10h00 | Fidalguinhos – Equipamento de Street Workout 13 dezembro | 10h00 | Parque da Cidade – Equipamento de Street Workout\n\nSessões com foco no WOD – Workout Of the Day, bem como na aquisição de novos skills/movimentos. Público-alvo: M/18 (atividade física intensa) Gratuito\n\n+INFO sobre @tivo2830 Org.: CMBCâmara Municipal do Barreiro\n\n+Info sobre \"@tivo 2830\" anterior evento anterior próximo próximo evento var staticUrl = \"https://www.cm-barreiro.pt/wp-content/themes/gsk-portal-institucional\"; eventsCoordinates = {\"lat\":\"\",\"long\":\"\"}; mapAddress = null; Data 8 Novembro 2026 13 Dezembro 2026 Local Equipamentos de Street Workout do Concelho Horário 10h00",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/movimentoativo-ativo2830-novembro-dezembro-2026/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2024/01/logo_ativo2830_thumb1920x650.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro Consulte aqui +INFO s",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:14.333Z"
+  },
+  {
     "id": "curso-de-treinador-de-natacao-grau-i-com-inscricoes-ate-12-setembro-2026",
     "title": "Curso de Treinador de Natação Grau I",
     "category": "Desporto",
@@ -7081,7 +7159,7 @@
     "organizer": "anizado pela Aqua Innovation, com a parceria da Au",
     "contacts": "info@aquainnovation.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:36.058Z"
+    "scrapedAt": "2026-12-23T13:49:49.874Z"
   },
   {
     "id": "a-flauta-magica",
@@ -7091,20 +7169,172 @@
     "time": "10:30",
     "location": "Auditório Municipal Augusto Cabrita",
     "price": "5€",
-    "description": "A Flauta Mágica – Associação Setúbal Voz",
-    "descriptionFull": "A Flauta Mágica – Associação Setúbal Voz\n\n8 novembro | às 10h30 e às 11h30\n\nAuditório Municipal Augusto Cabrita\n\nA Flauta Mágica estreou em Viena, em 1791, e é, desde então, não apenas um dos grandes clássicos da ópera, mas também uma das obras mais apresentadas a crianças. Apesar da complexidade da história, seguimos a linha simples da paixão de Tamino por Pamina, acompanhados por Papageno e Papagena, pela Rainha da Noite e por Sarastro. A dramaturgia é construída não apenas através das personagens, mas também da sua representação e manipulação por meio de bonecos e imagens desenhadas em cartões, que interagem como se fossem fantoches. A participação da plateia é fundamental e desenvolve-se a partir dos primeiros algarismos: UM, DOIS e TRÊS. O número três, estruturante na obra de Mozart pela sua simbologia maçónica, adquire nesta versão para bebés uma nova dimensão, através da presença das cores, das formas e da abstração e, a partir dos dois anos, da aprendizagem dos números. Conceção e direção artística: Jorge Salgueiro; Soprano e narradora: Mariana Chaves; Mezzo-soprano: Rita Cortez; Barítono: Diogo Oliveira; Visualidade e comunicação: Maria Madalena; Corporalidade: Iolanda Rodrigues; Acompanhamento científico: Rute Silva (psicóloga clínica infantil) Público-alvo: Dos 6 aos 24 meses Duração: 35 min. Ingresso: 5€ (1 ou 2 acompanhantes+criança) + Info e venda de ingressos no AMACAuditório Municipal Augusto Cabrita (212068230, ou bilheteira@cm-barreiro.pt), Org.: CMBCâmara Municipal do Barreiro Apoio: DGARTESDireção-Geral das Artes",
+    "description": "A Flauta Mágica – Associação Setúbal Voz 8 novembro | às 10h30 e às 11h30 | Auditório Municipal Augusto Cabrita",
+    "descriptionFull": "A Flauta Mágica – Associação Setúbal Voz 8 novembro | às 10h30 e às 11h30 | Auditório Municipal Augusto Cabrita\n\nA Flauta Mágica estreou em Viena, em 1791, e é, desde então, não apenas um dos grandes clássicos da ópera, mas também uma das obras mais apresentadas a crianças. Apesar da complexidade da história, seguimos a linha simples da paixão de Tamino por Pamina, acompanhados por Papageno e Papagena, pela Rainha da Noite e por Sarastro. A dramaturgia é construída não apenas através das personagens, mas também da sua representação e manipulação por meio de bonecos e imagens desenhadas em cartões, que interagem como se fossem fantoches. A participação da plateia é fundamental e desenvolve-se a partir dos primeiros algarismos: UM, DOIS e TRÊS. O número três, estruturante na obra de Mozart pela sua simbologia maçónica, adquire nesta versão para bebés uma nova dimensão, através da presença das cores, das formas e da abstração e, a partir dos dois anos, da aprendizagem dos números. Conceção e direção artística: Jorge Salgueiro; Soprano e narradora: Mariana Chaves; Mezzo-soprano: Rita Cortez; Barítono: Diogo Oliveira; Visualidade e comunicação: Maria Madalena; Corporalidade: Iolanda Rodrigues; Acompanhamento científico: Rute Silva (psicóloga clínica infantil)\n\nPúblico-alvo: 6 aos 24 meses Duração: 35 min.\n\nIngresso: 5€ (1 ou 2 acompanhantes + criança) +Info e venda de ingressos no AMACAuditório Municipal Augusto Cabrita (212068230, ou bilheteira@cm-barreiro.pt)\n\nOrg.: CMBCâmara Municipal do Barreiro Apoio: DGARTESDireção-Geral das Artes",
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/a-flauta-magica/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650px-Site-SEO.jpg",
     "organizer": "e Salgueiro; Soprano e narradora: Mariana Chaves;",
     "contacts": "212068230",
+    "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:36.023Z"
+    "scrapedAt": "2026-12-23T13:49:49.930Z"
+  },
+  {
+    "id": "9a-corrida-de-sao-martinho-do-circuito-de-atletismo-do-barreiro-2026-2027",
+    "title": "9ª Corrida de São Martinho do Circuito de Atletismo do Barreiro 2026/2027",
+    "category": "Desporto",
+    "date": "2026-11-08",
+    "time": "09:30",
+    "location": "Partida junto à Sede/Bar",
+    "price": "Gratuito",
+    "description": "08 novembro | 09h30 | Partida da Sede/Bar do GDR Verderena 9ª Corrida de São Martinho, 2ª jornada do Circuito de Atletismo do Barreiro, no âmbito da época desportiva 2026/2027.",
+    "descriptionFull": "08 novembro | 09h30 | Partida da Sede/Bar do GDR Verderena 9ª Corrida de São Martinho, 2ª jornada do Circuito de Atletismo do Barreiro, no âmbito da época desportiva 2026/2027.\n\nPúblico em geral Gratuito +Info./Inscrições em atletismobarreiro.pt/\n\nOrg.: GDR Verderena Coorganização: CMBCâmara Municipal do Barreiro Apoio técnico: Xistarca",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/9a-corrida-de-sao-martinho-do-circuito-de-atletismo-do-barreiro-2026-2027/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/2026-11-08-Circuito-Atletismo-Barreiro-1920x650-1.jpg",
+    "organizer": "GDR Verderena Coorganização: CMBCâma",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:52.557Z"
+  },
+  {
+    "id": "workshops-vamos-falar-sobre-energia-com-s-energia",
+    "title": "Workshops Vamos falar sobre Energia com S.Energia",
+    "category": "Workshop",
+    "date": "2026-11-09",
+    "time": "21:00",
+    "location": "StartUp Barreiro - Sala Rio Tejo Ação",
+    "price": "",
+    "description": "Ação de formação para o Movimento Associativo: “Poupar energia em casa, produzir no bairro”. Descubra como poupar energia em casa e produzir eletricidade no bairro com a S.ENERGIA e Coopérnico! 09 novembro 21h00 às 23h00 StartUp Barreiro – ",
+    "descriptionFull": "Ação de formação para o Movimento Associativo: “Poupar energia em casa, produzir no bairro”. Descubra como poupar energia em casa e produzir eletricidade no bairro com a S.ENERGIA e Coopérnico! 09 novembro 21h00 às 23h00 StartUp Barreiro – Sala Rio Tejo Inscrição gratuita aqui: https://forms.gle/fzEv8wsf5MK1CJsB9 Dirigentes associativos Limite: 25 participantes Org.: CMB",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/workshops-vamos-falar-sobre-energia-com-s-energia/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/Workshop_9nov26_A3-724x1024.png",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:49.877Z"
+  },
+  {
+    "id": "arte-funeraria-no-cemiterio-visita-guiada",
+    "title": "Arte Funerária no Cemitério – Visita guiada",
+    "category": "Visitas",
+    "date": "2026-11-14",
+    "time": "10:00",
+    "location": "Cemitério",
+    "price": "Gratuito",
+    "description": "14 novembro | 10h00 O cemitério da Vila Chã guarda memórias, histórias e apresenta importantes representações de arte funerária, em especial sobre antigas profissões. Público em geral",
+    "descriptionFull": "14 novembro | 10h00 O cemitério da Vila Chã guarda memórias, histórias e apresenta importantes representações de arte funerária, em especial sobre antigas profissões. Público em geral\n\nGratuito Inscrição obrigatória no Posto de Turismo do Barreiro (212 068 287 ou postodeturismo@cm-barreiro.pt)\n\nLimite: 20 participantes Duração: 120 min. Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/arte-funeraria-no-cemiterio-visita-guiada/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650_Cemiterio-da-Vila-Cha.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "contacts": "212 068 287 · 212 068 287",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:47.385Z"
+  },
+  {
+    "id": "o-jardim-secreto-no-clube-de-leitura-junior",
+    "title": "O Jardim Secreto no Clube de Leitura Júnior",
+    "category": "Leitura",
+    "date": "2026-11-14",
+    "time": "11:00",
+    "location": "Biblioteca Municipal",
+    "price": "",
+    "description": "14 novembro | 11h00",
+    "descriptionFull": "14 novembro | 11h00\n\nBiblioteca Municipal do Barreiro\n\nGostas de livros? Vem partilhar as tuas ideias e viajar nas entrelinhas dos livros. 10ª sessão com o livro “O jardim secreto”, de Mariah Marsden e Hanna Luechtefeld.\n\nPúblico-alvo: 10 aos 14 anos\n\nDuração: 60 min.\n\nInscrição gratuita através do e-mail: biblioteca.municipal@cm-barreiro.pt\n\nOrg.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/o-jardim-secreto-no-clube-de-leitura-junior/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/05/Clube-Leitura-Teen-CMB_1920x650px-Site-SEO-1.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:47.339Z"
+  },
+  {
+    "id": "aulas-de-chi-kung-ativo2830-novembro-dezembro-2026",
+    "title": "Aulas de Chi Kung | @tivo2830",
+    "category": "Desporto",
+    "date": "2026-11-15",
+    "endDate": "2026-12-06",
+    "time": "09:00",
+    "location": "Parque da Cidade",
+    "price": "Gratuito",
+    "description": "15 novembro, 6 e 20 dezembro | 09h00 De outubro a fevereiro na Sede da AureaGym – Associação Desportiva (de março a setembro no Parque da Cidade).",
+    "descriptionFull": "15 novembro, 6 e 20 dezembro | 09h00 De outubro a fevereiro na Sede da AureaGym – Associação Desportiva (de março a setembro no Parque da Cidade).\n\nAulas promovidas pelo departamento de Chi Kung “Artes Energéticas e Qi Gong Terapêutico de Portugal” da AureaGym. Público em geral Gratuito\n\n+INFO sobre @tivo2830 Org.: AureaGym Parceria: CMBCâmara Municipal do Barreiro\n\n+Info sobre \"@tivo 2830\" anterior evento anterior próximo próximo evento var staticUrl = \"https://www.cm-barreiro.pt/wp-content/themes/gsk-portal-institucional\"; eventsCoordinates = {\"lat\":\"38.648291906113\",\"long\":\" -9.061370102869732\"}; mapAddress = \"\"; Data 15 Novembro 2026 6 Dezembro 2026 20 Dezembro 2026 Local AureaGym Associação Desportiva Horário 9h00",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/aulas-de-chi-kung-ativo2830-novembro-dezembro-2026/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2024/01/logo_ativo2830_thumb1920x650.jpg",
+    "organizer": "AureaGym Parceria: CMBCâmara Municipal do Barreiro",
+    "contacts": "291906113",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:06.258Z"
+  },
+  {
+    "id": "fotografia-no-barreiro-2026",
+    "title": "Fotografia no Barreiro 2026",
+    "category": "Exposição",
+    "date": "2026-11-21",
+    "endDate": "2027-01-17",
+    "time": "16:00",
+    "location": "nascem,",
+    "price": "Gratuito",
+    "description": "“Fotografia no Barreiro”, de 21 de novembro de 2026 a 17 de janeiro de 2027, no Auditório Municipal Augusto Cabrita. Inaugurações no dia 21 de novembro, pelas 16h00.",
+    "descriptionFull": "“Fotografia no Barreiro”, de 21 de novembro de 2026 a 17 de janeiro de 2027, no Auditório Municipal Augusto Cabrita. Inaugurações no dia 21 de novembro, pelas 16h00.\n\nEsta edição de Fotografia no Barreiro reúne o olhar de três fotógrafos sobre diferentes realidades do mundo contemporâneo. Em “Nómadas do Oceano e Sinfonia de Neptuno”, Luís Quinta revela a extraordinária diversidade e beleza da vida marinha, dando a conhecer espécies e universos que permanecem, em grande parte, desconhecidos e cuja sobrevivência se encontra ameaçada pela ação humana. Em “Ponte Vasco da Gama no pulsar da construção”, Rosa Reis regista, através da fotografia, as diferentes etapas de uma das mais marcantes obras de engenharia sobre o rio Tejo, testemunhando a dimensão da construção e o contributo de todos os que nela participaram. Já em “Plastic Bitch”, Cláudia Clemente confronta-nos com uma realidade incómoda: o consumismo desenfreado, a poluição e a produção excessiva de resíduos, num retrato crítico da sociedade contemporânea.\n\nEmbora partam de temas e abordagens distintas, as três exposições convidam a olhar para além das imagens, revelando histórias, processos e contradições que marcam a nossa relação com o mundo. Entre a contemplação, a memória e o questionamento, a fotografia afirma-se aqui como uma forma de conhecer a realidade, preservar testemunhos e despertar o olhar crítico de quem observa.\n\nPúblico em geral Gratuito Organização: CMBCâmara Municipal do Barreiro\n\nEsta coleção de fotografias é uma simbólica celebração das milhares de formas de vida que habitam o mar português, criaturas que, apesar de fazerem parte do nosso património natural, pouco ou nada conhecemos.\n\nEste conjunto de imagens a preto e branco nasce de várias ideias. Porque, vivendo num ambiente monocromático de azuis, os tons de cinzento enaltecem as silhuetas, reforçam as formas e revelam, de uma forma única, a beleza de cada indivíduo. Porque pouco sabemos sobre muitos destes animais. Apesar de nos poderem parecer banais e familiares, continuam, em muitos casos, a ser completos desconhecidos. De algumas espécies conhecemos apenas alguns dados biométricos. O resto das suas vidas permanece envolto em segredos e mistérios. Mal conhecemos as suas rotas migratórias, as zonas onde nascem, a forma como se organizam socialmente, os locais de acasalamento, os seus métodos de comunicação ou tantos outros aspetos fundamentais das suas vidas. E porque, enquanto a ciência ainda p",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/fotografia-no-barreiro-2026/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/Fotografia-no-Barreiro-2026-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "anização: CMB\\n \\nExposiç&oti",
+    "contacts": "920155711",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:48:57.572Z"
+  },
+  {
+    "id": "molda-brinda",
+    "title": "Molda & Brinda",
+    "category": "Comunidade",
+    "date": "2026-11-21",
+    "time": "17:00",
+    "location": "Moinho",
+    "price": "37,50€",
+    "description": "Molda & Brinda é uma experiência que junta criatividade, cerâmica e vinho num ambiente descontraído e divertido, que acontece dia 21 de novembro, entre as 17h00 e as 19h00. Durante o encontro, os participantes são convidados a pintar um frapé e personalizar es",
+    "descriptionFull": "Molda & Brinda é uma experiência que junta criatividade, cerâmica e vinho num ambiente descontraído e divertido, que acontece dia 21 de novembro, entre as 17h00 e as 19h00. Durante o encontro, os participantes são convidados a pintar um frapé e personalizar esta peça de forma original e ao seu gosto, enquanto desfrutam de uma seleção de vinhos e de um momento de convívio. Um projeto pensado para experimentar, criar com as próprias mãos, aprender algo novo e claro, brindar à criatividade! Para mais informações e inscrições: E-mail: postodeturismo@cm-barreiro.pt\n\nOrg.: CMBCâmara Municipal do Barreiro Parceiro: Rita Zorro e Casa de Sabicos Valor: 37,50€",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/molda-brinda/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-Site-Destaque-SEO-3.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro Parceiro: Rita Zorro",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:45.063Z"
+  },
+  {
+    "id": "visita-guiada-ao-campo-arqueologico",
+    "title": "Visita guiada ao Campo Arqueológico",
+    "category": "Visitas",
+    "date": "2026-11-21",
+    "time": "10:00",
+    "location": "CEA – Centro",
+    "price": "Gratuito",
+    "description": "21 novembro | 10h00 O CICAMMCentro de Interpretação do Campo Arqueológico da Mata da Machada – Centro de Interpretação do Campo Arqueológico da Mata da Machada, oferece aos visitantes uma exposição que os ajudará a compreender o que foi o complexo olei",
+    "descriptionFull": "21 novembro | 10h00 O CICAMMCentro de Interpretação do Campo Arqueológico da Mata da Machada – Centro de Interpretação do Campo Arqueológico da Mata da Machada, oferece aos visitantes uma exposição que os ajudará a compreender o que foi o complexo oleiro existente na época dos Descobrimentos. A iniciativa inclui uma visita a um forno cerâmico dos séculos XV-XVI.\n\nPúblico em geral Gratuito Inscrição obrigatória no Posto de Turismo do Barreiro (212 068 287 ou postodeturismo@cm-barreiro.pt)\n\nLimite: 20 participantes Duração: 120 min. Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/visita-guiada-ao-campo-arqueologico/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-Visitas.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "contacts": "212 068 287",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:45.113Z"
+  },
+  {
+    "id": "mas-que-raio-e-um-agamografo",
+    "title": "Mas que raio é um Agamógrafo?",
+    "category": "Exposição",
+    "date": "2026-11-21",
+    "time": "10:30",
+    "location": "Biblioteca Municipal",
+    "price": "Gratuito",
+    "description": "Nesta oficina vamos explorar a Arte Cinética, através da construção de um Agamógrafo, uma criação surpreendente que se transforma perante os nossos olhos. Cada participante dará vida a uma obra capaz de mostrar diferentes imagens dependendo do ",
+    "descriptionFull": "Nesta oficina vamos explorar a Arte Cinética, através da construção de um Agamógrafo, uma criação surpreendente que se transforma perante os nossos olhos. Cada participante dará vida a uma obra capaz de mostrar diferentes imagens dependendo do ângulo de observação.\n\n10h30 às 12h00\n\nBiblioteca Municipal do Barreiro\n\nMáx: 15 crianças\n\nPúblico-alvo: 8 aos 14 anos\n\nGratuito mediante inscrição em: biblioteca.municipal@cm-barreiro.pt\n\nOrg.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/mas-que-raio-e-um-agamografo/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/Mas-que-raio-e-um-Agamografo-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:47.553Z"
   },
   {
     "id": "meeting-1-do-circuito-de-natacao-do-barreiro-2026-2027",
     "title": "Meeting 1 do Circuito de Natação do Barreiro 2026/2027",
     "category": "Desporto",
     "date": "2026-11-22",
+    "endDate": "2026-11-22",
     "time": "09:30",
     "location": "Piscina Municipal",
     "price": "",
@@ -7114,7 +7344,152 @@
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/2026-11-22-Circuito-Natacao_Meeting1_1920x650.jpg",
     "organizer": "anização: Associação d",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:35.796Z"
+    "scrapedAt": "2026-12-23T13:49:43.303Z"
+  },
+  {
+    "id": "mercado-de-natal",
+    "title": "Mercado de Natal",
+    "category": "Comunidade",
+    "date": "2026-11-24",
+    "endDate": "2027-01-06",
+    "location": "cada pessoa possa sentir um bocadinho",
+    "price": "",
+    "description": "O Natal está a chegar e com ele, a magia, a luz e a alegria desta época tão especial. Vamos transformar o nosso Mercado num espaço cheio de encanto e espírito natalício. Entre a grande árvore de Natal e as decorações, criamos um ambiente",
+    "descriptionFull": "O Natal está a chegar e com ele, a magia, a luz e a alegria desta época tão especial. Vamos transformar o nosso Mercado num espaço cheio de encanto e espírito natalício. Entre a grande árvore de Natal e as decorações, criamos um ambiente acolhedor onde cada pessoa possa sentir um bocadinho da magia do Natal, porque o mais bonito desta quadra não é o que se compra, mas aquilo que criamos juntos.\n\nPara mais informações: postodeturismo@cm-barreiro.pt Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/mercado-de-natal/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/AF_Thumbnail-SEO_1920x650-Mercado-de-Natal.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:00.309Z"
+  },
+  {
+    "id": "apresentacao-da-candidatura-barreiro-capital-portuguesa-da-cultura-2028",
+    "title": "Apresentação Barreiro Capital Portuguesa da Cultura 2028",
+    "category": "Comunidade",
+    "date": "2026-11-25",
+    "time": "19:00",
+    "location": "Casa",
+    "price": "",
+    "description": "Apresentação Pública da Candidatura “Barreiro Capital Portuguesa da Cultura 2028”",
+    "descriptionFull": "Apresentação Pública da Candidatura “Barreiro Capital Portuguesa da Cultura 2028”\n\nNo dia 25 de novembro, o Barreiro vai fazer história! A Apresentação Pública da Candidatura “Barreiro Capital Portuguesa da Cultura 2028” vai acontecer às 19h00, no auditório da Casa da Cidadania Cabós Gonçalves e conta com a presença do Presidente da Câmara Municipal do Barreiro, Frederico Rosa, e do Comissário da candidatura, José Pacheco Pereira.\n\nA cultura do Barreiro nasceu das fábricas, do talento e da união e a sua presença fará a diferença neste futuro que todos queremos alcançar.",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/apresentacao-da-candidatura-barreiro-capital-portuguesa-da-cultura-2028/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/CPC_BRR_Imagem-thumbnail-para-SEO-1920-x-650px--scaled.jpg",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:37.088Z"
+  },
+  {
+    "id": "iii-encontro-de-bibliotecas-do-barreiro",
+    "title": "III Encontro de Bibliotecas do Barreiro",
+    "category": "Leitura",
+    "date": "2026-11-26",
+    "endDate": "2026-11-27",
+    "time": "09:00",
+    "location": "Biblioteca Municipal",
+    "price": "Gratuito",
+    "description": "26 e 27 novembro | 09h00 às 20h00 | Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas III Encontro de Bibliotecas do Barreiro “Bibliotecas em diálogo: Leitura, ecrãs e sono” O Grupo de Trabalho de Bibliotecas do Barreiro promove um encontro sub",
+    "descriptionFull": "26 e 27 novembro | 09h00 às 20h00 | Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas III Encontro de Bibliotecas do Barreiro “Bibliotecas em diálogo: Leitura, ecrãs e sono” O Grupo de Trabalho de Bibliotecas do Barreiro promove um encontro subordinado ao tema “Bibliotecas em Diálogo: Leitura, ecrãs e sono”.\n\nPúblico em geral Gratuito, mediante inscrição no link: https://www.canva.com/design/DAHX7MvDlCc/FdvFNIDVJqsWmfQz-4BlkA/view?utm_content=DAHX7MvDlCc&utm_campaign=designshare&utm_medium=link2&utm_source=uniquelinks&utlId=h4644315ccd\n\n09h00 | Receção\n\n09h15 | Sessão de abertura\n\n09h45 | Visionamento de Vídeos com testemunhos de alunos, professores, pais/encarregados de educação e assistentes operacionais – pergunta(s) chave\n\n10h00 | Conferência – Lê-se hoje de forma diferente?\n\n11h30 | Painel 1 – Apresentação de Práticas de Bibliotecas do Concelho do Barreiro\n\n13h00 | Almoço\n\n14h15 | Visionamento de Vídeos com testemunhos de alunos, professores, pais/encarregados de educação e assistentes operacionais – pergunta(s) chave\n\n14h30 | Painel 2 – Legislação e Impactos do uso do telemóvel\n\nDiretores de Agrupamento\n\n16h00 | Painel 3 – “Nós, os alunos, e os ecrãs”\n\n18h30 | Receção dos participantes, pais e encarregados de educação e comunidade em geral\n\n19h00 | Painel 4 – Leitura, ecrãs e sono\n\n08h45 | Receção dos participantes nas sessões simultâneas de Workshops\n\n09h00 | Workshop 1 – Leitura, Biblioteca Escolar e Currículo: desafios transversais\n\n09h00 | Workshop 2 – Assistente de IA nas aprendizagens: potencialidades éticas e pedagógicas\n\n11h30 | Workshop 3 – Hábitos do sono e repercussões nas aprendizagens e bem-estar dos estudantes\n\n11h30 | Workshop 4 – Leitura e Ecrãs: desafios da leitura em diferentes suportes\n\n13h45 | Almoço\n\n14h30 | Sessão – Educar com sorrisos\n\n15h15 | Sessão – Entre a evidência e a arte: a leitura e a cultura como promotoras de bem-estar\n\n16h00 | Partilha das aprendizagens realizadas nos workshops\n\n17h30 | Reflexões finais\n\n18h00 | Sessão de Encerramento\n\nOrg.: CMBCâmara Municipal do Barreiro, RBE e Grupo de Trabalho das Bibliotecas do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/iii-encontro-de-bibliotecas-do-barreiro/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/III-Encontro-Bibliotecas-do-Barreiro_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro, RBE e Grupo de Traba",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:37.193Z"
+  },
+  {
+    "id": "workshops-de-velas",
+    "title": "Workshops de Velas Artesanais – Edição de Natal",
+    "category": "Workshop",
+    "date": "2026-11-28",
+    "endDate": "2026-12-12",
+    "time": "09:00",
+    "location": "Mercado Municipal",
+    "price": "",
+    "description": "Dê asas à criatividade neste Natal!",
+    "descriptionFull": "Dê asas à criatividade neste Natal!\n\nEstão a chegar dois workshops de Velas Artesanais – Edição de Natal, uma oportunidade para aprender a criar velas personalizadas e preparar peças únicas para esta época tão especial.\n\nInício às 9h00 | Duração aproximada: 4 horas\n\nMercado Municipal do Lavradio – Loja 3\n\nUma iniciativa com o parceiro Florista Com Arte.\n\nMais informações e inscrições no local, junto da Florista Com Arte, ou através do telefone 21 206 82 88.\n\nVenha descobrir a arte de criar velas e dar um toque especial ao seu Natal!\n\nOrg.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/workshops-de-velas/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/1920x650_thumbnail_Workshop_velas.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:17.981Z"
+  },
+  {
+    "id": "visita-ao-patrimonio-industrial-da-cuf-11",
+    "title": "Visita ao Património Industrial da CUF",
+    "category": "Visitas",
+    "date": "2026-11-28",
+    "time": "10:00",
+    "location": "Barreiro",
+    "price": "Gratuito",
+    "description": "28 novembro | 10h00 Esta iniciativa pretende dar a conhecer o património do antigo complexo da Companhia União Fabril, construído nos inícios do século XX, e ainda hoje uma das imagens de marca do Barreiro. Público em geral",
+    "descriptionFull": "28 novembro | 10h00 Esta iniciativa pretende dar a conhecer o património do antigo complexo da Companhia União Fabril, construído nos inícios do século XX, e ainda hoje uma das imagens de marca do Barreiro. Público em geral\n\nGratuito Inscrição obrigatória no Posto de Turismo do Barreiro (212 068 287 ou postodeturismo@cm-barreiro.pt)\n\nLimite: 20 participantes Duração: 120 min. Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/visita-ao-patrimonio-industrial-da-cuf-11/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-Visita_CUF.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "contacts": "212 068 287 · 212 068 287",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:32.096Z"
+  },
+  {
+    "id": "sk8gasoline-ativo2830-novembro-2026",
+    "title": "Sk8G@soline | @tivo2830",
+    "category": "Comunidade",
+    "date": "2026-11-28",
+    "time": "10:00",
+    "location": "Skate Park",
+    "price": "Gratuito",
+    "description": "28 novembro | 10h00 | Skate Park do Parque da Cidade",
+    "descriptionFull": "28 novembro | 10h00 | Skate Park do Parque da Cidade\n\nAulas de iniciação ao skate integradas no projeto @tivo2830. Público-alvo: M/7 Gratuito\n\n+Info sobre o Programa de atividades físicas e desportivas regulares @tivo2830. Org.: CMBCâmara Municipal do Barreiro Parceria: Gasoline ACD\n\n+Info sobre \"@tivo 2830\" anterior evento anterior próximo próximo evento var staticUrl = \"https://www.cm-barreiro.pt/wp-content/themes/gsk-portal-institucional\"; eventsCoordinates = {\"lat\":\"38.648357893736836\",\"long\":\" -9.05748699622144\"}; mapAddress = \"Skate Park do Parque da Cidade do Barreiro\"; Data 28 Novembro 2026 Local Skate Park do Parque da Cidade do Barreiro Horário 10h00",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/sk8gasoline-ativo2830-novembro-2026/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2025/10/logo_ativo2830_thumb1920x650.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro Parceria: Gasoline AC",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:34.461Z"
+  },
+  {
+    "id": "hora-do-conto-com-pozinhos-de-perlimpimpim-do-inicio-ao-fim-de-ana-frias-8",
+    "title": "Hora do Conto com pozinhos de perlimpimpim do início ao fim, de Ana Frias",
+    "category": "Leitura",
+    "date": "2026-11-28",
+    "time": "11:00",
+    "location": "Biblioteca Municipal",
+    "price": "Gratuito",
+    "description": "28 novembro | 11h00 e 16h00",
+    "descriptionFull": "28 novembro | 11h00 e 16h00\n\nBiblioteca Municipal do Barreiro\n\nCom a história “Eu vi mesmo um mamute!”, de Alex Willmore.\n\nPúblico-alvo: 2 aos 7 anos\n\nGratuito mediante inscrição através do e-mail: biblioteca.municipal@cm-barreiro.pt\n\nLimite: 12 crianças e acompanhantes\n\nDuração: 45 min.\n\nOrg.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/hora-do-conto-com-pozinhos-de-perlimpimpim-do-inicio-ao-fim-de-ana-frias-8/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/Hora-do-Conto-NOV-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:34.401Z"
+  },
+  {
+    "id": "missao-floresta",
+    "title": "Missão Floresta",
+    "category": "Comunidade",
+    "date": "2026-11-28",
+    "time": "09:30",
+    "location": "Centro",
+    "price": "",
+    "description": "No âmbito do Dia da Floresta Autóctone, convidamos a população para se juntar à proteção e preservação da Mata Nacional da Machada numa ação de plantação de espécies autóctones e controlo de esp&e",
+    "descriptionFull": "No âmbito do Dia da Floresta Autóctone, convidamos a população para se juntar à proteção e preservação da Mata Nacional da Machada numa ação de plantação de espécies autóctones e controlo de espécies invasoras.\n\nParticipe na ‘Missão Floresta’, numa manhã ao ar livre em que todos juntos protegemos a nossa Mata Nacional e cuidamos do futuro.\n\nEsta iniciativa, aberta a toda a população, está marcada para sábado, 28 de novembro, entre as 09h30 e as 12h00. O ponto de encontro com os participantes será junto do Centro de Educação Ambiental da Mata Nacional da Machada.\n\nAs inscrições devem ser feitas a partir de hoje, 12 de novembro, através da Linha Verde 800 912 070.\n\nReserve o seu lugar nesta iniciativa.\n\nJunte família e amigos, inscrevam-se e participem!",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/missao-floresta/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/SEO.png",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:34.357Z"
+  },
+  {
+    "id": "concerto-de-orgao-e-flauta-barroca",
+    "title": "Concerto de Órgão e Flauta Barroca",
+    "category": "Música",
+    "date": "2026-11-29",
+    "time": "16:00",
+    "location": "estudou",
+    "price": "Gratuito",
+    "description": "29 novembro de 2026 | 16h00 | Igreja de Nossa Srª do Rosário, Barreiro",
+    "descriptionFull": "29 novembro de 2026 | 16h00 | Igreja de Nossa Srª do Rosário, Barreiro\n\nOrgão: Samuel Monteiro\n\nFlauta Barroca: Alexandre Andrade\n\nUm órgão, uma flauta Música de Arauxo, Bruna, Marcello, Seixas e Scarlatti\n\nFrancisco Correa de Arauxo (1584-1654) Tiento y Discurso 2 de segundo tono, FO2\n\nBenedetto Marcello (1686-1739) Sonata V em Sol Maior, Opus 2: – Adagio – Allegro – Adagio – Allegro\n\nPablo Bruna (1611-1679) Tiento de 1º tom de mão direita*\n\nCarlos Seixas (1704-1742) Sonata em ré menor, nº 23\n\n– Adagio – Giga, Allegro – Minuet\n\nAnónimo Português (Séc. XVIII) Sonata p.a Órgão [de Arouca]*\n\nDomenico Scarlatti (1685-1757) Sonata K. 91 – Grave – Allegro – Grave – Allegro\n\n*Órgão Solo\n\nNatural de Lisboa (1998), Samuel Alexandre Monteiro iniciou os seus estudos com Desdémona Pereira, prosseguindo com o professor André Ferreira. Concluiu o curso profissional de instrumentista de tecla (órgão) na Escola Artística de Música do Conservatório Nacional, onde estudou com António Duarte, bem como o VI Curso de Música Litúrgica, sob a direção de Tiago Ferreira. É licenciado em Música, com especialização em órgão, pela Universidade de Aveiro, onde estudou com António Mota, encontrando-se atualmente a frequentar o Mestrado em Ensino de Música na mesma instituição. Complementou a sua formação artística com a participação em cursos e masterclasses de órgão em Portugal, Espanha e Alemanha com reconhecidos professores como Pieter van Dijk, Michael Bouvard, Olivier Latry, Bálint Karosi, Enrico Vaccari, Giampaolo di Rosa, Krzysztof Urbaniak e Pavel Černý. Tem particular interesse pelo repertório para órgão histórico português, área na qual trabalhou com António Duarte, Jesús Gonzalo, Óscar Candendo e Roberto Fresco.\n\nComo intérprete, apresenta-se regularmente tanto a solo como integrado em conjuntos, destacando-se apresentações no Mosteiro de Refojos, na inauguração do órgão Sá Couto em São João da Pesqueira, no Festival Internacional de Órgão e Música Sacra do Porto, bem como noutros festivais e ciclos de órgão em Paço de Arcos, Viana do Castelo e Leiria. Em 2025 integrou o júri do XIII Concurso Nacional de Órgão, organizado pela Academia de Vila Verde. É atualmente organista titular na Igreja da Sagrada Família da Praia da Barra (Aveiro) e no Santuário Diocesano de Nossa Senhora da Assunção de Vilas Boas (Bragança). Como docente, leciona na ",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-de-orgao-e-flauta-barroca/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/1920x650-Site-Destaque-SEO.jpg",
+    "organizer": "ão: Samuel Monteiro Flauta Barroca: Alexand",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:31.900Z"
   },
   {
     "id": "concerto-comemorativo-do-33o-aniversario-do-coral-tab",
@@ -7124,48 +7499,248 @@
     "time": "16:30",
     "location": "Auditório Municipal Augusto Cabrita Horário: 16h30 Org",
     "price": "3€",
-    "description": "01 dezembro | 16h30 Auditório Municipal Augusto Cabrita Concerto Comemorativo do 33º aniversário do Coral TAB O Coral TAB celebra uma marca histórica: 33 anos de dedicação à música, à cultura e à comunidade. São mais de tr&ec",
-    "descriptionFull": "01 dezembro | 16h30 Auditório Municipal Augusto Cabrita Concerto Comemorativo do 33º aniversário do Coral TAB O Coral TAB celebra uma marca histórica: 33 anos de dedicação à música, à cultura e à comunidade. São mais de três décadas a transformar pautas em emoções e a unir vozes que contam histórias. Para comemorar este aniversário tão especial, convidamos todos os amigos, familiares e amantes de música a juntarem-se a nós num concerto comemorativo imperdível. Será uma tarde memorável, repleto de harmonia e com um repertório nunca por nós explorado que viaja pelo melhor da história musical. A vossa presença é o maior presente que podemos receber para cantar os Parabéns a este percurso inesquecível.\n\nPúblico-alvo: M/6 Ingresso: 3€ +Info. e venda de ingressos: AMACAuditório Municipal Augusto Cabrita (212 068 230 ou bilheteira@cm-barreiro.pt), Posto de Turismo do Barreiro (212 068 287) ou Welcome Center (212 068 535) Org.: CMBCâmara Municipal do Barreiro e Coral TAB",
+    "description": "01 dezembro | 16h30 | Auditório Municipal Augusto Cabrita",
+    "descriptionFull": "01 dezembro | 16h30 | Auditório Municipal Augusto Cabrita\n\nO Coral TAB celebra uma marca histórica: 33 anos de dedicação à música, à cultura e à comunidade. São mais de três décadas a transformar pautas em emoções e a unir vozes que contam histórias. Para comemorar este aniversário tão especial, convidamos todos os amigos, familiares e amantes de música a juntarem-se a nós num concerto comemorativo imperdível. Será uma tarde memorável, repleto de harmonia e com um repertório nunca por nós explorado que viaja pelo melhor da história musical. A vossa presença é o maior presente que podemos receber para cantar os Parabéns a este percurso inesquecível.\n\nPúblico-alvo: M/6 Ingresso: 3€\n\n+Info. e venda de ingressos: AMACAuditório Municipal Augusto Cabrita (212 068 230 ou bilheteira@cm-barreiro.pt), Posto de Turismo do Barreiro (212 068 287) ou Welcome Center (212 068 535) Org.: CMBCâmara Municipal do Barreiro e Coral TAB",
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-comemorativo-do-33o-aniversario-do-coral-tab/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650px-Site-SEO-1.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro e Coral TAB anterior",
     "contacts": "212 068 230 · 212 068 287 · 212 068 535",
+    "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:32.682Z"
+    "scrapedAt": "2026-12-23T13:49:31.995Z"
+  },
+  {
+    "id": "forum-desafios-da-lei-tutelar-educativa-a-intervencao-na-comunidade",
+    "title": "Fórum Desafios da Lei Tutelar Educativa – A Intervenção da Comunidade",
+    "category": "Comunidade",
+    "date": "2026-12-03",
+    "time": "09:00",
+    "location": "Auditório Municipal Augusto Cabrita",
+    "price": "",
+    "description": "A Câmara Municipal do Barreiro, com o apoio do Grupo de trabalho “Pensar o Direito e a Cidadania na Comunidade Escolar” promovem o primeiro Fórum intitulado “Desafios da Lei Tutelar Educativa – A Intervenção da Comunidade”, no próximo d",
+    "descriptionFull": "A Câmara Municipal do Barreiro, com o apoio do Grupo de trabalho “Pensar o Direito e a Cidadania na Comunidade Escolar” promovem o primeiro Fórum intitulado “Desafios da Lei Tutelar Educativa – A Intervenção da Comunidade”, no próximo dia 3 de dezembro, pelas 09h00, no Auditório Municipal Augusto Cabrita (AMACAuditório Municipal Augusto Cabrita).\n\nO programa do evento contará com a participação de preletores representantes de diversas entidades, promovendo a partilha de conhecimentos e experiências nas áreas da justiça juvenil, proteção de crianças e jovens, educação saúde, segurança, ação social, acolhimento residencial, ensino superior e comunidade, procurando assegurar uma representação alargada e multidisciplinar dos diferentes sistemas que intervêm junto das crianças e jovens abrangidos pela Lei Tutelar Educativa.\n\nA Inscrição é gratuita e obrigatória e deverá ser efetuada até ao dia 26 de novembro, neste link: https://forms.gle/qUmuEc5Bqn8xkcyVA\n\n09h00 | Abertura do Secretariado\n\n09h30 | Sessão de Abertura\n\nPresidente da Câmara Municipal do Barreiro – Frederico Rosa Diretor-Geral de Reinserção e Serviços Prisionais – Orlando Carvalho Presidente do Conselho Regional de Lisboa da Ordem dos Advogados – Telmo Guerreiro Semião\n\n10h00 | PAINEL I\n\n“O Sistema Tutelar Educativo perante os Novos Desafios Digitais e Grupais”\n\nAbordagem Comportamental, Avaliação de Risco e Ofensas Sexuais Juvenis Cristina Soeiro – Presidente da Associação Portuguesa de Apoio à Vítima – APAV\n\nRadicalização Online e Ameaças Tecnológicas Inspetor-Chefe Hugo Silva – Polícia Judiciária\n\nRealidade Grupal, Policiamento e Fenómeno de Rua Intendente Sofia Gordinho – Polícia de Segurança Pública\n\nModerador do Painel: João D’Oliveira Coias – Psicólogo, Ex-diretor de Serviços de Justiça Juvenil, Ex-subdirector geral da DGRSP\n\n12h00 | Apresentação das conclusões do Painel I\n\nMelanie Tavares – Coordenadora da Mediação Escolar do Instituto de Apoio à Criança – IAC\n\nAlmoço livre\n\n14h00 | PAINEL II\n\n“A Decisão Judicial, Mediação e a Execução de Medidas no Sistema Tutelar”\n\nA Aplicação Prática da Lei Tutelar e os Desafios nos Tribunais de Menores António José Fialho – Juiz Presidente da Comarca de Setúbal\n\nOs Direitos das Crianças e a Articulação com o Sistema de Promoção e Proteção/Diferenç",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/forum-desafios-da-lei-tutelar-educativa-a-intervencao-na-comunidade/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/AF_Thumbnail-SEO_1920x650-Forum-Lei-Tutelar.jpg",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:29.717Z"
+  },
+  {
+    "id": "mercado-de-arte-de-natal-3",
+    "title": "Mercado de Arte de Natal",
+    "category": "Comunidade",
+    "date": "2026-12-05",
+    "endDate": "2026-12-06",
+    "time": "15:00",
+    "location": "Auditório Municipal Augusto Cabrita",
+    "price": "Gratuito",
+    "description": "05 e 06 dezembro | 15h00 às 20h00 | Auditório Municipal Augusto Cabrita – Piso 1 Mercado de Arte de Natal",
+    "descriptionFull": "05 e 06 dezembro | 15h00 às 20h00 | Auditório Municipal Augusto Cabrita – Piso 1 Mercado de Arte de Natal\n\nDescubra, apoie e compre arte de artistas visuais do Barreiro.\n\nO Mercado de Arte de Natal realiza-se através de convites dirigidos a artistas visuais do Barreiro, com o objetivo de dar a conhecer e valorizar o seu talento e as suas obras.\n\nPúblico em geral Gratuito mediante lotação do espaço Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/mercado-de-arte-de-natal-3/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/Mercado-Natal-2026_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:20.299Z"
+  },
+  {
+    "id": "os-guardioes-do-natal-espetaculo-de-natal",
+    "title": "Os Guardiões do Natal – Espetáculo de Natal",
+    "category": "Teatro",
+    "date": "2026-12-05",
+    "time": "16:00",
+    "location": "Auditório Municipal Augusto Cabrita 5",
+    "price": "5€",
+    "description": "5 de dezembro | 16h00",
+    "descriptionFull": "5 de dezembro | 16h00\n\nAuditório Municipal Augusto Cabrita\n\nDurante a Gala das Bengalas de Ouro, algo inesperado acontece: o Pai Natal desaparece. Perante o perigo, ressurge uma antiga lenda, quando o Natal corre risco, despertam os Guardiões do Natal. Três Guardiões regressam e acompanhados por dois fiéis ajudantes do Pai Natal, partem numa jornada para salvar o Natal antes que seja tarde demais. Entre momentos de humor, emoção e música, Os Guardiões do Natal – O Musical lembra-nos que o verdadeiro Natal não pertence a uma só figura, mas a todos nós.\n\nUm musical familiar, da Companhia de teatro O Gato Escaldado, com canções originais e uma mensagem intemporal: enquanto houver bondade e amor, o Natal nunca desaparecerá.\n\nPúblico- alvo: M/3\n\nDuração: 60 minutos\n\nIngresso: 5€ (Plateia e frisas)\n\n+Info e venda de ingressos: AMACAuditório Municipal Augusto Cabrita (212 068 230, ou bilheteira@cm-barreiro.pt) e Posto de Turismo do Barreiro (212 068 287)\n\nOrg.: CMBCâmara Municipal do Barreiro\n\nApoio: DGARTESDireção-Geral das Artes",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/os-guardioes-do-natal-espetaculo-de-natal/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/Os-Guardioes-de-Natal-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro Apoio: DGARTESDireção",
+    "contacts": "212 068 230 · 212 068 287",
+    "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:25.240Z"
+  },
+  {
+    "id": "o-pai-natal-trouxe-vinho",
+    "title": "O Pai Natal trouxe vinho?",
+    "category": "Comunidade",
+    "date": "2026-12-05",
+    "time": "16:00",
+    "location": "Moinho",
+    "price": "12€",
+    "description": "05 de dezembro | 16h00 às 18h00 | Moinho de Maré Pequeno – Centro Interpretativo",
+    "descriptionFull": "05 de dezembro | 16h00 às 18h00 | Moinho de Maré Pequeno – Centro Interpretativo\n\nPorque uma boa mesa de Natal e de Passagem de Ano também se faz de bons vinhos! Nesta prova comentada, vamos descobrir diferentes vinhos, conhecer as suas características e perceber quais combinam melhor com os sabores e momentos das nossas mesas festivas. Uma prova descontraída, pensada para ajudar a escolher o vinho certo para brindar, acompanhar a refeição e tornar cada encontro ainda mais especial.\n\nAfinal… se o Pai Natal não trouxe vinho, talvez esteja na hora de o escolhermos nós! Para mais informações e inscrições: postodeturismo@cm-barreiro.pt M/18\n\nOrg.: CMBCâmara Municipal do Barreiro Parceiro: Wine Concept com Luís Rodrigues Valor: 12€ por pessoa. Dedutível na compra de vinhos superior a 48€",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/o-pai-natal-trouxe-vinho/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-Site-Destaque-SEO-5.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro Parceiro: Wine Concep",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:29.725Z"
+  },
+  {
+    "id": "apresentacao-do-livro-retalhos-de-poesia",
+    "title": "Apresentação do livro Retalhos de poesia",
+    "category": "Leitura",
+    "date": "2026-12-05",
+    "time": "16:00",
+    "location": "Biblioteca Municipal",
+    "price": "Gratuito",
+    "description": "05 dezembro | 16h00 | Biblioteca Municipal do Barreiro – Sala Multiusos Apresentação do livro “Retalhos de poesia” de Gina Manjua",
+    "descriptionFull": "05 dezembro | 16h00 | Biblioteca Municipal do Barreiro – Sala Multiusos Apresentação do livro “Retalhos de poesia” de Gina Manjua\n\nGina Manjua, de Faro, Algarve, é escritora, ativista pela inclusão e ativista cultural portuguesa. Autora de sete livros. O seu trabalho centra-se na inclusão social, na dignidade humana e no empoderamento através da literatura, usando a expressão artística como ferramenta de participação social. A sua escrita parte da experiência vivida e cruza literatura, arte e reflexão, dirigindo-se a crianças e adultos com uma mensagem clara: todos temos um lugar e cada pessoa tem uma história que merece ser ouvida.\n\nPúblico em geral Gratuito Org.: CMBCâmara Municipal do Barreiro e Autora",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/apresentacao-do-livro-retalhos-de-poesia/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/1920x650-apresentacao-de-livro_-Gina-Manjua.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro e Autora anterior eve",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:29.505Z"
+  },
+  {
+    "id": "festa-mundial-da-animacao-3",
+    "title": "Festa Mundial da Animação",
+    "category": "Cinema",
+    "date": "2026-12-06",
+    "endDate": "2026-12-06",
+    "time": "11:00",
+    "location": "Auditório Municipal Augusto Cabrita Horário: 11h00 - 12h00 O",
+    "price": "3€",
+    "description": "24ª Festa Mundial da Animação – sessão de cinema para famílias",
+    "descriptionFull": "24ª Festa Mundial da Animação – sessão de cinema para famílias\n\n06 dezembro 2026 11h00 às 12h00 Auditório Municipal Augusto Cabrita\n\nTodos os anos, por volta do dia 28 de outubro, o mundo celebra o Dia Internacional da Animação. A data assinala a primeira projeção pública de imagens animadas, realizada em 1892 por Émile Reynaud, no Museu Grévin, em Paris. Em Portugal, esta efeméride ganha uma dimensão especial com a Festa Mundial da Animação, um evento cultural de referência organizado pela Casa da Animação. Mais do que um simples festival de cinema, a Festa Mundial da Animação é um ponto de encontro entre criadores, profissionais, estudantes e o público de todas as idades. O evento tem como principal missão promover, divulgar e valorizar o cinema de animação, tanto a nível nacional como internacional, aproximando esta forma de arte das comunidades.\n\nIngressos: 3€ Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/festa-mundial-da-animacao-3/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/Festa-da-Animacao-2026-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "anizado pela Casa da Animação",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:23.706Z"
+  },
+  {
+    "id": "campeonato-regional-marcha-atletica",
+    "title": "Campeonato Regional Marcha Atlética",
+    "category": "Comunidade",
+    "date": "2026-12-06",
+    "time": "09:30",
+    "location": "Avenida",
+    "price": "Gratuito",
+    "description": "A partir das 9h30 na Avenida do Parque da Cidade",
+    "descriptionFull": "A partir das 9h30 na Avenida do Parque da Cidade\n\nProva conceituada de atletismo, com a participação de atletas federados de diversas associações distritais da modalidade de macha atlética.\n\nPúblico em geral | Gratuito com inscrição obrigatória\n\n+Info./Inscrições em www.gdrverderena.pt\n\nOrg.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/campeonato-regional-marcha-atletica/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/1920x650-Site-Destaque-SEO-1.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "contacts": "944890784 · 271661362",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:23.837Z"
   },
   {
     "id": "o-amor-e-assim",
-    "title": "O AMOR É ASSIM…",
+    "title": "O amor é assim…",
     "category": "Comunidade",
     "date": "2026-12-08",
     "endDate": "2026-12-09",
     "time": "15:30",
-    "location": "Auditório Municipal Augusto Cabrita Org",
+    "location": "Auditório Municipal Augusto Cabrita Organização CMB 8 dezemb",
     "price": "24€",
-    "description": "8 dezembro | 15h30 9 e 10 dezembro | 21h00 12 dezembro | 15h30 e 21h00 Auditório Municipal Augusto Cabrita",
-    "descriptionFull": "8 dezembro | 15h30 9 e 10 dezembro | 21h00 12 dezembro | 15h30 e 21h00 Auditório Municipal Augusto Cabrita\n\n“Há segredos que parecem perfeitos… até ao dia em que tudo começa a correr mal. Joaquim Baião leva uma vida aparentemente exemplar. Organizado, pontual e metódico, consegue conciliar, sem que ninguém desconfie, duas casas, duas rotinas e duas mulheres — Bárbara Baião e Prazeres Baião. Durante anos, o seu plano resulta na perfeição. Mas um pequeno imprevisto é suficiente para fazer desmoronar um equilíbrio cuidadosamente construído. A partir desse momento, sucedem-se mentiras atrás de mentiras, telefonemas inesperados, vizinhos demasiado curiosos, polícias persistentes e um amigo completamente incapaz de manter uma história coerente. O resultado é uma vertiginosa sucessão de equívocos que transforma o impossível numa das mais brilhantes comédias alguma vez escritas. Amor É Assim… é a adaptação portuguesa de Run for Your Wife, de Ray Cooney, uma das comédias de maior sucesso da história do teatro. Depois de um extraordinário percurso de nove anos consecutivos no West End de Londres, a obra chegou à Broadway e conquistou os principais palcos internacionais. Traduzida para dezenas de línguas e representada em mais de 50 países, foi interpretada por alguns dos maiores atores e companhias de teatro do mundo, conquistando milhões de espectadores e afirmando-se como um verdadeiro fenómeno internacional. Protagonizada por João Baião, esta grande produção reúne ainda Cristina Oliveira, Mané Ribeiro, Luís Garcia, João Frizza, João Lopes e Susana Cacela, com encenação de João Baião e Fernando Gomes. Público-alvo: M/12 Duração: 120min. Com intervalo Ingressos: Plateia 24€ | Frisas 20€ + Info. (212 068 230, 212 068 287, 212 068 535 ou bilheteira@cm-barreiro.pt) Venda de ingressos nos locais habituais: AMACAuditório Municipal Augusto Cabrita, Posto de Turismo do Barreiro, Welcome Center e postos aderentes. Promotor: B Produções Apoio: DGARTESDireção-Geral das Artes Org.: CMBCâmara Municipal do Barreiro",
+    "description": "8 dezembro | 15h30 9 e 10 dezembro | 21h00 12 dezembro | 15h30 e 21h00",
+    "descriptionFull": "8 dezembro | 15h30 9 e 10 dezembro | 21h00 12 dezembro | 15h30 e 21h00\n\n“Há segredos que parecem perfeitos… até ao dia em que tudo começa a correr mal. Joaquim Baião leva uma vida aparentemente exemplar. Organizado, pontual e metódico, consegue conciliar, sem que ninguém desconfie, duas casas, duas rotinas e duas mulheres — Bárbara Baião e Prazeres Baião. Durante anos, o seu plano resulta na perfeição. Mas um pequeno imprevisto é suficiente para fazer desmoronar um equilíbrio cuidadosamente construído. A partir desse momento, sucedem-se mentiras atrás de mentiras, telefonemas inesperados, vizinhos demasiado curiosos, polícias persistentes e um amigo completamente incapaz de manter uma história coerente. O resultado é uma vertiginosa sucessão de equívocos que transforma o impossível numa das mais brilhantes comédias alguma vez escritas. “Amor É Assim…” é a adaptação portuguesa de “Run for Your Wife”, de Ray Cooney, uma das comédias de maior sucesso da história do teatro. Depois de um extraordinário percurso de nove anos consecutivos no West End de Londres, a obra chegou à Broadway e conquistou os principais palcos internacionais. Traduzida para dezenas de línguas e representada em mais de 50 países, foi interpretada por alguns dos maiores atores e companhias de teatro do mundo, conquistando milhões de espetadores e afirmando-se como um verdadeiro fenómeno internacional. Protagonizada por João Baião, esta grande produção reúne ainda Cristina Oliveira, Mané Ribeiro, Luís Garcia, João Frizza, João Lopes e Susana Cacela, com encenação de João Baião e Fernando Gomes, no Auditório Municipal Augusto de Cabrita.\n\nPúblico-alvo: M/12 Duração: 120 min. com intervalo Ingressos: 24€ plateia; 20€ frisas\n\n+ Info.: 212 068 230, 212 068 287, 212 068 535 ou bilheteira@cm-barreiro.pt Venda de ingressos nos locais habituais: AMACAuditório Municipal Augusto Cabrita, Posto de Turismo do Barreiro, Welcome Center e postos aderentes.\n\nPromotor: B Produções Org.: CMBCâmara Municipal do Barreiro Apoio: DGARTESDireção-Geral das Artes",
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/o-amor-e-assim/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/Site-SEO-1920x650px.jpg",
     "organizer": "anizado, pontual e metódico, consegue conci",
-    "contacts": "212 068 230 · 212 068 287 · 212 068 535",
+    "contacts": "212 068 230 · 212 068 287 · 212 068 535 · 212 068 230 · 212 068 287 · 212 068 535",
+    "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:32.792Z"
+    "scrapedAt": "2026-12-23T13:49:12.961Z"
+  },
+  {
+    "id": "o-caderno-vermelho-da-rapariga-karateka-no-clube-de-leitura-junior",
+    "title": "O caderno vermelho da rapariga karateka no Clube de Leitura Júnior",
+    "category": "Leitura",
+    "date": "2026-12-12",
+    "time": "11:00",
+    "location": "Biblioteca Municipal",
+    "price": "",
+    "description": "12 dezembro | 11h00",
+    "descriptionFull": "12 dezembro | 11h00\n\nBiblioteca Municipal do Barreiro\n\nGostas de livros? Vem partilhar ideias e viajar nas entrelinhas. 11ª sessão com livro “O caderno vermelho da rapariga karateka”, da autora Ana Pessoa.\n\nN não é uma menina, é Karateca. N tem 14 anos, quase 15, e o seu maior sonho é ser cinturão negro e beijar o Raul. N gosta de escrever, mas prefere lutar com o Raul. (escrever é uma seca.) Isto não é um diário. Não tem chave, não tem segredos. (sim, tem segredos.) Também tem vontade própria, páginas movediças, palavras como «diarreia» e «romântico» e personagens como a bruxa má que quer aprender a ser boa e a mosca que não sabia quem era. Isto é o Caderno Vermelho da Rapariga Karateca.\n\nPúblico–alvo: 10 aos 14 anos\n\nDuração: 60 min.\n\nInscrição gratuita através do e-mail: biblioteca.municipal@cm-barreiro.pt\n\nOrg.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/o-caderno-vermelho-da-rapariga-karateka-no-clube-de-leitura-junior/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/05/Clube-Leitura-Teen-CMB_1920x650px-Site-SEO-1.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:16.562Z"
+  },
+  {
+    "id": "apresentacao-do-livro-renascido-das-trevas-de-m-nogueira",
+    "title": "Apresentação do livro Renascido das trevas de M. Nogueira",
+    "category": "Workshop",
+    "date": "2026-12-12",
+    "time": "16:00",
+    "location": "mais que escrever",
+    "price": "Gratuito",
+    "description": "Marco Nogueira, nascido em 1989 e natural do Barreiro, é técnico de telecomunicações de profissão, iniciou o seu percurso na escrita em 2025. Apaixonado por mundos fantásticos, história e anime, encontrou na escrita a oportunidade de juntar diferentes",
+    "descriptionFull": "Marco Nogueira, nascido em 1989 e natural do Barreiro, é técnico de telecomunicações de profissão, iniciou o seu percurso na escrita em 2025. Apaixonado por mundos fantásticos, história e anime, encontrou na escrita a oportunidade de juntar diferentes influências e transformá-las em algo próprio. Foi dessa vontade e imaginação que nasceu o universo de “O Ciclo do Abismo”, onde mais que escrever uma história, Marco criou um universo inteiro, com personagens, habilidades, culturas, mitologias e segredos capazes de continuar a crescer para além das páginas.\n\n“Renascido das Trevas” é um dark-fantasy épico que acompanha a queda e o renascimento de um jovem cuja vida comum é destruída por forças muito maiores do que ele jamais imaginou.\n\nPublico em geral\n\n12 dezembro | 16h00\n\nBiblioteca Municipal do Barreiro – Sala Multiusos\n\nOrg.: CMBCâmara Municipal do Barreiro, Autor",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/apresentacao-do-livro-renascido-das-trevas-de-m-nogueira/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/1920x650-apresentacao-de-livro_M.-Nogueira.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro, Autor anterior event",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:16.888Z"
+  },
+  {
+    "id": "diy-para-quem-deixou-os-presentes-para-a-ultima-hora",
+    "title": "DIY para quem deixou os presentes para a última hora",
+    "category": "Teatro",
+    "date": "2026-12-12",
+    "time": "10:00",
+    "location": "Mercado 1º",
+    "price": "10€",
+    "description": "O Mercado 1º de Maio vai ser palco de dois eventos para quem deixou os presentes de Natal para a última hora. Entre as 10h00 e as 17h30 fique a saber o que pode fazer de forma criativa e original para transformar esta quadra natalícia ainda mais personalizada e com peças &u",
+    "descriptionFull": "O Mercado 1º de Maio vai ser palco de dois eventos para quem deixou os presentes de Natal para a última hora. Entre as 10h00 e as 17h30 fique a saber o que pode fazer de forma criativa e original para transformar esta quadra natalícia ainda mais personalizada e com peças únicas para oferecer a familiares e amigos.\n\n12 dezembro | 10h00 às 12h30\n\nNeste Workshop vai aprender a criar sabonetes artesanais, personalizados e feitos por si. Uma forma criativa, divertida e original de resolver os presentes de Natal – mesmo à última hora.\n\nPúblico-alvo: M/17 Ingresso: 10€ Inscrição e +info.: 212 068 287, 212 068 535 ou postodeturismo@cm-barreiro.pt\n\nDuração: 150 min. Org.: CMBCâmara Municipal do Barreiro Parceria: A Arte de Fazer\n\n12 dezembro | 14h00 às 17h30\n\nNeste Workshop vai aprender a criar peças únicas através da costura criativa – bonitas, personalizadas e feitas por si.\n\nPúblico-alvo: M/17 Ingresso: 10€ Inscrição e +info.: 212 068 287, 212 068 535 ou postodeturismo@cm-barreiro.pt\n\nDuração: 210 min. Org.: CMBCâmara Municipal do Barreiro Parceria: A Arte de Fazer",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/diy-para-quem-deixou-os-presentes-para-a-ultima-hora/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/AF_Thumbnail-SEO_1920x650-DIY-Natal.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro Parceria: A Arte de F",
+    "contacts": "212 068 287 · 212 068 535 · 212 068 287 · 212 068 535",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:20.371Z"
+  },
+  {
+    "id": "corta-cola-oficina-de-collage",
+    "title": "Corta e Cola – Oficina de Collage",
+    "category": "Workshop",
+    "date": "2026-12-12",
+    "time": "10:30",
+    "location": "Mata Nacional",
+    "price": "",
+    "description": "Atividade artística pensada para juntar pais, filhos e muita criatividade. Esta é a última iniciativa de 2026 incluída na Agenda ‘Reserva o Inverno’ do Centro de Educação Ambiental.",
+    "descriptionFull": "Atividade artística pensada para juntar pais, filhos e muita criatividade. Esta é a última iniciativa de 2026 incluída na Agenda ‘Reserva o Inverno’ do Centro de Educação Ambiental.\n\nAceite o desafio e venha descobrir, em família, como combinar diferentes papéis, formas e texturas para criar verdadeiras obras de arte.\n\nEsta atividade vai ter lugar no sábado, 12 de dezembro, entre as 10h30 e as 12h00, no Centro de Educação Ambiental da Mata Nacional da Machada.\n\nPreparem-se para recortar, rasgar, combinar, riscar, sobrepor e colar diferentes elementos de forma a criar composições únicas e cheias de imaginação.\n\nDurante esta ação serão propostos três desafios diferentes. No decorrer do percurso criativo vamos aprender que não há formas certas nem erradas. Há criatividade, descoberta e muita diversão.\n\nNo final, dos nossos papéis, cores, padrões e texturas, vão surgir verdadeiras obras de arte!\n\n“Corta & Cola – Oficina de Collage” é uma atividade pensada para maiores de 6 anos e é necessária inscrição para participar.\n\nAs inscrições já estão abertas e podem ser feitas através da Linha Verde: 800 912 070.",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/corta-cola-oficina-de-collage/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/SEO.png",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:20.255Z"
   },
   {
     "id": "1o-festival-de-bebes-epoca-2026-2027",
     "title": "1º Festival de Bebés Época 2026/2027",
     "category": "Desporto",
-    "date": "2026-12-12",
+    "date": "2026-12-13",
     "endDate": "2026-12-13",
     "location": "Piscina Municipal",
     "price": "",
-    "description": "1º Festival de Bebés Época 2026/2027 12 e 13 dezembro Horário das respetivas aulas Piscina Municipal do Lavradio",
-    "descriptionFull": "1º Festival de Bebés Época 2026/2027 12 e 13 dezembro Horário das respetivas aulas Piscina Municipal do Lavradio\n\nO Festival é dirigido aos utentes das classes de Bebés da PM do Lavradio Entrada de dois acompanhantes por utente Org.: CMBCâmara Municipal do Barreiro | Aqua Innovation",
+    "description": "12 e 13 dezembro de 2026 Horário das respetivas aulas Piscina Municipal do Lavradio",
+    "descriptionFull": "12 e 13 dezembro de 2026 Horário das respetivas aulas Piscina Municipal do Lavradio\n\nO Festival é dirigido aos utentes das classes de Bebés da PM do Lavradio Entrada de dois acompanhantes por utente Org.: CMBCâmara Municipal do Barreiro/Aqua Innovation",
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/1o-festival-de-bebes-epoca-2026-2027/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-apresentacao-de-livro_1o-Festival-de-Bebes_26-27.jpg",
-    "organizer": "CMBCâmara Municipal do Barreiro | Aqua Innovation ant",
+    "organizer": "CMBCâmara Municipal do Barreiro/Aqua Innovation anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:32.624Z"
+    "scrapedAt": "2026-12-23T13:49:09.213Z"
+  },
+  {
+    "id": "onde-se-esconde-o-natal",
+    "title": "Onde se esconde o Natal?",
+    "category": "Comunidade",
+    "date": "2026-12-13",
+    "time": "10:30",
+    "location": "se esconde",
+    "price": "3€",
+    "description": "13 dezembro | 10h30 às 12h00",
+    "descriptionFull": "13 dezembro | 10h30 às 12h00\n\nAuditório Municipal Augusto Cabrita\n\nNesta época do ano figuras Natalícias espalham-se pelo nosso Parque da Cidade. O Pai Natal e os Duendes estão à tua espera para os descobrires. Vem transformar simples ramos de árvore em personagens de Natal, que parecem ter estado ali desde sempre, apenas à espera de serem descobertas.\n\nMáx: 12 crianças\n\nPúblico-alvo: 8 aos 14 anos\n\nIngresso: 3€\n\nDuração: 90 minutos\n\n+Info.: 212 068 230, 212 068 287, 212 068 535 ou bilheteira@cm-barreiro.pt\n\nOrg.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/onde-se-esconde-o-natal/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/Onde-se-esconde-o-Natal-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "contacts": "212 068 230 · 212 068 287 · 212 068 535",
+    "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:13.100Z"
   },
   {
     "id": "atividades-ludicas-de-natal-2026",
@@ -7175,29 +7750,297 @@
     "endDate": "2026-12-23",
     "location": "Piscina Municipal",
     "price": "",
-    "description": "Atividades Lúdicas de Natal 2026 17 a 23 dezembro Horário das respetivas aulas Piscina Municipal do Lavradio",
-    "descriptionFull": "Atividades Lúdicas de Natal 2026 17 a 23 dezembro Horário das respetivas aulas Piscina Municipal do Lavradio\n\nAs atividades decorrem durante as aulas para os alunos da Escola Municipal de Natação.\n\nAtividades e jogos aquáticos: Estafetas Circuitos Aquáticos Caça ao Tesouro Mini Polo Aquático Basquetebol Aquático Voleibol Aquático entre outros\n\nOrg.: CMBCâmara Municipal do Barreiro | Aqua Innovation",
+    "description": "17 a 23 dezembro, na Piscina Municipal do Lavradio, nos horários das respetivas aulas. As atividades decorrem durante as aulas para os alunos da Escola Municipal de Natação.",
+    "descriptionFull": "17 a 23 dezembro, na Piscina Municipal do Lavradio, nos horários das respetivas aulas. As atividades decorrem durante as aulas para os alunos da Escola Municipal de Natação.\n\nAtividades e jogos aquáticos:\n\nOrg.: CMBCâmara Municipal do Barreiro/Aqua Innovation",
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/atividades-ludicas-de-natal-2026/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650-apresentacao-de-livro_Atividades-Ludicas-de-Natal-2026.jpg",
-    "organizer": "CMBCâmara Municipal do Barreiro | Aqua Innovation ant",
+    "organizer": "CMBCâmara Municipal do Barreiro/Aqua Innovation anter",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:29.645Z"
+    "scrapedAt": "2026-12-23T13:49:03.424Z"
+  },
+  {
+    "id": "visita-guiada-a-coina-historica-7",
+    "title": "Visita guiada a Coina histórica",
+    "category": "Workshop",
+    "date": "2026-12-19",
+    "time": "10:00",
+    "location": "Pelourinho",
+    "price": "Gratuito",
+    "description": "19 dezembro | 10h00 Num percurso efetuado a pé pelas ruas de Coina, propomos ao visitante fazer uma viagem aos tempos em que esta localidade desempenhou um importante papel, como um dos principais portos comerciais da Margem Sul para Lisboa.",
+    "descriptionFull": "19 dezembro | 10h00 Num percurso efetuado a pé pelas ruas de Coina, propomos ao visitante fazer uma viagem aos tempos em que esta localidade desempenhou um importante papel, como um dos principais portos comerciais da Margem Sul para Lisboa.\n\nPúblico em geral Gratuito Inscrição obrigatória no Posto de Turismo do Barreiro (212 068 287 ou postodeturismo@cm-barreiro.pt)\n\nLimite: 20 participantes Duração: 120 min. Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/visita-guiada-a-coina-historica-7/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650_visita_coina_-historica.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "contacts": "212 068 287 · 212 068 287",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:09.801Z"
+  },
+  {
+    "id": "natal-em-espiral",
+    "title": "Natal em espiral",
+    "category": "Leitura",
+    "date": "2026-12-19",
+    "time": "10:30",
+    "location": "pequenas tiras",
+    "price": "Gratuito",
+    "description": "19 dezembro | 10h30 às 12h00 | Biblioteca Municipal do Barreiro",
+    "descriptionFull": "19 dezembro | 10h30 às 12h00 | Biblioteca Municipal do Barreiro\n\nDescobre a técnica do Quilling, transformando tiras de papel em espirais, folhas, gotas e outras formas.\n\nCada participante poderá criar uma decoração de Natal, explorando livremente esta técnica. Uma atividade delicada e criativa, onde pequenas tiras de papel ganham novas formas, dando vida a um Natal à medida da imaginação de cada um.\n\nPúblico-alvo: 8 aos 14 anos\n\nGratuito mediante inscrição em biblioteca.municipal@cm-barreiro.pt\n\nOrg.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/natal-em-espiral/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/Workshop-Natal-em-espiral-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:10.792Z"
   },
   {
     "id": "concerto-de-natal-de-ensemble-da-academia-de-jazz-os-franceses",
-    "title": "Concerto de Natal de Ensemble da Academia de Jazz Os Franceses",
+    "title": "Concerto de Natal do Ensemble da Academia de Jazz Os Franceses",
     "category": "Música",
     "date": "2026-12-20",
     "time": "16:00",
     "location": "Auditório Municipal Augusto Cabrita Horário: 16h00 Promotor:",
     "price": "5€",
-    "description": "20 dezembro | 16h00 Auditório Municipal Augusto Cabrita Concerto de Natal | Ensemble da Academia de Jazz – Os Franceses Neste concerto, o Ensemble apresentará um repertório composto por arranjos originais de grandes clássicos desta época natalícia.",
-    "descriptionFull": "20 dezembro | 16h00 Auditório Municipal Augusto Cabrita Concerto de Natal | Ensemble da Academia de Jazz – Os Franceses Neste concerto, o Ensemble apresentará um repertório composto por arranjos originais de grandes clássicos desta época natalícia.\n\nFormado em 2021, este agrupamento é o resultado da simbiose de talentos de alunos e professores da Academia de Jazz – Os Franceses. Neste concerto o Ensemble apresentará um repertório composto por arranjos originais de grandes clássicos desta época natalícia, imortalizados por músicos como Ella Fitzgerald, Frank Sinatra ou Nat King Cole.\n\nClara Salvador – voz Ivo Rodrigues – trompete Francisco Menezes – saxofone alto Matheus dos Santos – saxofone alto Diogo Etaungo – saxofone tenor José Monteiro – clarinete baixo / direção musical João Nogueira – piano João Custódio – contrabaixo André Figueiredo – bateria\n\nPúblico-alvo: M/6 Ingresso: 5€ +Info.: 212 068 230, 212 068 287, 212 068 535 ou bilheteira@cm-barreiro.pt Venda de ingressos: AMACAuditório Municipal Augusto Cabrita, Posto de Turismo do Barreiro, Welcome Center, Ticketline e postos aderentes. Promotor: Academia de Jazz – Associação AJF Org.: CMBCâmara Municipal do Barreiro",
+    "description": "20 dezembro | 16h00 | Auditório Municipal Augusto Cabrita Neste concerto, o Ensemble apresentará um repertório composto por arranjos originais de grandes clássicos desta época natalícia.",
+    "descriptionFull": "20 dezembro | 16h00 | Auditório Municipal Augusto Cabrita Neste concerto, o Ensemble apresentará um repertório composto por arranjos originais de grandes clássicos desta época natalícia.\n\nFormado em 2021, este agrupamento é o resultado da simbiose de talentos de alunos e professores da Academia de Jazz – Os Franceses. Neste concerto o Ensemble apresentará um repertório composto por arranjos originais de grandes clássicos desta época natalícia, imortalizados por músicos como Ella Fitzgerald, Frank Sinatra ou Nat King Cole.\n\nPúblico-alvo: M/6 Ingresso: 5€ +Info.: 212 068 230, 212 068 287, 212 068 535 ou bilheteira@cm-barreiro.pt\n\nVenda de ingressos: AMACAuditório Municipal Augusto Cabrita, Posto de Turismo do Barreiro, Welcome Center, Ticketline e postos aderentes. Promotor: Academia de Jazz – Associação AJF Org.: CMBCâmara Municipal do Barreiro",
     "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-de-natal-de-ensemble-da-academia-de-jazz-os-franceses/",
     "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650px-Site-SEO-2.jpg",
     "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
     "contacts": "212 068 230 · 212 068 287 · 212 068 535",
+    "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
     "source": "cm-barreiro.pt",
-    "scrapedAt": "2026-10-19T22:02:24.877Z"
+    "scrapedAt": "2026-12-23T13:49:06.408Z"
+  },
+  {
+    "id": "natal-na-machada",
+    "title": "Natal na Machada",
+    "category": "Comunidade",
+    "date": "2026-12-21",
+    "endDate": "2026-12-23",
+    "time": "09:00",
+    "location": "Mata Nacional",
+    "price": "",
+    "description": "Nos dias que antecedem o Natal, o Centro de Educação Ambiental da Mata Nacional da Machada desafia-te a construir presentes divertidos e sustentáveis. Com a proteção ambiental sempre no centro das atividades vamos ocupar os dias 21, 22 e 23 de dezembro com ateli&ec",
+    "descriptionFull": "Nos dias que antecedem o Natal, o Centro de Educação Ambiental da Mata Nacional da Machada desafia-te a construir presentes divertidos e sustentáveis. Com a proteção ambiental sempre no centro das atividades vamos ocupar os dias 21, 22 e 23 de dezembro com ateliês de Natal ao ar livre, se o tempo permitir, ou então com uma oficina ‘dentro de portas’. Também haverá tempos livres, de leituras e brincadeiras de Natal. Aproveita a pausa letiva desta estação e vem passar os dias connosco.\n\nA dinamização destas atividades é, preferencialmente, dirigida às crianças e jovens do Concelho do Barreiro, com idades entre os 6 e os 12 anos.\n\nO programa, que decorre entre as 09h00 e as 16h00, foi pensado para um grupo diário com um máximo de 15 crianças que podem frequentar os três dias de seguida ou os dias que pretendam.\n\nA participação no referido Programa está sujeita a inscrição prévia e ao pagamento do valor de 8 euros (oito) por dia. A totalidade do pagamento deverá ser feita em numerário no ato da inscrição.\n\nO valor diário inclui a dinamização e acompanhamento das atividades, mas as refeições – lanche da manhã, almoço e lanche da tarde – não estão incluídas, deverão ser levadas pelos participantes. O transporte até ao Centro de Educação Ambiental também deverá ser assegurado pela família.\n\nAs inscrições já se encontram abertas e devem ser efetivadas nas instalações da Câmara Municipal do Barreiro, Rua José Magro, nº 2A, entre as 09h00 e as 12h00 e as 14h00 e as 17h00.\n\nPara mais informações, contactar a Linha Verde (gratuita) através de: 800 912 070.",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/natal-na-machada/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/SEO-1.png",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:06.151Z"
+  },
+  {
+    "id": "barreiro-blues-sessions-convida-doug-macleod",
+    "title": "Barreiro Blues Sessions convida Doug Macleod",
+    "category": "Comunidade",
+    "date": "2026-12-23",
+    "time": "21:30",
+    "location": "de Apoio à Integração",
+    "price": "7,50€",
+    "description": "07 novembro | 21h30 | Casa da Cidadania Cabós Gonçalves – Auditório",
+    "descriptionFull": "07 novembro | 21h30 | Casa da Cidadania Cabós Gonçalves – Auditório\n\nDoug MacLeod (EUA) É um cantor, compositor, guitarrista e contador de histórias de blues aclamado internacionalmente, cuja voz cheia de alma, o domínio da guitarra e as atuações ao vivo inesquecíveis fazem dele uma das vozes mais respeitadas do blues acústico da atualidade.\n\n“Like all great blues men, MacLeod lives his music – the songs are one with his being.” – Blues Music Magazine. “One of the great blues artists… period!” – Jorma Kaukonen “One of the last truly iconic blues songwriters of our time. – Macallé Blues (Itália).\n\nVencedor do prémio de Álbum Acústico do Ano nos Blues Music Awards 2026 com Between Somewhere and Goodbye, MacLeod é conhecido por canções que dão vida a personagens profundamente humanos, com honestidade, humor e alma. Vencedor de nove Blues Music Awards, foi eleito Artista Acústico do Ano em 2023; Raw Blues 1 venceu o Álbum Acústico do Ano em 2024 e Between Somewhere and Goodbye voltou a conquistar essa distinção em 2026. Os álbuns A Soul to ClaimCentro Local de Apoio à Integração do Migrante (produzido por Jim Gaines) e Between Somewhere and Goodbye (produzido por Andreas Werner) foram eleitos Álbuns do Ano pela DownBeat em 2022 e 2025. Com mais de 40 anos de carreira e 29 álbuns, tocou com lendas do blues como George “Harmonica” Smith, Big Joe Turner, Big Mama Thornton, Lowell Fulson e Pee Wee Crayton. As suas canções foram gravadas por Albert King, Albert Collins, Joe Louis Walker e Eva Cassidy, e integradas em cinema, televisão e teatro.\n\nEntre 1999 e 2004 apresentou o programa Nothin’ But the Blues na rádio KKJZ de Los Angeles, foi a voz do Blues Showcase da Continental Airlines e assinou durante anos a coluna Doug’s Back Porch na Blues Revue. Participa ainda no documentário Resonate: A Guitar Story — The Making of National Guitars. Superando abusos na infância e uma gaguez severa, MacLeod encontrou a sua voz através do blues, aprendendo diretamente com os mestres e levando essa tradição adiante com autenticidade e coração. “Never play a note you don’t believe, and never write or sing about what you don’t know.”- Ernest Banks, mentor de Doug MacLeod.\n\nM/6 Ingresso: 7,50€ Ingressos disponíveis no AMACAuditório Municipal Augusto Cabrita, Posto de Turismo do Barreiro (terminal fluvial), Welcome Center (Mercado 1º de Maio), ticketline.sapo.pt e postos aderentes e no local do espetáculo 60 minutos antes do seu início.\n\nPromotor: BBBP-Associação BB Blues Portugal Organização: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/barreiro-blues-sessions-convida-doug-macleod/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/10/1920x650px-Site-SEO-3.jpg",
+    "organizer": "e “Harmonica” Smith, Big Joe Turner, B",
+    "ticketUrl": "http://www.ticketline.sapo.pt",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:52.462Z"
+  },
+  {
+    "id": "ginjinha-de-natal-2026-e-evento-sustentavel",
+    "title": "Ginjinha de Natal 2026 é EVENTO SUSTENTÁVEL",
+    "category": "Comunidade",
+    "date": "2026-12-24",
+    "location": "Largo junho ao Mercado 1º",
+    "price": "",
+    "description": "A Ginja de Natal 2026 volta a reunir a comunidade num momento simples e cheio de espírito, na tarde de quinta-feira, 24 de dezembro, no largo junto ao Mercado 1º de Maio.",
+    "descriptionFull": "A Ginja de Natal 2026 volta a reunir a comunidade num momento simples e cheio de espírito, na tarde de quinta-feira, 24 de dezembro, no largo junto ao Mercado 1º de Maio.\n\nEste ano, volta-se a levar a tradição às ruas, celebrando a época com uma ginjinha. A CMBCâmara Municipal do Barreiro conta com a colaboração de todas/os para tornar este EVENTO ainda mais SUSTENTÁVEL. A Autarquia apela a que se utilizem os ecopontos, disponibilizados pela AMARSUL, para separar corretamente as embalagens de plástico e de vidro. Quanto mais se reciclar, maior será o contributo destinado a uma Instituição de Solidariedade Social do Concelho, no âmbito deste EVENTO SUSTENTÁVEL apoiado pela AMARSUL.\n\nBrindamos à amizade e reciclamos pelo futuro Ajude-nos a manter o espaço público limpo, colocando os seus resíduos nos ecopontos assinalados. Juntos fazemos a diferença e celebramos um Natal mais amigo do ambiente.",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/ginjinha-de-natal-2026-e-evento-sustentavel/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/Ginja-de-Natal-2026_1920x650.jpg",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:03.311Z"
+  },
+  {
+    "id": "dancabarreiro-ativo2830-novembro-dezembro-2026",
+    "title": "Danç@Barreiro | @tivo2830",
+    "category": "Comunidade",
+    "date": "2026-12-27",
+    "endDate": "2026-11-01",
+    "time": "09:00",
+    "location": "Parque da Cidade",
+    "price": "Gratuito",
+    "description": "1, 8, 15, 22, 29 de novembro, 6, 13, 20 e 27 de dezembro de 2026 (aos domingos) | 9h00, de maio a novembro; 10h00, de dezembro a abril | Tenda do Parque da Cidade Aulas de dança cheias de ritmo e diversão, integradas no projeto @tivo2830. Público em geral",
+    "descriptionFull": "1, 8, 15, 22, 29 de novembro, 6, 13, 20 e 27 de dezembro de 2026 (aos domingos) | 9h00, de maio a novembro; 10h00, de dezembro a abril | Tenda do Parque da Cidade Aulas de dança cheias de ritmo e diversão, integradas no projeto @tivo2830. Público em geral\n\nGratuito +INFO sobre @tivo2830 Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/dancabarreiro-ativo2830-novembro-dezembro-2026/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/07/logo_ativo2830_thumb1920x650.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro Consulte aqui +INFO s",
+    "contacts": "291906113",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:03.401Z"
+  },
+  {
+    "id": "cria-o-teu-projeto-2027",
+    "title": "Cria o teu Projeto 2027",
+    "category": "Comunidade",
+    "date": "2027-01-08",
+    "endDate": "2027-01-08",
+    "location": "Barreiro",
+    "price": "",
+    "description": "O Gabinete da Juventude da Câmara Municipal do Barreiro lança o desafio aos jovens do Concelho – o ‘Cria o teu Projeto’. Esta iniciativa visa apoiar projetos propostos pelas Associações Juvenis, grupos informais e jovens em nome individual, através",
+    "descriptionFull": "O Gabinete da Juventude da Câmara Municipal do Barreiro lança o desafio aos jovens do Concelho – o ‘Cria o teu Projeto’. Esta iniciativa visa apoiar projetos propostos pelas Associações Juvenis, grupos informais e jovens em nome individual, através dos meios à sua disposição – financeiros, logísticos e técnicos -, criando condições para a realização desses mesmos projetos no decorrer do “Põe-te a Funcionar 2027”.\n\nSe tens entre 14 e 30 anos de idade (inclusive) e tens um projeto, uma ideia, ou um sonho que gostasses de realizar, inscreve-te já e apresenta a tua proposta.\n\nPodes ter acesso à ficha de inscrição do Cria o Teu Projeto através do site oficial do Município do Barreiro, solicitá-la através do e-mail do Gabinete da Juventude (juventude@cm-barreiro.pt) ou no Espaço J.\n\nPara mais informações dirige-te ao Espaço J, no 1º andar do Mercado Municipal 1º de Maio, Avenida Alfredo da Silva, 2830-302 Barreiro.\n\nInscrições abertas até dia 8 de janeiro de 2027\n\nO “Põe-te a Funcionar!” já tem data marcada e irá decorrer durante o mês de março de 2027.",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/cria-o-teu-projeto-2027/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/11/SITE-SEO-1.jpg",
+    "contacts": "926 190 729",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:00.611Z"
+  },
+  {
+    "id": "gato-de-biblioteca-pedro-miguel-ribeiro-stand-book-comedy",
+    "title": "Gato de Biblioteca",
+    "category": "Leitura",
+    "date": "2027-01-09",
+    "time": "21:30",
+    "location": "Biblioteca Municipal",
+    "price": "5€",
+    "description": "9 janeiro | 21h30 Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas GATO DE BIBLIOTECA – Pedro Miguel Ribeiro – Stand Book Comedy",
+    "descriptionFull": "9 janeiro | 21h30 Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas GATO DE BIBLIOTECA – Pedro Miguel Ribeiro – Stand Book Comedy\n\nA leitura é coisa nobre. Os livros são coisa digna. E a comédia tem isto de encontrar em tudo um ridículo. E há maneira de fazer todo um stand-up em torno de coisa tão nobre como os livros? Há! Ora como será um espetáculo em que o comediante é, também, escritor? Como será um stand-up comedy em que a sátira versa sobre algo que o comediante adora, uma arte que ele também cultiva?\n\nPois bem, venha ver e descubra: há treinadores de futebol a dirigir Carlos da Maia, há exercícios de improviso em que a vida do espectador pode transformar-se num romance russo do século XIX, há batalhas de RAP entre Camões e Pessoa, música sertaneja em Romeu e Julieta, e muito, muito mais. Porquê? Porque tudo cabe no mundo dos livros.\n\nO “Gato de Biblioteca” é Pedro Miguel Ribeiro: um profissional da comunicação social com uma combinação única de valências: é apresentador, comediante, radialista da Antena 1, guionista, escreve para museus, é leitor e é… escritor, já com o livro “A ÚLTIMA ILUSÃO” publicado e outro a caminho (se a editora não se zangar com ele no final deste espetáculo). Público-alvo: M/16 Duração: 75 min.\n\nIngresso: 5€ +Info.: 212 068 230, 212 068 287, 212 068 535 ou bilheteira@cm-barreiro.pt Org.: CMBCâmara Municipal do Barreiro",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/gato-de-biblioteca-pedro-miguel-ribeiro-stand-book-comedy/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/Gato-de-Biblioteca-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro anterior evento anter",
+    "contacts": "212 068 230 · 212 068 287 · 212 068 535",
+    "ticketUrl": "bilheteira@cm-barreiro.pt",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:49:00.403Z"
+  },
+  {
+    "id": "pequenos-gigantes",
+    "title": "Pequenos Gigantes",
+    "category": "Comunidade",
+    "date": "2027-01-10",
+    "time": "08:30",
+    "location": "não vai faltar",
+    "price": "",
+    "description": "Na primeira atividade da Agenda ‘Reserva no Inverno’ de 2027, o Centro de Educação Ambiental convida-vos a percorrer a floresta, a conhecer as diferentes espécies de cogumelos e a descobrir curiosidades sobre este fascinante reino da natureza.",
+    "descriptionFull": "Na primeira atividade da Agenda ‘Reserva no Inverno’ de 2027, o Centro de Educação Ambiental convida-vos a percorrer a floresta, a conhecer as diferentes espécies de cogumelos e a descobrir curiosidades sobre este fascinante reino da natureza.\n\nPequenos no tamanho, mas gigantes na importância, os cogumelos são verdadeiros tesouros que dão vida e riqueza à Mata Nacional da Machada.\n\nNa companhia da NaturBoscus, no dia 10 de janeiro, a partir das 08h30, venha passar uma manhã diferente, em contacto com a natureza, num passeio micológico, entre árvores, folhas e trilhos, onde não vai faltar a oportunidade de identificar várias espécies de fungos e aprender um pouco mais sobre a sua importância para o equilíbrio dos ecossistemas.\n\nAceite o convite e viva uma experiência de pequenas descobertas e grandes aprendizagens, porque a natureza tem sempre algo novo para nos ensinar!\n\nAs inscrições abrem já na segunda-feira, 21 de dezembro.\n\nReserve o seu lugar. Mais informações através da Linha Verde: 800 912 070.",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/pequenos-gigantes/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/SEO-2-1024x347.png",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:48:58.018Z"
+  },
+  {
+    "id": "corta-mato-distrital-da-peninsula-de-setubal-desporto-escolar-2027",
+    "title": "Corta-Mato Distrital da Península de Setúbal | Desporto Escolar",
+    "category": "Desporto",
+    "date": "2027-01-19",
+    "time": "09:00",
+    "location": "CEA – Centro",
+    "price": "",
+    "description": "19 janeiro | 09h00 | Mata Nacional da Machada Dirigido ao Desporto Escolar. Público em geral",
+    "descriptionFull": "19 janeiro | 09h00 | Mata Nacional da Machada Dirigido ao Desporto Escolar. Público em geral\n\nOrg.: CMBCâmara Municipal do Barreiro, Agência para a Gestão do Sistema Educativo e Desporto Escolar Apoio: Bombeiros Voluntários do Barreiro – Corpo de Salvação Pública, Escola de Fuzileiros, GNR e Marinha",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/corta-mato-distrital-da-peninsula-de-setubal-desporto-escolar-2027/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/2027-01-19-Corta-Mato-Distrital-Peninsula-de-Setubal-1920x650-1.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro, Agência para a",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:48:57.587Z"
+  },
+  {
+    "id": "apresentacao-de-livro-sons-da-terra-e-do-mar",
+    "title": "Apresentação de livro “Sons da Terra e do Mar”",
+    "category": "Leitura",
+    "date": "2027-01-23",
+    "time": "15:00",
+    "location": "homens e mulheres sorvem",
+    "price": "Gratuito",
+    "description": "23 janeiro | 15h00 Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas Apresentação de livro “Sons da Terra e do Mar” de Maria Arminda Mendes Costa",
+    "descriptionFull": "23 janeiro | 15h00 Biblioteca Municipal do Barreiro – Auditório Manuel Cabanas Apresentação de livro “Sons da Terra e do Mar” de Maria Arminda Mendes Costa\n\nO livro é dividido em cinco capítulos de poesia profunda de alma, de tempo, de sonhos, de reflexão: Ser Mulher, Ser Família, Nós em Deus, Cuidar o Mundo e Encontros e Desencontros. Sons da Terra e do Mar é ouvir o silêncio dos dias e noites e acreditar que o Bem se escreve e inscreve no coração humano; desenhar palavras e dar-lhes sentido na vida das pessoas que no seu dia a dia procuram paz e harmonia; acreditar que os versos são rimas efémeras que abrem caminhos de amor e de beleza sem fim.\n\nSons da Terra e do Mar caminha em poesia, nos sons, nos ritmos e cria uma nova terra, um novo céu, onde homens e mulheres sorvem a beleza do dia que vai nascer. Sons da Terra e do Mar agradece a VIDA, canta a liberdade, abraça o mundo no enlaço de Deus.\n\nNota Biográfica Maria Arminda Mendes Costa traça a sua vida a educar, a ensinar e a ajudar os outros. Primeiro, em África, como missionária, depois, em Portugal, como enfermeira no Centro de Medicina de Reabilitação de Alcoitão. No Porto, foi diretora da Escola Superior de Enfermagem Cidade do Porto. Fez mestrado e doutoramento em ciências da educação na Faculdade de Psicologia e de Ciências da Educação da Universidade de Lisboa e dedicou-se à investigação sobre o cuidado aos mais velhos e à construção do conhecimento profissional. Publicou livros e artigos sobre gerontologia e geriatria. Foi a primeira enfermeira portuguesa a defender provas de agregação universitária, realizadas no ICBAS – UP.\n\nDesempenhou cargos internacionais, destacando-se ter sido Presidente da FINE (International Federation of Nurse Educators), na qual hoje é presidente honorária. Atualmente, escreve, pinta, desenha, onde pode dá o seu coração e imagina caminhos de paz no mundo.\n\nPúblico em geral Gratuito Org.: CMBCâmara Municipal do Barreiro, Autora",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/apresentacao-de-livro-sons-da-terra-e-do-mar/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/1920x650-apresentacao-de-livro_-Maria-Arminda-Mendes-Costa.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro, Autora anterior even",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:48:54.948Z"
+  },
+  {
+    "id": "o-espuma-do-mar",
+    "title": "O Espuma do Mar",
+    "category": "Comunidade",
+    "date": "2027-01-24",
+    "time": "16:00",
+    "location": "Auditório Municipal Augusto Cabrita 24 janeiro | 16h00 Audit",
+    "price": "5€",
+    "description": "24 janeiro | 16h00",
+    "descriptionFull": "24 janeiro | 16h00\n\nAuditório Municipal Augusto Cabrita\n\nEspetáculo premiado e imersivo da companhia Imaginar do Gigante, focado na ligação de uma menina com o mar.\n\nPúblico-alvo: M/3\n\nIngresso: 5€\n\n+Info./venda de ingressos: AMACAuditório Municipal Augusto Cabrita (212 068 230 ou bilheteira@cm-barreiro.pt) e Posto de Turismo do Barreiro (212 068 287)\n\nDuração: 40 min.\n\nOrg.: CMBCâmara Municipal do Barreiro\n\nApoio: Direção-Geral das Artes",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/o-espuma-do-mar/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/O-espuma-do-mar-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro Apoio: Direç&a",
+    "contacts": "212 068 230 · 212 068 287 · 212 068 230 · 212 068 287",
+    "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:48:55.189Z"
+  },
+  {
+    "id": "o-lago-dos-cisnes",
+    "title": "O Lago dos Cisnes",
+    "category": "Comunidade",
+    "date": "2027-02-06",
+    "time": "21:00",
+    "location": "Auditório Municipal Augusto Cabrita 06 fevereiro | 21h00 | A",
+    "price": "12€",
+    "description": "06 fevereiro | 21h00 | Auditório Municipal Augusto Cabrita",
+    "descriptionFull": "06 fevereiro | 21h00 | Auditório Municipal Augusto Cabrita\n\nConservatório Internacional de Ballet e Dança Annarella Sanchez. O sonho de Siegfried revela um amor proibido, uma maldição e uma traição, mas o amor vence no despertar.\n\nPúblico-alvo: M/6 Ingresso: 12€\n\nVenda de ingressos: AMACAuditório Municipal Augusto Cabrita, Posto de Turismo do Barreiro, Welcome Center, www.ticketline.sapo.pt e postos aderentes. +Info.: 212 068 230, 212 068 287, 212 068 535 ou bilheteira@cm-barreiro.pt Duração: 150 min.\n\nOrg.: CMBCâmara Municipal do Barreiro Apoio: Rede de Teatros e Cineteatros Portugueses",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/o-lago-dos-cisnes/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/Lago-dos-Cisnes-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "CMBCâmara Municipal do Barreiro Apoio: Rede de Teatro",
+    "contacts": "212 068 230 · 212 068 287 · 212 068 535",
+    "ticketUrl": "http://www.ticketline.sapo.pt",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:48:54.920Z"
+  },
+  {
+    "id": "concerto-de-carolina-de-deus",
+    "title": "Concerto de Carolina de Deus",
+    "category": "Música",
+    "date": "2027-02-13",
+    "time": "21:30",
+    "location": "Auditório Municipal Augusto Cabrita 13 fevereiro | 21h30 Aud",
+    "price": "12,00€",
+    "description": "13 fevereiro | 21h30 Auditório Municipal Augusto Cabrita Concerto de Carolina de Deus",
+    "descriptionFull": "13 fevereiro | 21h30 Auditório Municipal Augusto Cabrita Concerto de Carolina de Deus\n\nCarolina de Deus é uma cantora e compositora natural de Lisboa. Autodidata no piano, deu aos 18 anos os seus primeiros passos na música no concurso televisivo La Banda, transmitido na RTP, no qual foi finalista. Com influências variadas, que vão desde Amy Winehouse ou The Beatles até Bárbara Tinoco, Jorge Palma ou António Zambujo, Carolina deu o pontapé de saída da sua carreira em 2021, juntando-se à Primeira Linha.\n\nO primeiro single, “Talvez…”, com letra e música da sua autoria, foi editado em janeiro de 2022, seguido de “Querido Futuro Namorado”, escrito com Zé Manel (Fingertips), lançado em junho. Esteve nomeada também em 2022 para um Globo de Ouro, na categoria de “Revelação do Ano” e o sucesso do tema de estreia “Talvez…” levou a que fosse a artista portuguesa mais pesquisada na aplicação Shazam, em Portugal. Em 2023 deu os seus maiores concertos até à data, no Teatro Maria Matos (Lisboa), Teatro Sá da Bandeira (Porto) e Auditório do Conservatório de Música (Coimbra). “Dores de Crescimento” é o álbum de estreia de Carolina de Deus, editado em maio de 2023, e em que constam os singles “Dores De Crescimento” ft. António Zambujo, “Seria Estúpido Ligar-Te”, “Querido Futuro Namorado” e “Talvez”, já sucessos nas rádios nacionais.\n\nEm 2024 apresentou “Modo Auto-Piloto”, tema que fará parte do seu próximo álbum de originais. Gravou ainda com o brasileiro Rodrigo Alarcon uma versão de “Apesar de Querer” e com Nena o single “Lembras-te de Mim?”. Em 2024 teve também o maior desafio da sua carreira até agora: o concerto no Coliseu dos Recreios, no dia 18 de maio, depois de uma passagem pelo Convento São Francisco, em Coimbra, com sala totalmente esgotada. Em palco teve consigo Bárbara Tinoco, Nena e António Zambujo. O ano terminou com o lançamento do single “Três e Meia”, um tema sobre saúde mental, interpretado em dueto com Ricardo Liz Almeida, uma das vozes d’Os Quatro e Meia. Em 2025 apresentou dois novos singles: “Depois do Pecado”, editado em junho, e “Amor Borderline (Doutor)”, editado em outubro. Também em junho colaborou com S. PEDRO, no dueto “Dava a Volta ao Mundo”.\n\nM/6 anos Ingressos: Plateia €12,00 | Frisas €10,00 + Info.: 212 068 230, 212 068 287, 212 068 535 ou bilheteira@cm-barreiro.pt\n\nVenda de ingressos nos locais habituais: AMACAuditório Municipal Augusto Cabrita, Posto de Turismo do Barreiro, Welcome Center, www.ticketline.sapo.p",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/concerto-de-carolina-de-deus/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/Carolina-de-Deus-CMB_1920x650px-Site-SEO.jpg",
+    "organizer": "e Palma ou António Zambujo, Carolina deu o",
+    "contacts": "212 068 230 · 212 068 287 · 212 068 535",
+    "ticketUrl": "mailto:bilheteira@cm-barreiro.pt",
+    "ageRating": "M/6 anos",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:48:52.669Z"
+  },
+  {
+    "id": "peddyapp-de-4-de-janeiro-a-4-de-maio-de-2027",
+    "title": "PeddyApp de 4 de janeiro a 4 de maio de 2027",
+    "category": "Desporto",
+    "date": "2027-05-04",
+    "endDate": "2027-05-04",
+    "location": "Barreiro",
+    "price": "1.000€",
+    "description": "A S.Energia volta a desafiar os jovens dos municípios do Barreiro, Moita, Montijo e Alcochete a adotarem hábitos de mobilidade mais sustentáveis e a explorarem melhor os seus territórios, caminhando para a escola e registando a distância percorrida numa aplica&ccedi",
+    "descriptionFull": "A S.Energia volta a desafiar os jovens dos municípios do Barreiro, Moita, Montijo e Alcochete a adotarem hábitos de mobilidade mais sustentáveis e a explorarem melhor os seus territórios, caminhando para a escola e registando a distância percorrida numa aplicação móvel gratuita. A competição vai decorrer de 4 de janeiro a 4 de maio de 2027. Os três alunos com mais quilómetros acumulados serão premiados com um iPhone 17e, uma trotinete elétrica e um smartwatch. A escola com melhor desempenho coletivo receberá equipamento relacionado com a eficiência energética, mobilidade ou desporto (no valor máximo de 1.000€). Regulamento em www.senergia.pt/peddyapp",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/peddyapp-de-4-de-janeiro-a-4-de-maio-de-2027/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/09/2027-01-04-PeddyApp_1920x650.jpg",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:48:52.685Z"
+  },
+  {
+    "id": "circuito-de-torneios-de-xadrez-do-barreiro-2027",
+    "title": "Circuito de Torneios de Xadrez do Barreiro 2027",
+    "category": "Desporto",
+    "date": "2027-06-13",
+    "endDate": "2027-01-24",
+    "time": "15:00",
+    "location": "das provas até 30 min",
+    "price": "Gratuito",
+    "description": "Na 28ª edição, o Circuito decorre de 24 janeiro a 13 de junho de 2027. As inscrições para cada um dos torneios, sempre às 15h00, deverão ser efetuadas no local das provas até 30 min. antes do seu início. Há prémios. Em cada p",
+    "descriptionFull": "Na 28ª edição, o Circuito decorre de 24 janeiro a 13 de junho de 2027. As inscrições para cada um dos torneios, sempre às 15h00, deverão ser efetuadas no local das provas até 30 min. antes do seu início. Há prémios. Em cada prova será entregue um troféu para o 1º classificado da geral. Haverá, igualmente, o sorteio de brindes. O Torneio “Taça da Cidade do Barreiro”, na Academia de Xadrez, dia 13 de junho, terá prémios próprios para os clubes (quatro melhores da equipa) e para os atletas participantes.\n\nCalendário:\n\nPúblico em geral Gratuito +Info.: 212 068 204",
+    "sourceUrl": "https://www.cm-barreiro.pt/eventos/circuito-de-torneios-de-xadrez-do-barreiro-2027/",
+    "imageUrl": "https://www.cm-barreiro.pt/wp-content/uploads/2026/12/2027-01-24-Circuito-Xadrez-1920x650-1.jpg",
+    "organizer": "Santoantoniense FC – Local: Sede Social 14 f",
+    "contacts": "212 068 204",
+    "source": "cm-barreiro.pt",
+    "scrapedAt": "2026-12-23T13:48:52.534Z"
   }
 ]
