@@ -91,6 +91,26 @@ export function parseShortPT(text: string, ref: Date): string | null {
   return mo ? `${inferYear(mo, m[1], ref)}-${mo}-${m[1].padStart(2, '0')}` : null;
 }
 
+// Cabeçalho habitual da Câmara: "07 novembro | 21h30 | Local". Em "4 e 5 dezembro |"
+// ou "10 a 16 de fevereiro |" fica com o primeiro dia.
+export function parseHeaderPT(text: string, ref: Date): string | null {
+  const re = /(\d{1,2})(?:\s*(?:,|e|a)\s*\d{1,2})*\s+(?:de\s+)?([a-zç]+)\s*\|/gi;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(text)) !== null) {
+    const mo = MP[m[2].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')];
+    if (mo) return `${inferYear(mo, m[1], ref)}-${mo}-${m[1].padStart(2, '0')}`;
+  }
+  return null;
+}
+
+// Quando o texto lista várias datas, início e fim podem vir trocados. Se estiverem a
+// menos de um ano, troca-os; se não, a data de fim veio de outro contexto e é ignorada.
+export function fixRange(date: string, endDate?: string): { date: string; endDate?: string } {
+  if (!endDate || endDate >= date) return { date, endDate };
+  const days = (Date.parse(date) - Date.parse(endDate)) / 86400000;
+  return days <= 366 ? { date: endDate, endDate: date } : { date, endDate: undefined };
+}
+
 function slug(t: string): string {
   return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '')
     .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
@@ -230,7 +250,8 @@ async function fetchEvent(url: string): Promise<Event | null> {
     const parsedOgDate = ogDates[0] ? parsePT(ogDates[0]) : null;
 
     // Priority 3: og:description short pattern — "dia 7 de março" (no year)
-    const shortOgDate = parseShortPT(ogDesc, pageRefDate(html, ogImg));
+    const refDate = pageRefDate(html, ogImg);
+    const shortOgDate = parseShortPT(ogDesc, refDate);
 
     // Priority 4: Content text (h1-to-footer, may include menu noise)
     const contentDates = contentText.match(/(\d{1,2}\s+(?:de\s+)?\w+\s+(?:de\s+)?\d{4})/gi) || [];
@@ -245,16 +266,20 @@ async function fetchEvent(url: string): Promise<Event | null> {
     // Priority 7: Page URL
     const urlDate = dateFromPageUrl(url);
 
-    // Priority 8: Today (last resort)
+    // Priority 8: "07 novembro | 21h30" (no year)
+    const headerDate = parseHeaderPT(ogDesc, refDate) || parseHeaderPT(descFull, refDate);
+
+    // Priority 9: Today (last resort)
     const today = new Date().toISOString().slice(0, 10);
-    const date = ldDate || parsedOgDate || shortOgDate || parsedContentDate || imgDate || imgShortDate || urlDate || today;
+    const foundDate = ldDate || parsedOgDate || shortOgDate || parsedContentDate || imgDate || imgShortDate || urlDate || headerDate || today;
 
     // Try "até" pattern first for explicit end dates
     const ateMatch = contentText.match(/at[eé]\s+(\d{1,2}\s+(?:de\s+)?\w+\s+(?:de\s+)?\d{4})/i)
       || ogDesc.match(/at[eé]\s+(\d{1,2}\s+(?:de\s+)?\w+\s+(?:de\s+)?\d{4})/i);
-    const endDate = (ateMatch ? parsePT(ateMatch[1]) : null)
+    const foundEnd = (ateMatch ? parsePT(ateMatch[1]) : null)
       || (contentDates[1] ? parsePT(contentDates[1]) : null)
       || fixLdDate(ld?.endDate);
+    const { date, endDate } = fixRange(foundDate, foundEnd);
 
     // ─── Time ───────────────────────────────────────────────
     const timeM = contentText.match(/(\d{1,2})[hH:](\d{2})/) || ogDesc.match(/(\d{1,2})[hH:](\d{2})/);
