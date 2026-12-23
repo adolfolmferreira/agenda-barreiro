@@ -8,7 +8,8 @@ on:
 
 jobs:
   scrape:
-    runs-on: ubuntu-latest
+    # Fixo de propósito: o Playwright 1.58 não suporta o Ubuntu 26.04 (ubuntu-latest)
+    runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v4
 
