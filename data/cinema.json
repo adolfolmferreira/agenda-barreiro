@@ -1,31 +1,31 @@
 [
   {
+    "title": "Jumanji: Mundo Aberto",
+    "url": "https://castellolopescinemas.pt/?post_type=project&#38;p=23584",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/JM3_INTL_Online_1080x1350_Totem_06_PT-500x625.jpg",
+    "genre": "Ação, Aventura",
+    "duration": "2h06",
+    "rating": "M/12"
+  },
+  {
+    "title": "Angry Birds 3: O Filme (Dob.)",
+    "url": "https://castellolopescinemas.pt/?post_type=project&#38;p=23613",
+    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/image-500x741.jpg",
+    "genre": "Animação, Comédia",
+    "duration": "1h36",
+    "rating": "M/3"
+  },
+  {
     "title": "Vingadores: Doomsday",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=21602",
+    "url": "https://castellolopescinemas.pt/?post_type=project&#38;p=21602",
     "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/04/VINGADORES-POSTER-SITE.png",
     "genre": "Ação, Fantasia, Ficção científica",
     "duration": "2h30",
     "rating": "M/12"
   },
   {
-    "title": "Astérix: O Reino de Núbia (Dob.)",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=23487",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/Asterix_KA_68x98_1bleed-500x714.jpg",
-    "genre": "Animação, Aventura",
-    "duration": "1h26",
-    "rating": "M/6"
-  },
-  {
-    "title": "Pólo Norte – A Descoberta do Natal (Dob.)",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=23700",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/11/polo-norte-poster-site.png",
-    "genre": "Animação",
-    "duration": "1h25",
-    "rating": "NA"
-  },
-  {
     "title": "Hexe: O Reino da Magia (Dob.)",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=22183",
+    "url": "https://castellolopescinemas.pt/?post_type=project&#38;p=22183",
     "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/06/500x760-poster-site.png",
     "genre": "Animação",
     "duration": "1h50",
@@ -33,50 +33,18 @@
   },
   {
     "title": "Os Novos Sogros do Pior",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=21427",
+    "url": "https://castellolopescinemas.pt/?post_type=project&#38;p=21427",
     "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/04/POSTER_WatchingYou_OS-NOVOS-SOGROS-DO-PIOR-500x741.jpg",
     "genre": "Comédia",
     "duration": "1h45",
     "rating": "M/12"
   },
   {
-    "title": "The Hunger Games: Amanhecer Na Ceifa",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=20994",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/03/PT_SOLSTICE_2025x3000_1SHT_PayoffDueling_Tributes_1R1-500x741.jpg",
-    "genre": "Ação, Fantasia, Sci-Fi, Thriller",
-    "duration": "2h35",
-    "rating": "M/12"
-  },
-  {
     "title": "Dune Duna: Parte Três",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=20917",
+    "url": "https://castellolopescinemas.pt/?post_type=project&#38;p=20917",
     "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/03/joVLQYFQ-500x741.jpeg",
     "genre": "Ação, Drama, Sci-Fi",
     "duration": "2h31",
     "rating": "M/12"
-  },
-  {
-    "title": "Viana: A Lenda dos Corações de Ouro",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=23566",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/Poster-Cinema_Viana-500x721.jpg",
-    "genre": "Animação, Aventura, Romance",
-    "duration": "1h47",
-    "rating": "M/6"
-  },
-  {
-    "title": "Angry Birds 3: O Filme (Dob.)",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=23613",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/10/image-500x741.jpg",
-    "genre": "Animação, Comédia, Família",
-    "duration": "N/A",
-    "rating": "NA"
-  },
-  {
-    "title": "O Gato do Chapéu (Dob.)",
-    "url": "https://castellolopescinemas.pt/?post_type=project&p=22297",
-    "img": "https://castellolopescinemas.pt/wp-content/uploads/2026/06/PT_CATHAT_VERT_MAIN_2764x4096_INTL-500x741.jpg",
-    "genre": "Animação, Comédia, Fantasia",
-    "duration": "1h47",
-    "rating": "M/6"
   }
 ]
